@@ -1,0 +1,42 @@
+# Values for the Azubi form API: one small Go container that stores the
+# website's interest forms in a SQLite file on a volume.
+
+# Per-commit image tag (sha-<gitsha>). Empty = image.tag.
+imageTag: ""
+
+image:
+  repository: ghcr.io/awesomescot/azubi-api
+  tag: latest
+  pullPolicy: Always
+
+# Needed only while the GHCR package is private: the name of a registry pull
+# secret that already exists in this namespace (see README.md). Leave empty
+# when the package is public.
+imagePullSecrets: []
+
+port: 8080
+
+# Websites allowed to post forms, as browser origins: scheme and host, no
+# path. Add the custom domain here when the site moves to one.
+allowedOrigins:
+  - https://awesomescot.github.io
+
+# Reserve very little: an idle Go server uses about 10Mi. The limit leaves
+# room for SQLite's cache.
+resources:
+  requests: { cpu: 10m, memory: 32Mi }
+  limits:   { cpu: 200m, memory: 96Mi }
+
+storage:
+  # Sign-ups are a few hundred bytes each. Not every storage class can expand
+  # a volume later, so this is generous rather than tight.
+  size: 1Gi
+  # Empty = the cluster's default storage class.
+  storageClass: ""
+
+ingress:
+  host: azubi.scotsgym.duckdns.org
+  tlsSecretName: azubi-tls
+  ingressClassName: public
+  # A cert-manager ClusterIssuer that already exists on the cluster.
+  clusterIssuer: letsencrypt-prod

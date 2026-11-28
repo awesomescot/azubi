@@ -1,0 +1,8 @@
+.DS_Store
+# Sign-up data: never commit it, this repository is public.
+*.db
+*.db-shm
+*.db-wal
+*.csv
+.env
+.env.*

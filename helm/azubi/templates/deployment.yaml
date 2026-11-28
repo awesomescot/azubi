@@ -1,0 +1,78 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: azubi-api
+  labels:
+    app: azubi-api
+    {{- include "azubi.labels" . | nindent 4 }}
+spec:
+  # One replica only: SQLite is a single file on a volume one pod can mount.
+  replicas: 1
+  # Stop the old pod before starting the new one, so two never hold the
+  # volume at once.
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: azubi-api
+  template:
+    metadata:
+      labels:
+        app: azubi-api
+    spec:
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      # Nothing here talks to the Kubernetes API.
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        # Makes the volume writable by the unprivileged user.
+        fsGroup: 65532
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: api
+          image: {{ .Values.image.repository }}:{{ .Values.imageTag | default .Values.image.tag }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - containerPort: {{ .Values.port }}
+          env:
+            - name: PORT
+              value: {{ .Values.port | quote }}
+            - name: DB_PATH
+              value: /data/azubi.db
+            - name: ALLOWED_ORIGINS
+              value: {{ join "," .Values.allowedOrigins | quote }}
+            # Requests arrive through the ingress, which passes the visitor's
+            # address in X-Real-IP. Used for rate limiting only.
+            - name: TRUST_PROXY
+              value: "true"
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: data
+              mountPath: /data
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: {{ .Values.port }}
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: {{ .Values.port }}
+            initialDelaySeconds: 10
+            periodSeconds: 30
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: azubi-data
