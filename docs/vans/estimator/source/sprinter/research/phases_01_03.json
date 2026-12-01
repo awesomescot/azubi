@@ -1,0 +1,666 @@
+{
+ "phases": [
+  {
+   "phase_number": 1,
+   "phase_name": "Design and planning",
+   "phase_notes": "Desk work plus a few hours in the van; hours assume a first design with one or two revisions. Do the electrical load table and the weight budget before ordering anything, and order long-lead items (windows, cabinet kit, heater) at the end of this phase.",
+   "tasks": [
+    {
+     "task": "Measure the empty van: floor, wall ribs, wheel wells, door openings, roof ribs; photograph and record",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "VS30 144 high roof; check against published dimension drawings"
+    },
+    {
+     "task": "Write the requirements list: sleeping, seating, gear storage, cooking, water, heating, where each window and the fan go",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Draw the layout to scale (Vanspace 3D or graph paper), then revise",
+     "hours_low": 6,
+     "hours_high": 12,
+     "notes": "Most of the phase; expect two or three versions"
+    },
+    {
+     "task": "Tape the layout full size on the van floor and mock up bed and galley heights with cardboard",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Catches aisle-width and headroom mistakes cheaply"
+    },
+    {
+     "task": "Build the electrical load table and size battery, solar, inverter-charger and wire runs",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Reference system: about 300 Ah LiFePO4, 400 W solar, 2000 W inverter-charger"
+    },
+    {
+     "task": "Water and weight budgets: tank sizes, where heavy items sit, payload check against the door-jamb sticker",
+     "hours_low": 1,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Plan every roof and body penetration and the build order",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Fan, windows, solar gland, shore inlet, heater holes"
+    },
+    {
+     "task": "Write the parts list, compare vendors and place orders",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Windows and cabinet kits can take weeks to ship"
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Vanspace 3D design software, lifetime license",
+     "spec": "3D layout planning with Sprinter 144 template",
+     "qty": 1,
+     "unit": "license",
+     "unit_price": 57.0,
+     "price_status": "estimated",
+     "vendor": "Vanspace 3D",
+     "url": "https://www.vanspace3d.com",
+     "notes": "GearJunkie review (updated July 2025) lists $37 for one year and $57 lifetime; the vendor home page read today shows no price list and advertises a free start, so confirm at checkout."
+    },
+    {
+     "item": "ScotchBlue Original Painter's Tape 2090, 1.88 in x 60 yd",
+     "spec": "full-size floor layout",
+     "qty": 2,
+     "unit": "roll",
+     "unit_price": 8.5,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/i/G3275328/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Staples graph pad, 11 x 17 in, 4 squares per inch, 50 sheets",
+     "spec": "scale drawings at 1 in = 1 ft",
+     "qty": 1,
+     "unit": "pad",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Staples",
+     "url": "https://www.staples.com/Staples-4-x-4-Graph-Pad-11-x-17-Each-18586/product_814566",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Corrugated cardboard sheets, about 48 x 96 in",
+     "spec": "mock-up of bed platform and galley",
+     "qty": 4,
+     "unit": "sheet",
+     "unit_price": 6.0,
+     "price_status": "estimated",
+     "vendor": "local home center or appliance-box scrap",
+     "url": "",
+     "notes": "Often free from appliance stores; no specific product page."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": "cutting cardboard mock-ups"
+    },
+    {
+     "item": "Bosch BLAZE GLM100-23 100 ft laser measure",
+     "common": false,
+     "qty": 1,
+     "unit_price": 50.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://zoro.com/bosch-100ft-laser-measure-glm100-23/i/G310952898",
+     "notes": "Optional; speeds up interior measuring. Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    }
+   ]
+  },
+  {
+   "phase_number": 2,
+   "phase_name": "Strip, clean and rust-proof",
+   "phase_notes": "Assumes a cargo van with a factory wood floor, partial wall panels and a bulkhead partition; a bare crew-less cargo van sits at the low end. The partition is heavy and awkward for one person, so get a helper for that step, and wear a respirator when spraying rust converter or primer.",
+   "tasks": [
+    {
+     "task": "Remove the bulkhead partition",
+     "hours_low": 1,
+     "hours_high": 3,
+     "notes": "Torx bolts; a second person helps lift it out"
+    },
+    {
+     "task": "Remove factory floor, wall panels, D-rings and any cargo fittings; label and bag hardware",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Keep the factory floor as a template for the new subfloor"
+    },
+    {
+     "task": "Vacuum, degrease and wash the whole interior; wipe down with alcohol",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Inspect for rust, scratches and failed seam sealer; mark every spot",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": "Check floor seams, wheel wells, door sills"
+    },
+    {
+     "task": "Abrade and treat rust spots with converter, then prime and touch up",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Includes drying time between coats"
+    },
+    {
+     "task": "Reseal seams where needed and plug unused holes",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Simple Green Pro HD Heavy-Duty Cleaner and Degreaser, 1 gal",
+     "spec": "interior wash-down",
+     "qty": 1,
+     "unit": "gal",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/simple-green-pro-heavy-duty-cleaner-degreaser-1-gal-13421/i/G115140308/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Isopropyl alcohol 99%, 32 oz",
+     "spec": "final wipe before sealer, tape and adhesives",
+     "qty": 1,
+     "unit": "bottle",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/aspen-alcohol-99-isopropyl-32oz-21273312/i/G222896983/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price. Also used in phase 3 for window bonding prep."
+    },
+    {
+     "item": "3M General Purpose Adhesive Cleaner 08984, 1 qt",
+     "spec": "removing tape and glue residue from floor and walls",
+     "qty": 1,
+     "unit": "qt",
+     "unit_price": 35.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://zoro.com/3m-3m-08984-general-purpose-adhesive-cleaner-1-quart-7000000492/i/G502474535",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Scott Shop Towels, blue, 3-roll pack (75143)",
+     "spec": "cleaning and wiping",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Scott-Blue-Cleaning-Shop-Towel-Wipes-3-Pack-75143/202519693",
+     "notes": "Home Depot page does not show price to automated readers."
+    },
+    {
+     "item": "Scotch-Brite 7447 very fine maroon hand pad, 6 x 9 in",
+     "spec": "scuffing rust spots and paint before converter and primer",
+     "qty": 4,
+     "unit": "pad",
+     "unit_price": 2.5,
+     "price_status": "estimated",
+     "vendor": "True Value",
+     "url": "https://www.truevalue.com/product/very-fine-maroon-hand-pad-6x9-in/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Rust-Oleum Stops Rust Rust Reformer spray, 10.25 oz (215215)",
+     "spec": "rust converter for surface rust",
+     "qty": 2,
+     "unit": "can",
+     "unit_price": 9.49,
+     "price_status": "looked up",
+     "vendor": "Blain's Farm & Fleet",
+     "url": "https://www.farmandfleet.com/products/516416-rust-oleum-1025-oz-stops-rust-rust-reformer-spray.html",
+     "notes": ""
+    },
+    {
+     "item": "Rust-Oleum Stops Rust Clean Metal Primer, white, 12 oz spray (7780830)",
+     "spec": "primer over treated spots and bare metal",
+     "qty": 1,
+     "unit": "can",
+     "unit_price": 7.5,
+     "price_status": "estimated",
+     "vendor": "True Value",
+     "url": "https://www.truevalue.com/product/metal-spray-primer-white-12-oz/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "PaintScratch touch-up paint pen, Mercedes Arctic White 147/9147",
+     "spec": "top coat on visible touch-ups",
+     "qty": 1,
+     "unit": "pen",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "PaintScratch",
+     "url": "https://www.paintscratch.com/colors/mercedes-benz/arctic-white-db-147/pen",
+     "notes": "Order the paint code on your own van's data plate. Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "3M Dynatron Auto Seam Sealer 550, grey, 12 oz cartridge",
+     "spec": "resealing floor and body seams, sealing small holes",
+     "qty": 1,
+     "unit": "cartridge",
+     "unit_price": 20.33,
+     "price_status": "looked up",
+     "vendor": "ToolUp",
+     "url": "https://toolup.com/products/3m-00550-auto-seam-sealer-caulk-grey-12-oz-7000125068",
+     "notes": "Sale price read today; list $22.32."
+    },
+    {
+     "item": "Assorted rubber or nylon body plugs for unused floor and wall holes",
+     "spec": "D-ring and partition bolt holes",
+     "qty": 1,
+     "unit": "assortment",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "auto parts store",
+     "url": "",
+     "notes": "No single product page confirmed; DIYvan also sells Sprinter floor filler pucks."
+    },
+    {
+     "item": "Venom Steel nitrile gloves, 50 count (VEN6045N)",
+     "spec": "chemical handling",
+     "qty": 1,
+     "unit": "box",
+     "unit_price": 13.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Venom-Steel-Rip-Resistant-2-Layer-one-size-fits-most-Nitrile-gloves-in-Black-50-count-VEN6045N/306568844",
+     "notes": "Home Depot page does not show price to automated readers."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": "partition and D-ring bolts"
+    },
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Trim removal tool kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": "seam sealer"
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Respirator",
+     "common": true,
+     "notes": "spraying converter and primer"
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Work gloves",
+     "common": true,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 3,
+   "phase_name": "Roof fan, windows and body penetrations",
+   "phase_notes": "Scope: one roof fan, one bonded sliding-door window, one bonded bunk window, plus the cable-gland, shore-inlet and heater holes (those parts are priced in later phases). Hours exceed the one-fan-one-window range because there are two windows and extra holes. Measure three times, cover the interior to catch steel chips, prime every cut edge, and bond windows only in dry weather above the adhesive's minimum temperature; a helper is strongly advised for setting glass.",
+   "tasks": [
+    {
+     "task": "Mark the fan opening from inside, drill corner holes, cut the 14 x 14 in roof opening, deburr and prime",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Place between roof ribs; tape the jigsaw path to protect paint"
+    },
+    {
+     "task": "Fit the roof adapter, bed the fan flange in butyl tape, screw down, seal with lap sealant, mount the fan",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Wiring to the fuse block happens in the electrical phase"
+    },
+    {
+     "task": "Sliding-door window: remove door trim, cut the inner-skin opening, deburr, prime, fit edge trim",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Cut along the factory stamped line inside the door"
+    },
+    {
+     "task": "Sliding-door window: clean, prime glass and body, lay urethane bead, set and tape the glass",
+     "hours_low": 1,
+     "hours_high": 2.5,
+     "notes": "Do not drive or slam the door until cured, typically 24 h"
+    },
+    {
+     "task": "Bunk window: lay out with template, cut the wall opening, deburr, prime, bond and tape",
+     "hours_low": 2.5,
+     "hours_high": 5,
+     "notes": "Check for ribs and wiring behind the panel first"
+    },
+    {
+     "task": "Cut the remaining body holes: solar cable entry, shore power inlet, heater intake and exhaust; deburr and prime",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Hole saw and step bit; parts installed in later phases"
+    },
+    {
+     "task": "Clean up chips with vacuum and magnet, then hose-test the fan and windows for leaks",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Loose steel chips rust quickly"
+    }
+   ],
+   "supplies": [
+    {
+     "item": "MaxxAir MaxxFan Deluxe 7500K (smoke lid, remote, built-in rain shield)",
+     "spec": "10-speed 12 V roof fan, 14 x 14 in opening",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 363.0,
+     "price_status": "looked up",
+     "vendor": "Timber Van Kits",
+     "url": "https://www.timbervankits.com/products/maxxair-fan-7500k",
+     "notes": "Same page sells the fan bundled with the Sprinter adapter for $396, which saves about $50 over the two lines here."
+    },
+    {
+     "item": "Timber Van Kits Sprinter Fan Installation Adapter",
+     "spec": "plastic two-piece ring that levels the ribbed Sprinter roof for a 14 x 14 in fan",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 82.5,
+     "price_status": "looked up",
+     "vendor": "Timber Van Kits",
+     "url": "https://www.timbervankits.com/products/sprinter-universal-fan-ring",
+     "notes": "Alternative: Inertia Components Sprinter adapter, $74.95 at Campervan HQ but sold out when checked."
+    },
+    {
+     "item": "AM Auto Sprinter passenger-side sliding-door half-slider window with screen (MS06-R1-HSS P)",
+     "spec": "bonded; fits 2007+ Sprinter 144 and 170, low and high roof",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 694.85,
+     "price_status": "looked up",
+     "vendor": "Campervan HQ",
+     "url": "https://www.campervan-hq.com/collections/am-auto/products/am-auto-mercedes-sprinter-passenger-side-sliding-door-half-slider-window-ms06-r1-hss-p",
+     "notes": "Ships freight or oversize; shipping not included."
+    },
+    {
+     "item": "AM Auto universal bunk sliding window, passenger side, 18 x 15 in (UBW-R1815-HSS-6300)",
+     "spec": "urethane bonded; cut-out 15-7/16 x 12-1/2 in",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 264.95,
+     "price_status": "looked up",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/am-auto-ubw-r1815-hss-6300-camper-van-bunk-sliding-window-passenger-side-18-x-15/",
+     "notes": "Alternatives read today at Campervan HQ: CRL VW1033L 10 x 33 in clamp-in bunk slider $295.33 (no urethane needed); AM Auto 144 driver rear-quarter fixed window $375.25."
+    },
+    {
+     "item": "SikaFlex P2G urethane window adhesive and primer kit",
+     "spec": "2 cartridges plus single-use black primer",
+     "qty": 2,
+     "unit": "kit",
+     "unit_price": 29.95,
+     "price_status": "looked up",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/sikaflex-p2g-urethane-automotive-window-adhesive-primer-kit/",
+     "notes": "One kit per window; the large door window can use most of two cartridges."
+    },
+    {
+     "item": "Dicor butyl seal tape, 1/8 x 3/4 in x 30 ft (BT-1834-1)",
+     "spec": "under fan flange and adapter",
+     "qty": 1,
+     "unit": "roll",
+     "unit_price": 28.95,
+     "price_status": "looked up",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/dicor-1-8x3-4x30-roof-repair-butyl-tape-bt-1834-1-2/",
+     "notes": "Leftover is used for the solar gland and shore inlet."
+    },
+    {
+     "item": "Dicor 501LSW self-leveling lap sealant, white, 10.3 oz",
+     "spec": "over fan flange screws and perimeter",
+     "qty": 2,
+     "unit": "tube",
+     "unit_price": 14.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Dicor-EPDM-Self-Leveling-Lap-Sealant-10-3-oz-Tube-White-501LSW-1/309588233",
+     "notes": "Home Depot page does not show price to automated readers. Second tube covers the roof gland in the solar phase."
+    },
+    {
+     "item": "Rust-Oleum Stops Rust Clean Metal Primer, white, 12 oz spray (7780830)",
+     "spec": "priming every cut edge",
+     "qty": 1,
+     "unit": "can",
+     "unit_price": 7.5,
+     "price_status": "estimated",
+     "vendor": "True Value",
+     "url": "https://www.truevalue.com/product/metal-spray-primer-white-12-oz/",
+     "notes": "Spray into the cap and dab on with a brush. Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Edge trim (trim-lock) for cut sheet-metal window openings, about 1/16 in grip",
+     "spec": "covers the cut edge inside the bonded windows",
+     "qty": 15,
+     "unit": "ft",
+     "unit_price": 1.5,
+     "price_status": "estimated",
+     "vendor": "van parts retailer",
+     "url": "",
+     "notes": "AM Auto install instructions call for trim lock; some windows ship with it, so check before buying."
+    },
+    {
+     "item": "Bosch T118A T-shank jigsaw blades for metal, 5-pack",
+     "spec": "roof and wall sheet-metal cuts",
+     "qty": 2,
+     "unit": "pack",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Bosch-3-in-24-Tooth-Per-Inch-Steel-T-Shank-Jig-Saw-Blade-Set-for-Cutting-Metal-5-Pack-T118A/100531668",
+     "notes": "Home Depot page does not show price to automated readers."
+    },
+    {
+     "item": "Tap Magic EP-Xtra cutting fluid, 4 oz (10004E)",
+     "spec": "hole saw and step-bit cuts in steel",
+     "qty": 1,
+     "unit": "can",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/tap-magic-cutting-oil-can-4-oz-ep-xtra-yellow-10004e/i/G1683893/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "ScotchBlue Original Painter's Tape 2090, 1.88 in x 60 yd",
+     "spec": "protecting paint under the jigsaw shoe; holding glass while urethane cures",
+     "qty": 2,
+     "unit": "roll",
+     "unit_price": 8.5,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/i/G3275328/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Scotch-Brite 7447 very fine maroon hand pad, 6 x 9 in",
+     "spec": "scuffing the bonding area",
+     "qty": 2,
+     "unit": "pad",
+     "unit_price": 2.5,
+     "price_status": "estimated",
+     "vendor": "True Value",
+     "url": "https://www.truevalue.com/product/very-fine-maroon-hand-pad-6x9-in/",
+     "notes": "Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": "main cutting tool for roof and wall openings"
+    },
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Drill bit set",
+     "common": true,
+     "notes": "pilot and corner holes"
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": "cable gland and small holes"
+    },
+    {
+     "item": "Hole saw kit",
+     "common": true,
+     "notes": "shore inlet and heater holes"
+    },
+    {
+     "item": "File and deburring tool",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": "urethane is stiff; a high-thrust gun helps"
+    },
+    {
+     "item": "Trim removal tool kit",
+     "common": true,
+     "notes": "sliding-door panel"
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": "metal chips"
+    },
+    {
+     "item": "Step ladder or work platform",
+     "common": true,
+     "notes": "roof access"
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Work gloves",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Respirator",
+     "common": true,
+     "notes": "urethane primer fumes"
+    },
+    {
+     "item": "FastCap Handle On Demand double suction cup lifter, 4-5/8 in (HOD DOUBLE)",
+     "common": false,
+     "qty": 2,
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/fastcap-4-58-in-diameter-double-suction-cup-lifter-hod-double/i/G4226747/",
+     "notes": "For carrying and placing the glass. Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "General Tools 79 automatic center punch",
+     "common": false,
+     "qty": 1,
+     "unit_price": 25.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://zoro.com/general-tools-instruments-co-general-tools-mini-heavy-duty-automatic-center-punch-steel-black-79/i/G008621709",
+     "notes": "Stops drill bits wandering on painted steel. Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Malco TSHD TurboShear heavy-duty drill attachment (18 gauge steel)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 105.0,
+     "price_status": "estimated",
+     "vendor": "TruTech Tools",
+     "url": "https://trutechtools.com/Malco-TSHD-TurboShear-Heavy-Duty.html",
+     "notes": "Optional: cuts with less vibration and fewer chips than a jigsaw; many builders use only the jigsaw. Price not read today (fetch budget ran out or retailer hides price from automated readers); typical retail price."
+    },
+    {
+     "item": "Multi-position ladder for roof access, about 17 ft",
+     "common": false,
+     "qty": 1,
+     "unit_price": 200.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "The step stool in the common tool kit is for interior work only. A high-roof Sprinter roof is about 9 ft up. Borrow one if you can."
+    }
+   ]
+  }
+ ]
+}

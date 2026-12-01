@@ -1,0 +1,1049 @@
+{
+ "phases": [
+  {
+   "phase_number": 10,
+   "phase_name": "Cabin heater (diesel air heater)",
+   "phase_notes": "Standard is the Espar/Eberspacher Airtronic AS3 D2L 2 kW Sprinter kit (current replacement for the S2 D2L; Heatso lists the S2 D2L Sprinter kit at $1,510 as superseded) mounted under the passenger seat and fed from the factory auxiliary fuel tap on the diesel tank. Safety: exhaust must exit outboard of the body and be leak-free, keep the fuel line away from the exhaust, fit a CO alarm, and check under the floor before cutting. Budget alternative (notes only): Vevor 12 V 2 kW diesel air heater, roughly $100 to $160, needs the same Sprinter fuel tap adapter (Timber Van Kits Sprinter/ProMaster fuel tapping kit, $87.99 looked up) and has no automatic altitude compensation on basic models. Hours total 7 to 14, slightly above the 6 to 12 target, because a first-timer works under the van on stands for the fuel and exhaust runs.",
+   "tasks": [
+    {
+     "task": "Plan location under passenger seat base; check underbody clearance, mark floor cutout and duct routes",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": "Remove seat base trim; confirm nothing (brake/fuel lines, harness) is under the cut."
+    },
+    {
+     "task": "Cut floor opening for mounting plate, deburr, prime bare metal",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Jigsaw or hole saws; vacuum all metal chips immediately."
+    },
+    {
+     "task": "Bolt heater to Sprinter floor plate, seal plate to floor with high-temp sealant",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Connect to auxiliary fuel tap on tank, mount fuel pump at 15 to 35 degree angle, route and clip fuel line",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Under-van work on jack stands or ramps; pump outlet must point up."
+    },
+    {
+     "task": "Route exhaust, muffler and combustion air intake under the van; wrap exhaust near plastics; clamp",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Exhaust slopes down and exits past the body edge; intake faces away from exhaust."
+    },
+    {
+     "task": "Run hot-air ducting and fit outlet vent and return-air grille in seat base/cabinet",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": "60 mm hole for outlet."
+    },
+    {
+     "task": "Wire harness to fused 12 V house supply, mount EasyStart Pro controller",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": "Harness is plug-and-play; power must come from the house battery, not through a switch that can cut power during cool-down."
+    },
+    {
+     "task": "Prime fuel, first start, leak and CO check, mount CO alarm",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": "Several start attempts are normal while the line fills."
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Espar (Eberspacher) Airtronic AS3 D2L 12 V diesel 2 kW Sprinter kit",
+     "spec": "heater, EasyStart Pro controller, fuel pump and line, Sprinter aux fuel tap adapter, floor mount plate, 2 m exhaust and muffler, 1 m intake, 0.5 m 60 mm duct, grilles, harness, hardware",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 1499.0,
+     "price_status": "looked up",
+     "vendor": "Heatso",
+     "url": "https://www.heatso.com/espar-airtronic-as3-d2l-12v-diesel-2kw-sprinter-kit",
+     "notes": "In stock when checked. Automatic altitude adjustment to about 13,000 ft, so no separate high-altitude kit. Page does not list model years; confirm fit for 2019+ (VS30) with seller. The older S2 D2L Sprinter kit is $1,510 on the same site and marked as replaced."
+    },
+    {
+     "item": "Espar/Webasto APK flexible hot-air ducting 60 mm, 1 m",
+     "spec": "extra duct to reach outlet location",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 31.99,
+     "price_status": "looked up",
+     "vendor": "Heatso",
+     "url": "https://www.heatso.com/espar-eberspacher-and-webasto-apk-ducting-60mm-1-meter/",
+     "notes": "Kit includes only 0.5 m."
+    },
+    {
+     "item": "Webasto Air Top 60 mm closable outlet vent, black (1320206A)",
+     "spec": "second/alternate hot-air outlet",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 22.99,
+     "price_status": "looked up",
+     "vendor": "Heatso",
+     "url": "https://www.heatso.com/webasto-outlet-for-60mm-ducting-closeable-black",
+     "notes": "Use only as a second outlet on a Y; a single outlet must not be closable."
+    },
+    {
+     "item": "Heatso 75/60/60 mm duct Y piece (221000010082)",
+     "spec": "split to two outlets (optional)",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Heatso",
+     "url": "https://www.heatso.com/y-piece-75-60-60mm",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. Confirm inlet size matches 60 mm duct or choose the 60/60/60 version."
+    },
+    {
+     "item": "DEI Titanium exhaust wrap 1 in x 15 ft with locking ties",
+     "spec": "wrap exhaust where it passes near plastics, wiring or fuel line",
+     "qty": 1,
+     "unit": "roll",
+     "unit_price": 35.0,
+     "price_status": "estimated",
+     "vendor": "Speedway Motors",
+     "url": "https://www.speedwaymotors.com/DEi-Titanium-Exhaust-Wrap-and-Locking-Tie-Kit-1-x-15,379563.html",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Permatex 81878 Ultra Copper high-temp RTV silicone, 3 oz",
+     "spec": "seal mounting plate to floor and exhaust joints",
+     "qty": 1,
+     "unit": "tube",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/permatex-maximum-temp-resistance-rtv-gasket-maker-3-oz-copper-temp-range-65-to-700-degrees-f-81878/i/G2802633/",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Rust-Oleum Stops Rust rusty metal primer spray, 12 oz",
+     "spec": "prime cut edges of floor",
+     "qty": 1,
+     "unit": "can",
+     "unit_price": 8.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/questions/Rust-Oleum-Stops-Rust-12-oz-Flat-Rusty-Metal-Primer-Spray-7769830/202056392/0",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. URL is the product Q&A page for item 202056392."
+    },
+    {
+     "item": "Kidde 10-Year Worry-Free battery CO alarm with digital display (21029715)",
+     "spec": "carbon monoxide alarm near the bed",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 51.3,
+     "price_status": "looked up",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Kidde-10-Year-Worry-Free-Sealed-In-Lithium-Battery-Carbon-Monoxide-Detector-with-Digital-Display-21029715/203728677",
+     "notes": "Required with any combustion heater."
+    },
+    {
+     "item": "Rubber-cushioned stainless P-clamps, assorted 1/4 to 1 in, about 20 pc",
+     "spec": "secure fuel line, intake and exhaust under the van",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Amazon or auto parts store",
+     "url": "",
+     "notes": "Generic hardware; no specific page checked."
+    },
+    {
+     "item": "Split loom 3/8 in, 10 ft, and UV zip ties 100 pc",
+     "spec": "protect fuel pump harness and fuel line under the van",
+     "qty": 1,
+     "unit": "set",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Amazon or auto parts store",
+     "url": "",
+     "notes": "Generic consumable."
+    },
+    {
+     "item": "Ancor 16 AWG tinned duplex wire and 20 A fuse for heater supply (only if harness will not reach the fuse block)",
+     "spec": "extend heater power lead",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "West Marine or Del City",
+     "url": "",
+     "notes": "Kit harness has its own fuse holder; often no extra wire is needed."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": "metal blade for floor cutout"
+    },
+    {
+     "item": "Hole saw kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": "seat base trim"
+    },
+    {
+     "item": "Trim removal tool kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "File and deburring tool",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": "cut fuel line square"
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": "metal chips"
+    },
+    {
+     "item": "Digital multimeter",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Wire stripper and ratcheting crimper",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Work gloves",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Milwaukee Hole Dozer 2-3/8 in bi-metal hole saw (49-56-9630)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 14.0,
+     "price_status": "estimated",
+     "vendor": "Milwaukee / True Value",
+     "url": "https://www.milwaukeetool.com/products/details/2-3-8-hole-dozer-bi-metal-hole-saw/49-56-9630",
+     "notes": "60 mm duct outlet and grille holes; needs an arbor (the common hole saw kit arbor fits). Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Jack stands, 3 ton pair (e.g. Pittsburgh or Torin)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 45.0,
+     "price_status": "estimated",
+     "vendor": "Harbor Freight or auto parts store",
+     "url": "",
+     "notes": "For safe under-van access to fuel tap and exhaust; skip if ramps or a lift are available."
+    }
+   ]
+  },
+  {
+   "phase_number": 12,
+   "phase_name": "Water: tanks, pump, sink, hot water, grey water",
+   "phase_notes": "Assumes a 20 gal S&B wheel-well fresh tank inside the garage, 16 gal S&B under-mount grey tank, Shurflo pump, 1/2 in PEX-B with copper crimp rings, and a Bosch ES2.5 120 V mini-tank heater (1,440 W, runs from the inverter or shore power; no propane). Watch-outs: S&B does not list 4x4/AWD fit for the under-mount tank and it will not fit with an under-van DEF tank or AMP steps, so confirm before buying (fallback is an interior grey jug); pressure-test every joint before closing cabinets; drain or winterize the heater and exterior grey tank in freezing weather. Hours total 14 to 28, slightly above the 12 to 24 target, because of the exterior fill hatch and the under-mount grey tank; an interior grey jug and filling through the rear doors saves 3 to 6 hours. Most small-part prices are estimates because the shared web-fetch budget ran out.",
+   "tasks": [
+    {
+     "task": "Lay out the system: tank, pump, heater, sink and drain positions; sketch plumbing and count fittings",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Install and strap the wheel-well fresh tank; fit outlet, vent and fill fittings",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Cut body opening and install gravity water fill hatch, fill hose and vent hose",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Skip if filling through the rear doors straight into the tank cap."
+    },
+    {
+     "task": "Mount pump, strainer and accumulator; wire pump to a switched fused 12 V circuit",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Mount water heater; plumb cold inlet, hot outlet, relief valve drain and winterizing drain",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Run and crimp hot and cold PEX lines to the faucet with shutoff valves",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": ""
+    },
+    {
+     "task": "Cut countertop and install sink and faucet",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Counter cutout may be done with the cabinet phase."
+    },
+    {
+     "task": "Hang under-mount grey tank; drill floor for the drain; plumb sink drain, trap, vent and dump valve",
+     "hours_low": 2.5,
+     "hours_high": 5,
+     "notes": "Under-van work; seal the floor penetration."
+    },
+    {
+     "task": "Fill, sanitize, pressure-test and fix leaks; label valves",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "S&B 20 Gallon Wheel Well Water Tank (10-3002), fits either side, 2007+ Sprinter",
+     "spec": "fresh water tank, interior over rear wheel well, straps included",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 349.0,
+     "price_status": "looked up",
+     "vendor": "S&B Filters",
+     "url": "https://www.sbfilters.com/20-gallon-wheel-well-water-tank-both-sides-for-07-2023-mercedes-sprinter-vans",
+     "notes": "Level sensor not included. Confirm port sizes on arrival before buying tank fittings."
+    },
+    {
+     "item": "S&B 16 Gallon Passenger Side Undercarriage Water Tank (10-3009), Sprinter 144/170",
+     "spec": "used here as grey tank, straps included",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 349.0,
+     "price_status": "looked up",
+     "vendor": "S&B Filters",
+     "url": "https://sbfilters.com/products/16gallon-passenger-side-undercarriage-fresh-water-tank-07-23-mercedes-sprinter-144-170-wheelbase",
+     "notes": "Sold as a fresh tank; commonly used for grey. Listing does not mention 4x4/AWD and excludes vans with under-van DEF tank or AMP steps; confirm fit with S&B. Alternative: NW Conversions 11 gal Sprinter undercarriage tank (Campervan HQ)."
+    },
+    {
+     "item": "Shurflo Revolution 4008-101-E65 12 V pump, 3.0 GPM, 55 psi",
+     "spec": "fresh water pressure pump",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 166.49,
+     "price_status": "looked up",
+     "vendor": "Tractor Supply",
+     "url": "https://www.tractorsupply.com/tsc/product/shurflo-revolution-rv-fresh-water-pump-30-gpm-4008-101-e65",
+     "notes": "Sale price (list $184.99). The same pump (A65 suffix) was $89.99 on sale at United RV Parts: https://unitedrvparts.com/products/shurflo-shurflo-revolution-12-volt-rv-fresh-water-pump-4008-101-a65-3-0-gpm"
+    },
+    {
+     "item": "Shurflo 255-313 twist-on pump strainer, 1/2 in",
+     "spec": "protects pump inlet",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Defender",
+     "url": "https://defender.com/en_us/shurflo-twist-on-water-strainer-1-2-npsm-inlet-255-313",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Shurflo 182-200 pre-pressurized accumulator tank, 24 oz",
+     "spec": "smooths flow, reduces pump cycling",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 50.0,
+     "price_status": "estimated",
+     "vendor": "Defender",
+     "url": "https://defender.com/en_us/shurflo-marine-accumulator-tank-182-200",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Bosch Tronic 3000 T ES 2.5 electric mini-tank water heater, 2.5 gal, 120 V",
+     "spec": "hot water (plugs into a 120 V outlet)",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 230.99,
+     "price_status": "looked up",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Bosch-2-5-Gal-2-Year-Electric-Point-of-Use-Water-Heater-ES-2-5/206428467",
+     "notes": "1,440 W; needs a 120 V outlet from the electrical phase. Includes T&P relief valve."
+    },
+    {
+     "item": "SharkBite 1/2 in x 25 ft blue PEX-B coil (U860B25)",
+     "spec": "cold lines",
+     "qty": 1,
+     "unit": "coil",
+     "unit_price": 11.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/SharkBite-1-2-in-x-25-ft-Coil-Blue-PEX-B-Pipe-U860B25/319162847",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "SharkBite 1/2 in x 25 ft red PEX-B coil (U860R25)",
+     "spec": "hot lines",
+     "qty": 1,
+     "unit": "coil",
+     "unit_price": 11.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/SharkBite-1-2-in-x-25-ft-Coil-Red-PEX-B-Pipe-U860R25/319162898",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "SharkBite 1/2 in PEX copper crimp rings, 25-pack (23102CP25Z)",
+     "spec": "all PEX joints",
+     "qty": 2,
+     "unit": "pack",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/SharkBite-1-2-in-PEX-Copper-Crimp-Rings-25-Pack-23102CP25Z/333460991",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "SharkBite 1/2 in brass PEX crimp tee (UC362LF)",
+     "spec": "branches to heater, drain, faucet",
+     "qty": 4,
+     "unit": "each",
+     "unit_price": 3.5,
+     "price_status": "estimated",
+     "vendor": "Home Depot / Acme Tools",
+     "url": "https://acmetools.com/sharkbite-1-2in-x-1-2in-x-1-2in-pex-brass-crimp-tee-uc362lfcp25/697285034952.html",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. URL is the 25-pack listing; buy singles in store."
+    },
+    {
+     "item": "SharkBite 1/2 in brass PEX crimp 90 degree elbow",
+     "spec": "tight turns",
+     "qty": 6,
+     "unit": "each",
+     "unit_price": 2.5,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. No product page opened; stocked in store."
+    },
+    {
+     "item": "SharkBite 1/2 in PEX crimp x 1/2 in NPSM brass swivel adapter (UC526LF)",
+     "spec": "connections to pump, strainer, accumulator, faucet hoses",
+     "qty": 6,
+     "unit": "each",
+     "unit_price": 6.0,
+     "price_status": "estimated",
+     "vendor": "SupplyHouse",
+     "url": "https://www.supplyhouse.com/SharkBite-UC526LF-1-2-PEX-Crimp-x-1-2-NPSM-Brass-Swivel-Adapter-Lead-Free",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "SharkBite 1/2 in PEX crimp x 1/2 in FNPT brass adapter (UC072LF)",
+     "spec": "water heater nipples and tank outlet",
+     "qty": 3,
+     "unit": "each",
+     "unit_price": 5.0,
+     "price_status": "estimated",
+     "vendor": "Ferguson",
+     "url": "https://www.ferguson.com/product/sharkbite-12-in-fnpt-brass-adapter-suc072lf/_/R-4468269",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "SharkBite 1/2 in PEX crimp brass ball valve with mounting tabs and drain (UC24615)",
+     "spec": "tank shutoff, heater isolation, low-point winterizing drains",
+     "qty": 4,
+     "unit": "each",
+     "unit_price": 13.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/SharkBite-1-2-in-PEX-Crimp-Brass-Ball-Valve-with-Mounting-Tabs-and-Drain-UC24615/318455254",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Shurflo 12 in flexible braided pump hoses, 1/2 in FNPT swivel, pair",
+     "spec": "vibration isolation each side of pump",
+     "qty": 1,
+     "unit": "pair",
+     "unit_price": 25.0,
+     "price_status": "estimated",
+     "vendor": "Amazon or RV retailer",
+     "url": "",
+     "notes": "Generic; reduces pump noise carried into PEX."
+    },
+    {
+     "item": "Ruvati Nesta 15 in undermount 16 gauge stainless bar sink (RVH7115)",
+     "spec": "galley sink",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 170.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Ruvati-Nesta-16-Gauge-Stainless-Steel-15-in-Undermount-Bar-Sink-RVH7115/309685337",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. Check whether a basket strainer is included."
+    },
+    {
+     "item": "KRAUS Oletto single-handle bar faucet, spot-free stainless (KPF-2600SFS)",
+     "spec": "galley faucet, hot and cold",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 130.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/KRAUS-Oletto-Single-Handle-Kitchen-Bar-Faucet-in-Spot-Free-Stainless-Steel-KPF-2600SFS/305657290",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "3-1/2 in stainless basket strainer with 1-1/2 in tailpiece",
+     "spec": "sink drain",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": "Skip if included with sink."
+    },
+    {
+     "item": "HepvO 1-1/2 in waterless trap",
+     "spec": "replaces P-trap; no water to slosh or freeze, blocks grey tank odor",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 45.0,
+     "price_status": "estimated",
+     "vendor": "Vintage Trailer Supply",
+     "url": "https://www.vintagetrailersupply.com/HepvO-Waterless-Trap-p/vts-017.htm",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. A standard 1-1/2 in P-trap (about $10) also works."
+    },
+    {
+     "item": "1-1/2 in ABS pipe (2 ft lengths), elbows, tank adapter and ABS cement",
+     "spec": "sink drain to grey tank and tank vent",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": "Generic plumbing aisle parts."
+    },
+    {
+     "item": "Valterra T1001VP Bladex 1-1/2 in waste gate valve",
+     "spec": "grey tank dump valve",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "etrailer",
+     "url": "https://www.etrailer.com/RV/Valterra/t1001vp.html",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Valterra A01-2001VP white lockable gravity/city water inlet hatch",
+     "spec": "exterior water fill",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "CamperID",
+     "url": "https://www.camperid.com/valterra/5-5-16-h-x-7-9-16-mpn-a01-2001vp.html",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. Optional if filling through the rear doors."
+    },
+    {
+     "item": "1-1/4 in or 1-3/8 in potable water fill hose, 5 ft, plus 1/2 in vent hose, 5 ft",
+     "spec": "hatch to tank fill and vent",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "RV retailer",
+     "url": "",
+     "notes": "Size to the hatch and tank ports."
+    },
+    {
+     "item": "Stainless hose clamps, assorted, 10 pc",
+     "spec": "fill, vent and drain hoses",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": ""
+    },
+    {
+     "item": "PTFE thread seal tape and pipe thread sealant (potable rated)",
+     "spec": "all threaded joints",
+     "qty": 1,
+     "unit": "set",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": ""
+    },
+    {
+     "item": "Camco TastePURE 25 ft drinking water hose, 5/8 in ID (22783)",
+     "spec": "filling the tank",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "Walmart",
+     "url": "https://www.walmart.com/ip/14504301",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Camco TastePURE inline water filter with hose protector (40043)",
+     "spec": "filter when filling",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Walmart",
+     "url": "https://www.walmart.com/ip/772156154",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "KUS S5U water level sender, 1.5 in NPT (optional)",
+     "spec": "fresh tank level; S&B specifies KUS S5U-15 for the 10-3002 tank",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 60.0,
+     "price_status": "estimated",
+     "vendor": "Van Land",
+     "url": "https://vanlandstore.com/products/kus-s5u-water-level-sender-with-1-5-npt-thread",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. Optional; needs a gauge or a Victron tank input. Set qty to 0 to omit."
+    },
+    {
+     "item": "1/2 in PEX pipe clamps/talons 20 pc, and 1/2 in foam pipe insulation 6 ft x 2",
+     "spec": "support and quiet the lines, insulate hot line",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": ""
+    },
+    {
+     "item": "Sikaflex 221 or similar polyurethane sealant, 10 oz",
+     "spec": "seal fill hatch and floor drain penetration",
+     "qty": 1,
+     "unit": "tube",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Amazon or marine store",
+     "url": "",
+     "notes": "May already be on hand from the fan/window phase."
+    },
+    {
+     "item": "14 AWG duplex wire 15 ft, 10 A fuse and lighted rocker switch",
+     "spec": "pump circuit",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 25.0,
+     "price_status": "estimated",
+     "vendor": "Marine or auto parts store",
+     "url": "",
+     "notes": "Skip if the electrical phase already provides a pump circuit and switch."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": "sink cutout, fill hatch opening"
+    },
+    {
+     "item": "Hole saw kit",
+     "common": true,
+     "notes": "drain and fill holes"
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "File and deburring tool",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Wire stripper and ratcheting crimper",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Digital multimeter",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "SharkBite 3/8, 1/2 and 3/4 in PEX copper crimp tool with go/no-go gauge (23383)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/SharkBite-3-8-in-1-2-in-and-3-4-in-PEX-Crimp-Tool-with-Integrated-Go-No-Go-Gauge-23383/202752472",
+     "notes": "Compact style fits inside cabinets. Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "SharkBite PEX pipe cutter (U701A)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/SharkBite-PEX-Pipe-Cutter-U701A/202685929",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Adjustable wrench 10 in and tongue-and-groove pliers 10 in (e.g. Channellock 430)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": "Faucet nuts, drain slip nuts, heater fittings."
+    }
+   ]
+  },
+  {
+   "phase_number": 13,
+   "phase_name": "Fridge and cooking",
+   "phase_notes": "Standard is an Isotherm Cruise 85 Elegance (3 cu ft, Secop BD35F compressor) built into the galley on its own fused 12 V circuit, plus a True Induction TI-1B 1,800 W drop-in single-burner induction cooktop on a 120 V outlet from the inverter. The compressor needs free airflow behind the cabinet (low inlet and high outlet grille); keep the 12 V run short and at least 10 AWG to avoid low-voltage cut-out. Cabinet opening is assumed to be cut in the cabinetry phase. Most prices other than the fridge are estimates because the shared web-fetch budget ran out.",
+   "tasks": [
+    {
+     "task": "Confirm cabinet opening against fridge cut-out dimensions; add floor/side cleats",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": "Cruise 85 is about 24.7 H x 18.7 W x 19.6 D in."
+    },
+    {
+     "task": "Cut and fit low and high ventilation grilles for the compressor",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Run a dedicated 10 AWG duplex circuit from the fuse block and terminate at the fridge",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Slide in fridge, fasten through the mounting flange, check door latch and swing",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    },
+    {
+     "task": "Cut countertop and drop in the induction cooktop; seal the edge; route cord to its outlet",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Follow the cutout template; leave the clearance below the unit the manual calls for."
+    },
+    {
+     "task": "Power up, check fridge pull-down, compressor current and cooktop under inverter load",
+     "hours_low": 0.25,
+     "hours_high": 0.5,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Isotherm Cruise 85 Elegance 12/24 V refrigerator/freezer, 3.0 cu ft",
+     "spec": "galley fridge",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 1375.2,
+     "price_status": "looked up",
+     "vendor": "Defender",
+     "url": "https://defender.com/en_us/isotherm-cruise-85-elegance-refrigerator-freezer",
+     "notes": "Page shows $1,375.20 to $1,492.45 by option and was out of stock when checked. AC/DC version at Fisheries Supply was $1,680 to $1,733 (https://fisheriessupply.com/isotherm-cruise-85-elegance-refrigerator). DC-only is all this build needs."
+    },
+    {
+     "item": "Reimo furniture ventilation grille 400 x 80 mm, white",
+     "spec": "low inlet and high outlet for compressor airflow",
+     "qty": 2,
+     "unit": "each",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Reimo",
+     "url": "https://www.reimo.com/us/camping-accessories/motorhome-interior-parts-campervan-furniture-parts/furniture-ventilation-grills/12386/ventilation-grille-400-x-80-mm-white?c=9",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. Ships from Germany; any louvered cabinet vent of similar open area works."
+    },
+    {
+     "item": "Ancor 10/2 AWG tinned safety duplex flat cable, 25 ft (124102)",
+     "spec": "dedicated fridge circuit",
+     "qty": 1,
+     "unit": "spool",
+     "unit_price": 50.0,
+     "price_status": "estimated",
+     "vendor": "Del City",
+     "url": "https://www.delcity.net/store/wire-cable/ancor-marine-grade-tinned-duplex-triplex-cable/safety-duplex-flat-boat/10-ga-25-ft/4710225/",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "15 A ATC blade fuses (5-pack) for the fuse block",
+     "spec": "fridge circuit protection",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 5.0,
+     "price_status": "estimated",
+     "vendor": "Auto parts store",
+     "url": "",
+     "notes": "Use the fuse size in the Isotherm manual."
+    },
+    {
+     "item": "Heat-shrink ring terminals and butt/spade connectors, 10-12 AWG, assorted",
+     "spec": "terminate fridge circuit",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Marine or auto parts store",
+     "url": "",
+     "notes": "May be on hand from the electrical phase."
+    },
+    {
+     "item": "Split loom 1/2 in, 10 ft, and cable clamps",
+     "spec": "protect fridge wiring through cabinets",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Auto parts store",
+     "url": "",
+     "notes": ""
+    },
+    {
+     "item": "True Induction TI-1B 12 in single-burner built-in induction cooktop, 1,800 W, 120 V",
+     "spec": "drop-in galley cooktop",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 200.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/306141204",
+     "notes": "Price not read today (shared web-fetch budget ran out); estimate from typical retail. Budget option: a portable Duxtop 1,800 W burner stored in a drawer (about $70 to $120)."
+    },
+    {
+     "item": "Leviton 15 A tamper-resistant duplex receptacle with box and cover",
+     "spec": "cooktop outlet inside the galley cabinet",
+     "qty": 1,
+     "unit": "set",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": "Skip if the electrical phase already places an outlet here."
+    },
+    {
+     "item": "Heat-resistant silicone sealant, clear, 2.8 oz (e.g. GE or Permatex)",
+     "spec": "bed the cooktop rim and seal the raw countertop edge",
+     "qty": 1,
+     "unit": "tube",
+     "unit_price": 8.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": "The TI-1B glass overlaps the cutout, so no separate trim ring is needed."
+    },
+    {
+     "item": "#10 x 3/4 in stainless pan-head screws, 25 pc",
+     "spec": "fasten fridge flange and vent grilles",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 6.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": ""
+    },
+    {
+     "item": "Southco M1 marine push-button cabinet latch (or similar positive latch)",
+     "spec": "hold-downs for the pan drawer and doors next to the fridge",
+     "qty": 2,
+     "unit": "each",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "Marine or van-parts retailer",
+     "url": "",
+     "notes": "Fridge door has its own travel latch."
+    },
+    {
+     "item": "Induction-compatible 10 in skillet (e.g. Lodge cast iron)",
+     "spec": "cookware check item",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 25.0,
+     "price_status": "estimated",
+     "vendor": "Any",
+     "url": "",
+     "notes": "Optional; cooktop only works with magnetic pans."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": "cooktop cutout and vent openings"
+    },
+    {
+     "item": "Oscillating multi-tool",
+     "common": true,
+     "notes": "vent openings in installed panels"
+    },
+    {
+     "item": "Drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Hole saw kit",
+     "common": true,
+     "notes": "wire pass-throughs"
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Random orbit sander",
+     "common": true,
+     "notes": "ease cutout edges"
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Wire stripper and ratcheting crimper",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Heat gun",
+     "common": true,
+     "notes": "heat-shrink terminals"
+    },
+    {
+     "item": "Digital multimeter",
+     "common": true,
+     "notes": "check voltage at fridge under load"
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}

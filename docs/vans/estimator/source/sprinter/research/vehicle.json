@@ -1,0 +1,349 @@
+{
+ "notes": "The current model year is 2027 and the 2500 Cargo 144 in High Roof AWD is still sold, with the High Output 4-cylinder diesel only, at $65,217 base MSRP (read on mbvans.com 23 Nov 2026). Selectable 4x4 with the 3.0 V6 diesel ran through model year 2022; from 2023 it is automatic AWD with the 2.0 4-cylinder (general knowledge, not checked on a source page). Used ranges come from 61 asking prices read on TrueCar and Kelley Blue Book results pages on 23 Nov 2026. Few are in the Bay Area, so expect to shop statewide or out of state, and California examples sit at the top of each range. Listing sites do not reliably show roof height, and asking prices above about $75,000 were left out as likely conversions.",
+ "options": [
+  {
+   "label": "New 2027 Sprinter 2500 Cargo 144 High Roof AWD diesel (High Output) - base MSRP",
+   "condition": "new",
+   "years": "2027",
+   "mileage": "0",
+   "price_low": 65217,
+   "price_high": 65217,
+   "price_typical": 65217,
+   "price_status": "looked up",
+   "source": "mbvans.com",
+   "url": "https://www.mbvans.com/en/sprinter/cargo-van",
+   "notes": "Base MSRP read from the mbvans.com cargo van page; excludes destination, options, tax and fees. AWD is only sold with the High Output diesel. Configurator link given by that page (not opened, select High Roof): https://www.mbvans.com/en/vehicles/build/sprinter/cargo-van/?variantType=dcaa2s"
+  },
+  {
+   "label": "New 2027 Sprinter 2500 Cargo 144 High Roof AWD diesel - as equipped with destination",
+   "condition": "new",
+   "years": "2027",
+   "mileage": "0",
+   "price_low": 68000,
+   "price_high": 80000,
+   "price_typical": 74000,
+   "price_status": "estimated",
+   "source": "mbvans.com base MSRP plus estimated destination and options",
+   "url": "https://www.mbvans.com/en/sprinter/cargo-van",
+   "notes": "Estimate = $65,217 looked-up base + roughly $2,300 destination (not confirmed this session; the page did not show it) + about $4,000 to $10,000 of common options (comfort/swivel seats, larger MBUX screen, driver-assist and parking packages, LED lights, cruise, roof rails, tow prep). Low end = base plus destination with almost no options. Confirm on the configurator or a dealer quote."
+  },
+  {
+   "label": "Used 2023-2025 Sprinter 2500 Cargo 144 High Roof AWD (4-cyl OM654), under 40k miles",
+   "condition": "used",
+   "years": "2023-2025",
+   "mileage": "5,000-40,000",
+   "price_low": 48000,
+   "price_high": 68000,
+   "price_typical": 60000,
+   "price_status": "looked up",
+   "source": "31 listings read on TrueCar and KBB results pages",
+   "url": "https://www.truecar.com/used-cars-for-sale/listings/mercedes-benz/sprinter-cargo-van/?driveTrain[]=AWD",
+   "notes": "16 TrueCar 2023-2025 2500 144 AWD diesel cargo vans under 40k miles ask $43k-$68k (median about $60.5k; the three cheapest are East Coast, western US ones run $55k-$68k), cross-checked against 8 KBB AWD/4WD rows within 500 mi of San Francisco ($48k-$70k) and 170 wb near matches ($54k-$66k). Listings priced above about $75k were treated as camper conversions and excluded; data feeds label the 144 as 'Standard Roof' so high roof is not confirmed per van. Roof height is not confirmed per listing, so check each van."
+  },
+  {
+   "label": "Used 2019-2022 Sprinter 2500 Cargo 144 High Roof 4x4 (VS30 body, 3.0 V6 diesel), 40k-100k miles",
+   "condition": "used",
+   "years": "2019-2022",
+   "mileage": "40,000-100,000",
+   "price_low": 45000,
+   "price_high": 57000,
+   "price_typical": 50000,
+   "price_status": "looked up",
+   "source": "16 listings read on TrueCar and KBB results pages",
+   "url": "https://www.truecar.com/used-cars-for-sale/listings/mercedes-benz/sprinter-cargo-van/?driveTrain[]=4WD",
+   "notes": "7 TrueCar 2020-2022 2500 144 4x4 V6 diesel cargo vans at 49k-85k miles ask $45k-$56k, plus KBB 4WD rows in the mileage band at $48.6k-$57k (median of the 10 in-band asks about $48.3k; the two California-area ones are $56k-$57k). Higher-mileage (110k-127k) examples drop to $29k-$45k; listings above about $75k were treated as conversions and excluded. Roof height is not confirmed per listing, so check each van."
+  },
+  {
+   "label": "Used 2015-2018 Sprinter 2500 Cargo 144 High Roof 4x4 (NCV3 body, 3.0 V6 diesel), 80k-180k miles",
+   "condition": "used",
+   "years": "2015-2018",
+   "mileage": "80,000-180,000",
+   "price_low": 24000,
+   "price_high": 46000,
+   "price_typical": 38000,
+   "price_status": "looked up",
+   "source": "14 listings read on TrueCar and KBB results pages",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca?driveGroup=AWD4WD&startYear=2015&endYear=2018&searchRadius=0",
+   "notes": "12 KBB/Autotrader-feed 2015-2018 Sprinter 2500 4WD listings at 80k-156k miles ask $23.9k-$55.9k (median about $41k; dealer-only median about $38k), but that page does not show body, roof or wheelbase, so all are labelled near matches; private-seller asks of $50k-$56k are probably partly built out and sit above the stated range. Only one near-SF example (2016, 110k mi, $50,000 private). Supply is thin: about 17 such vans nationwide. Roof height is not confirmed per listing, so check each van."
+  }
+ ],
+ "example_listings": [
+  {
+   "band_label": "2023-2025 AWD: 2500 cargo 144 AWD 2.0 diesel HO (TrueCar AWD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2024,
+   "miles": 29854,
+   "price": 63248,
+   "location": "Sacramento, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1W4NBVY6RT183448/2024-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2023-2025 AWD: 2500 cargo 144 AWD 2.0 diesel HO (TrueCar AWD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2023,
+   "miles": 36263,
+   "price": 58245,
+   "location": "Fontana, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1Y4NBVY4PT142661/2023-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2023-2025 AWD: 2500 cargo 144 AWD 2.0 diesel HO (TrueCar AWD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2025,
+   "miles": 9775,
+   "price": 58065,
+   "location": "Costa Mesa, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1Y4NBVY2ST210948/2025-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2023-2025 AWD: 2500 cargo 144 AWD 2.0 diesel HO (TrueCar AWD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2023,
+   "miles": 31822,
+   "price": 68244,
+   "location": "Fontana, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1W4NBVYXPT126182/2023-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2023-2025 AWD: NEAR MATCH (170 wb): 2500 cargo 170 high roof AWD diesel (near match)",
+   "year": 2024,
+   "miles": 24812,
+   "price": 60065,
+   "location": "Fontana, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1W4NCVY5RT158000/2024-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2023-2025 AWD: NEAR MATCH (170 wb): 2500 cargo 170 high roof AWD diesel (near match)",
+   "year": 2025,
+   "miles": 6612,
+   "price": 66245,
+   "location": "Fontana, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1Y4NCVY5ST221187/2025-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2023-2025 AWD: NEAR MATCH (170 wb): 2500 cargo 170 high roof AWD diesel (near match)",
+   "year": 2024,
+   "miles": 31710,
+   "price": 58065,
+   "location": "Fontana, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1Y4NCVY9RT193338/2024-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2019-2022 4x4: 2500 cargo 144 4x4 3.0 V6 diesel (TrueCar 4WD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2022,
+   "miles": 52570,
+   "price": 56245,
+   "location": "Fontana, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1W4EBVY5NT115328/2022-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2019-2022 4x4: NEAR MATCH (over 100k miles): 2500 cargo 144 4x4 V6 diesel (near match)",
+   "year": 2019,
+   "miles": 119458,
+   "price": 44905,
+   "location": "Fontana, CA",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/WD4FF0CD5KT016497/2019-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2019-2022 4x4: 2500 cargo 144 4x4 3.0 V6 diesel (TrueCar 4WD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2020,
+   "miles": 60135,
+   "price": 46900,
+   "location": "Denver, CO",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1W4EBVY6LT023352/2020-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2019-2022 4x4: 2500 cargo 144 4x4 3.0 V6 diesel (TrueCar 4WD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2022,
+   "miles": 85265,
+   "price": 45900,
+   "location": "Denver, CO",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1W4EBVY1NT106237/2022-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2019-2022 4x4: NEAR MATCH (under 40k miles): 2500 cargo 144 4x4 V6 diesel (near match)",
+   "year": 2022,
+   "miles": 26544,
+   "price": 55177,
+   "location": "Hillsboro, OR",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1Y4EBVY2NT096292/2022-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2019-2022 4x4: 2500 cargo 144 4x4 3.0 V6 diesel (TrueCar 4WD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2020,
+   "miles": 48890,
+   "price": 55415,
+   "location": "Bayonne, NJ",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1W4EBVY5LT021107/2020-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2019-2022 4x4: 2500 cargo 144 4x4 3.0 V6 diesel (TrueCar 4WD cargo-van results; feed labels roof 'Standard Roof', roof height not independently confirmed)",
+   "year": 2022,
+   "miles": 61650,
+   "price": 46239,
+   "location": "Melbourne, FL",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/W1Y4EBVY7NT113958/2022-mercedes-benz-sprinter-cargo-van/",
+   "seen": "page"
+  },
+  {
+   "band_label": "2015-2018 4x4: NEAR MATCH (170 wb crew, under 80k miles, listing marked no longer available): 2017 2500 170 high roof 4x4 empty van, Pacific Auto Center (near match)",
+   "year": 2017,
+   "miles": 72834,
+   "price": 49995,
+   "location": "Fontana, CA",
+   "url": "https://comvoy.com/work-van/Fontana-CA/used-2017-Mercedes-Benz-Sprinter-2500-empty-cargo-van-10866273",
+   "seen": "page"
+  },
+  {
+   "band_label": "2015-2018 4x4: NEAR MATCH (body/roof/wheelbase not shown): Sprinter 2500 AWD/4WD on KBB results; no per-listing URL shown, url is the results page; mileage rounded; may duplicate a TrueCar row; private-seller vans may be partly built out (near match)",
+   "year": 2015,
+   "miles": 108000,
+   "price": 45000,
+   "location": "Private seller, 451 mi from SF",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca?driveGroup=AWD4WD&startYear=2015&endYear=2018&searchRadius=0",
+   "seen": "page"
+  },
+  {
+   "band_label": "2015-2018 4x4: NEAR MATCH (body/roof/wheelbase not shown): Sprinter 2500 AWD/4WD on KBB results; no per-listing URL shown, url is the results page; mileage rounded; may duplicate a TrueCar row; private-seller vans may be partly built out (near match)",
+   "year": 2016,
+   "miles": 151000,
+   "price": 37698,
+   "location": "Corwin Toyota Boulder (CO), 935 mi from SF",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca?driveGroup=AWD4WD&startYear=2015&endYear=2018&searchRadius=0",
+   "seen": "page"
+  },
+  {
+   "band_label": "2015-2018 4x4: NEAR MATCH (body/roof/wheelbase not shown): Sprinter 2500 AWD/4WD on KBB results; no per-listing URL shown, url is the results page; mileage rounded; may duplicate a TrueCar row; private-seller vans may be partly built out (near match)",
+   "year": 2016,
+   "miles": 83000,
+   "price": 43991,
+   "location": "Rocky Mountain Truck Stop, 1,493 mi from SF",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca?driveGroup=AWD4WD&startYear=2015&endYear=2018&searchRadius=0",
+   "seen": "page"
+  },
+  {
+   "band_label": "2015-2018 4x4: NEAR MATCH (body/roof/wheelbase not shown): Sprinter 2500 AWD/4WD on KBB results; no per-listing URL shown, url is the results page; mileage rounded; may duplicate a TrueCar row; private-seller vans may be partly built out (near match)",
+   "year": 2016,
+   "miles": 85000,
+   "price": 55900,
+   "location": "Private seller, 317 mi from SF",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca?driveGroup=AWD4WD&startYear=2015&endYear=2018&searchRadius=0",
+   "seen": "page"
+  },
+  {
+   "band_label": "2015-2018 4x4: NEAR MATCH (body/roof/wheelbase not shown): Sprinter 2500 AWD/4WD on KBB results; no per-listing URL shown, url is the results page; mileage rounded; may duplicate a TrueCar row; private-seller vans may be partly built out (near match)",
+   "year": 2016,
+   "miles": 110000,
+   "price": 50000,
+   "location": "Private seller, 11 mi from SF",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca?driveGroup=AWD4WD&startYear=2015&endYear=2018&searchRadius=0",
+   "seen": "page"
+  },
+  {
+   "band_label": "2015-2018 4x4: NEAR MATCH (body/roof/wheelbase not shown): Sprinter 2500 AWD/4WD on KBB results; no per-listing URL shown, url is the results page; mileage rounded; may duplicate a TrueCar row; private-seller vans may be partly built out (near match)",
+   "year": 2018,
+   "miles": 135000,
+   "price": 43500,
+   "location": "Private seller, 820 mi from SF",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca?driveGroup=AWD4WD&startYear=2015&endYear=2018&searchRadius=0",
+   "seen": "page"
+  }
+ ],
+ "listing_search_urls": [
+  {
+   "bands": "all (filter by year; the only AWD/4WD-filtered search URL found)",
+   "site": "Autotrader",
+   "url": "https://www.autotrader.com/cars-for-sale/awd-4wd/mercedes-benz/sprinter",
+   "opened": false,
+   "notes": "Nationwide AWD/4WD Sprinter search from search results; enter a Bay Area ZIP on the page."
+  },
+  {
+   "bands": "all",
+   "site": "CarGurus",
+   "url": "https://www.cargurus.com/Cars/l-Used-Mercedes-Benz-Sprinter-Cargo-Mill-Valley-d2219_L2885",
+   "opened": true,
+   "notes": "Sprinter Cargo near Mill Valley/SF, 384 results; set drivetrain filter to AWD/4WD."
+  },
+  {
+   "bands": "all",
+   "site": "TrueCar",
+   "url": "https://truecar.com/used-cars-for-sale/listings/mercedes-benz/sprinter-cargo-van/body-van/location-san-francisco-ca",
+   "opened": true,
+   "notes": "Sprinter Cargo Van near San Francisco; mostly RWD and many out-of-state."
+  },
+  {
+   "bands": "all",
+   "site": "Cars.com",
+   "url": "https://www.cars.com/shopping/mercedes_benz-sprinter_2500/san_francisco-ca/",
+   "opened": false,
+   "notes": "Sprinter 2500 near San Francisco."
+  },
+  {
+   "bands": "all",
+   "site": "Kelley Blue Book",
+   "url": "https://www.kbb.com/cars-for-sale/used/mercedes-benz/sprinter/2500/san-francisco-ca",
+   "opened": false,
+   "notes": "Used Sprinter 2500 near San Francisco."
+  },
+  {
+   "bands": "2019-2022",
+   "site": "Autotrader",
+   "url": "https://www.autotrader.com/cars-for-sale/2019/mercedes-benz/sprinter/san-francisco-ca",
+   "opened": false,
+   "notes": "2019 Sprinter near San Francisco; change the year on the page."
+  }
+ ],
+ "purchase_costs": [
+  {
+   "item": "CA sales/use tax",
+   "value": 0.0925,
+   "kind": "rate",
+   "price_status": "estimated",
+   "notes": "General knowledge, not looked up. Charged on the price at the rate where the van is registered: about 8.625% in San Francisco, roughly 9.1% to 10.75% in other Bay Area cities. Use tax at the same rate applies to private-party and out-of-state purchases (paid at DMV)."
+  },
+  {
+   "item": "Registration, title and license fees, first year - new van (~$74k)",
+   "value": 900,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "General knowledge. Vehicle license fee 0.65% of value (about $480) plus base registration, CHP, county and transportation-improvement fees, plus commercial weight fee because a cargo van is registered commercial in California. Range roughly $700 to $1,100."
+  },
+  {
+   "item": "Registration transfer, title and license fees, first year - used van (~$35k-$57k)",
+   "value": 600,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "General knowledge. Range roughly $400 to $850 depending on value and remaining registration; includes about $15 transfer and about $27 title fees."
+  },
+  {
+   "item": "Dealer documentation fee",
+   "value": 85,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "General knowledge: California caps the dealer doc fee at $85; verify the current cap. None on a private sale."
+  },
+  {
+   "item": "Tire fee and electronic filing fee (dealer purchase)",
+   "value": 45,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "General knowledge: $1.75 per new tire plus an electronic registration filing fee of about $35."
+  },
+  {
+   "item": "Pre-purchase inspection (used)",
+   "value": 400,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "General knowledge: Sprinter specialist inspection with diagnostic scan, typically $250 to $500. In California the seller must supply a valid smog certificate for diesels (1998 and newer, under 14,000 lb GVWR)."
+  }
+ ]
+}

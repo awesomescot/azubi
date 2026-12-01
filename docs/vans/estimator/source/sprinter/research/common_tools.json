@@ -1,0 +1,254 @@
+{
+ "tools": [
+  {
+   "item": "Cordless drill and impact driver kit",
+   "product": "DeWalt DCK240C2 20V MAX drill/driver + impact driver combo kit (2x 1.3Ah batteries, charger, bag)",
+   "qty": 1,
+   "unit_price": 134.1,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/DEWALT-20-Volt-MAX-Lithium-Ion-Cordless-Drill-Driver-and-Impact-Combo-Kit-2-Tool-with-2-Batteries-1-3Ah-Charger-and-Bag-DCK240C2/204373168",
+   "notes": "Sale price today (list $239.00). The two 1.3Ah batteries also run the tool-only DeWalt 20V saws/sander below but are small; a 5Ah battery (about $100 to $150) is a worthwhile add and is not included in this line."
+  },
+  {
+   "item": "Jigsaw",
+   "product": "DeWalt DCS334B 20V MAX XR brushless jigsaw (tool only)",
+   "qty": 1,
+   "unit_price": 239.0,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://homedepot.com/p/DEWALT-20V-MAX-XR-Cordless-Brushless-Jigsaw-Tool-Only-DCS334B/305966991",
+   "notes": "Tool only; uses the drill kit batteries. Buy fine-tooth metal T-shank blades for cutting the roof fan and window openings (blades not included in price)."
+  },
+  {
+   "item": "Circular saw with guide rail",
+   "product": "DeWalt DCS570B 20V MAX XR 7-1/4 in circular saw (tool only) + Kreg Accu-Cut KMA2700 50 in guide track",
+   "qty": 1,
+   "unit_price": 357.97,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/DEWALT-20-Volt-MAX-XR-Cordless-Brushless-7-1-4-in-Circular-Saw-Tool-Only-DCS570B/301547529",
+   "notes": "One line for two products: saw $259.00 + Kreg Accu-Cut track $98.97 (https://www.homedepot.com/p/Kreg-50-in-Accu-Cut-Aluminum-Circular-Saw-Track-KMA2700/302781729), both read at Home Depot today. Saw is tool only and wants a 5Ah battery for plywood rips. Acetool listed the Kreg track at $89.99."
+  },
+  {
+   "item": "Oscillating multi-tool",
+   "product": "DeWalt DCS356B 20V MAX XR brushless 3-speed oscillating multi-tool (tool only)",
+   "qty": 1,
+   "unit_price": 169.0,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/DEWALT-20V-MAX-XR-Cordless-Brushless-3-Speed-Oscillating-Multi-Tool-Tool-Only-DCS356B/309250506",
+   "notes": "Tool only; uses the drill kit batteries."
+  },
+  {
+   "item": "Random orbit sander",
+   "product": "DeWalt DCW210B 20V MAX XR brushless 5 in random orbital sander (tool only)",
+   "qty": 1,
+   "unit_price": 99.0,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/DEWALT-20V-MAX-XR-Cordless-Brushless-5-in-Random-Orbital-Sander-Tool-Only-DCW210B/305585327",
+   "notes": "Sale price today (list $149.00). Tool only; sanding discs not included."
+  },
+  {
+   "item": "Drill bit set",
+   "product": "DeWalt DW1361 titanium nitride coated pilot point drill bit set, 21-piece",
+   "qty": 1,
+   "unit_price": 26.97,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/DEWALT-Titanium-Nitride-Coated-Pilot-Point-Drill-Bit-Set-21-Piece-DW1361/202279642",
+   "notes": "Fine for van sheet metal and wood. A cobalt set (DeWalt DD4069, 29-piece) is the upgrade if drilling much stainless or frame steel."
+  },
+  {
+   "item": "Step drill bit set",
+   "product": "Milwaukee 48-89-9221 black oxide step drill bit set, 3-piece",
+   "qty": 1,
+   "unit_price": 74.97,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Milwaukee-Black-Oxide-Step-Drill-Bit-Set-3-Piece-48-89-9221/205124282",
+   "notes": "Sale price today (list $114.97). Used for clean round holes in sheet metal (cable glands, rivet nut holes)."
+  },
+  {
+   "item": "Hole saw kit",
+   "product": "Milwaukee 49-22-4025 Hole Dozer bi-metal hole saw set, 13-piece",
+   "qty": 1,
+   "unit_price": 99.97,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Milwaukee-Hole-Dozer-General-Purpose-Bi-Metal-Hole-Saw-Set-13-Piece-49-22-4025/202327772",
+   "notes": "Check that the set covers the sizes your heater, shore inlet and plumbing fittings call for; a single odd-size hole saw is about $15 to $25 extra."
+  },
+  {
+   "item": "Socket and wrench set",
+   "product": "Husky H270BOTBCB 270-piece mechanics tool set, 1/4, 3/8 and 1/2 in drive, with case",
+   "qty": 1,
+   "unit_price": 198.58,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Husky-1-4-in-3-8-in-and-1-2-in-Drive-Mechanics-Tool-Set-with-Build-Out-Tool-Case-270-Piece-H270BOTBCB/326278535",
+   "notes": "Page did not show a piece-by-piece list; confirm it includes metric combination wrenches before buying."
+  },
+  {
+   "item": "Torx and screwdriver bit set",
+   "product": "Neiko 10083A 60-piece Torx / E-Torx bit socket set + DeWalt DWAMI40 MAX IMPACT 40-piece screwdriving bit set",
+   "qty": 1,
+   "unit_price": 81.35,
+   "price_status": "looked up",
+   "vendor": "Zoro / Home Depot",
+   "url": "https://www.zoro.com/neiko-torx-bit-socket-and-external-torx-socket-set-s2-and-crv-steel-10083a/i/G421697268/",
+   "notes": "One line for two products: Neiko set $54.59 at Zoro (Torx T6 to T70, tamper Torx, Torx-plus, and E-Torx sockets E4 to E24, which Sprinter seat, trim and body fasteners need) + DeWalt driver bit set $26.76 at Home Depot (https://www.homedepot.com/p/DEWALT-MAX-IMPACT-Screwdriving-Set-40-Piece-DWAMI40/311528454). Both read today."
+  },
+  {
+   "item": "Trim removal tool kit",
+   "product": "GOOACC 5-piece no-scratch auto trim removal pry tool kit",
+   "qty": 1,
+   "unit_price": 8.99,
+   "price_status": "looked up",
+   "vendor": "Walmart",
+   "url": "https://www.walmart.com/ip/8657772621",
+   "notes": "Plastic pry tools only. A metal clip-puller plier (about $10) helps with Sprinter panel clips and is not included."
+  },
+  {
+   "item": "Tape measure",
+   "product": "Stanley FATMAX 33-725Y 25 ft tape measure",
+   "qty": 1,
+   "unit_price": 26.97,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Stanley-FATMAX-25-ft-x-1-1-4-in-Tape-Measure-33-725Y/100052995",
+   "notes": ""
+  },
+  {
+   "item": "Speed square and level",
+   "product": "Swanson S0101-C 7 in Speed Square + Empire E75.24 24 in box level",
+   "qty": 1,
+   "unit_price": 48.44,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Swanson-7-in-Speed-Square-Rafter-Carpenter-Square-Layout-Tool-with-Black-Gradations-and-Speed-Clip-S0101-C/312986101",
+   "notes": "One line for two products: square $15.47 + level $32.97 (https://www.homedepot.com/p/Empire-24-in-Box-Level-E75-24/207024928), both read today."
+  },
+  {
+   "item": "Utility knife",
+   "product": "Milwaukee 48-22-1502 FASTBACK folding utility knife with blade storage",
+   "qty": 1,
+   "unit_price": 16.97,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Milwaukee-FASTBACK-Folding-Utility-Knife-with-Blade-Storage-and-General-Purpose-Blade-48-22-1502/309350822",
+   "notes": "Buy a pack of spare blades; insulation and flooring dull them fast."
+  },
+  {
+   "item": "Caulk gun",
+   "product": "Husky 19PT0902 10 oz heavy-duty high-leverage drip-free caulk gun",
+   "qty": 1,
+   "unit_price": 19.98,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Husky-10-oz-Heavy-Duty-High-Leverage-Drip-Free-Caulk-Gun-19PT0902/314993814",
+   "notes": "Switchable 9:1 / 18:1 thrust; the 18:1 setting is needed for thick Sikaflex-type adhesive sealants."
+  },
+  {
+   "item": "Bar clamps",
+   "product": "Irwin QUICK-GRIP 1964745 12 in one-handed mini bar clamp, 2-pack",
+   "qty": 2,
+   "unit_price": 25.0,
+   "price_status": "estimated",
+   "vendor": "Zoro",
+   "url": "https://zoro.com/irwin-12-bar-clamp-high-impact-plastic-resin-handle-and-2-716-in-throat-depth-2-pk-1964745/i/G5478439",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. Qty 2 packs = 4 clamps, the minimum for cabinet assembly."
+  },
+  {
+   "item": "Shop vacuum",
+   "product": "RIDGID HD06001 6 gal 3.5 peak HP NXT wet/dry shop vacuum",
+   "qty": 1,
+   "unit_price": 79.98,
+   "price_status": "looked up",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/RIDGID-6-Gallon-3-5-Peak-HP-NXT-Wet-Dry-Shop-Vacuum-with-Filter-Locking-Hose-and-Accessories-HD06001/306256721",
+   "notes": "Vacuum metal shavings right after every cut or drill to prevent rust spots."
+  },
+  {
+   "item": "Safety glasses and hearing protection",
+   "product": "3M SecureFit 400 clear anti-fog safety glasses (SF400C-LV-4-PS) + 3M Pro-Grade earmuff (90565)",
+   "qty": 1,
+   "unit_price": 34.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/3M-SecureFit-400-Clear-Anti-Fog-Safety-Glasses-SF400C-LV-4-PS/300575488",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. One line for two products: glasses about $9 + earmuffs about $25 (https://www.homedepot.com/p/3M-Lawn-and-Garden-Pro-Grade-Red-and-Black-Cup-Earmuff-90565-LG4DC-PS/300575536)."
+  },
+  {
+   "item": "Respirator",
+   "product": "3M 6211PA1-A OV/P95 paint project reusable half-face respirator, medium",
+   "qty": 1,
+   "unit_price": 40.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot",
+   "url": "https://homedepot.com/p/3M-OV-P95-Paint-Project-Reusable-Respirator-Mask-Size-Medium-TO-OV-P95-Paint-Project-Reusable-Respirator-Size-Medium-6211PA1-A/100653900",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. Organic vapor cartridges with P95 prefilters cover adhesives, primers and sanding dust."
+  },
+  {
+   "item": "Work gloves",
+   "product": "Milwaukee 48-22-8932-X3 Level 3 cut-resistant nitrile dipped work gloves, large, 3-pack",
+   "qty": 1,
+   "unit_price": 20.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot",
+   "url": "https://homedepot.com/p/Milwaukee-Large-Red-Nitrile-Level-3-Cut-Resistant-Dipped-Work-Gloves-3-Pack-48-22-8932-X3/320193563",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. Cut-resistant gloves matter when handling freshly cut sheet metal. Pick your size."
+  },
+  {
+   "item": "File and deburring tool",
+   "product": "Husky swivel blade deburring tool (80-531-111) + Nicholson 8 in half-round bastard handled file",
+   "qty": 1,
+   "unit_price": 27.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot / Do it Best",
+   "url": "https://www.homedepot.com/p/Husky-Deburring-Tool-80-531-111/304583908",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. One line for two products: deburring tool about $13 + file about $14 (https://www.doitbest.com/product/322091/nicholson-8-in-half-round-bastard-handled-file-322091/)."
+  },
+  {
+   "item": "Digital multimeter",
+   "product": "Klein Tools MM420 auto-ranging TRMS digital multimeter, 600 V",
+   "qty": 1,
+   "unit_price": 60.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Klein-Tools-600-Volt-Digital-Multimeter-TRMS-Auto-Ranging-Temp-MM420/320822810",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. Measures DC volts, continuity and 10 A DC current, enough for 12 V system checks."
+  },
+  {
+   "item": "Wire stripper and ratcheting crimper",
+   "product": "Klein Tools 11055 wire stripper/cutter + Titan 11477 ratcheting wire terminal crimper (22-10 AWG insulated terminals)",
+   "qty": 1,
+   "unit_price": 51.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot / Zoro",
+   "url": "https://www.homedepot.com/p/Klein-Tools-Solid-and-Stranded-Copper-Wire-Stripper-and-Cutter-11055/100630708",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. One line for two products: stripper about $23 + crimper about $28 (https://zoro.com/titan-ratcheting-wire-terminal-crimper-11477/i/G6433780). Large battery-cable lugs need the separate lug crimper listed in the electrical phase."
+  },
+  {
+   "item": "Heat gun",
+   "product": "Makita HG6530VK 13 A variable temperature heat gun with case",
+   "qty": 1,
+   "unit_price": 90.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Makita-13-Amp-Variable-Temperature-Heat-Gun-with-Case-HG6530VK/309602740",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. Corded (120 V). Used for heat-shrink terminals and forming vinyl or edge banding."
+  },
+  {
+   "item": "Step ladder or work platform",
+   "product": "Gorilla Ladders GLA-3-2 3-step aluminum step stool ladder, 250 lb Type I",
+   "qty": 1,
+   "unit_price": 50.0,
+   "price_status": "estimated",
+   "vendor": "Home Depot",
+   "url": "https://www.homedepot.com/p/Gorilla-Ladders-3-Step-Aluminum-Step-Stool-Ladder-250-lbs-Type-I-Duty-Rating-9ft-Reach-Height-GLA-3-2/310833462",
+   "notes": "Price not read: shared web-fetch budget ran out before this page could be opened; estimate from typical retail. URL is the real product page from search results. Enough for interior ceiling work. Roof work on a high-roof Sprinter (about 9 ft) needs a taller ladder, about 8 ft step or an extension ladder, which this line does not cover."
+  }
+ ]
+}
