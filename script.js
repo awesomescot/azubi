@@ -91,3 +91,18 @@ document.querySelectorAll('form').forEach(function (f) {
     });
   });
 });
+
+// Class details. A link such as /vans/#electrical opens that class, and
+// opening a class puts its name in the address so the link can be shared.
+function openClassFromAddress() {
+  var id = location.hash.slice(1);
+  var el = id && document.getElementById(id);
+  if (el && el.classList.contains('klass')) { el.open = true; el.scrollIntoView(); }
+}
+openClassFromAddress();
+window.addEventListener('hashchange', openClassFromAddress);
+document.querySelectorAll('.klass').forEach(function (k) {
+  k.addEventListener('toggle', function () {
+    if (k.open && history.replaceState) history.replaceState(null, '', '#' + k.id);
+  });
+});
