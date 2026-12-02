@@ -1,0 +1,606 @@
+{
+ "notes": "Production is over: GM suspended BrightDrop output at CAMI (Ingersoll, Ontario) in May 2025 and confirmed on 21 Oct 2025 that it was ending for good, so 2025 is effectively the last model year on lots (a 2026 spec sheet and body builder manual exist, but no 2026 vans turned up in listings); what is for sale in late 2026 is leftover stock, about 2,400 new units at US dealers as of June 2026. Sticker is about $68k to $80k, but the real market is roughly half that: hundreds of 2024/2025 vans with under 100 miles are titled 'used' at $33k to $40k, and lightly used 2023/2024 600s in California run $27k to $33k. Keep the 400 as the reference (238.6 in long, about the footprint of a 144 Sprinter, 117.5 in cargo floor, 83.7 in wall to wall so a bed fits crosswise), but note the 600 is cheaper and far more common used in California; every listing found within reach of the Bay Area (Sacramento, Elk Grove, Modesto) was a 600. Biggest surprises: the box is composite panels on aluminum/steel framing, not a steel unibody, so Sprinter insulation, window and cabinet-mount methods do not transfer; there is no cargo side door and the rear is a roll-up door; payload on a 9,990 lb GVWR AWD Max Range van is only 1,420 to 1,770 lb; and the van gives a camper very little power (two 400 W outlets and two 30 A 12 V upfitter circuits) unless it has the rare 7.2 kW Offboard Power option. No listing over 40k miles was found in California and only two nationwide, so that band is thin and estimated. The brightdropforum.com build threads and YouTube build videos could not be opened (site errors / rate limit), so house-power and heat practice is partly inferred from GM documents and commercial builders.",
+ "reference_model": "400: same parking footprint as the Sprinter 144 and enough floor for the same layout, with 250 to 350 lb more payload than a 600; price it as a near-new 2024/2025 400 AWD at about $37k, and treat a used California 600 at about $30k as the budget alternative.",
+ "options": [
+  {
+   "label": "New 2025 BrightDrop 400, dealer sticker",
+   "condition": "new",
+   "years": "2025",
+   "mileage": "0-10",
+   "price_low": 67925,
+   "price_high": 80535,
+   "price_typical": 73057,
+   "price_status": "looked up",
+   "source": "KBB Los Angeles results and Comvoy California results (Chevrolet of Puente Hills $73,057, MSRP shown $72,935; Rotolo Chevrolet Fontana $68,310 to $80,535); GM Authority gives 400 FWD MSRP $67,925 including $3,325 destination",
+   "url": "https://www.comvoy.com/vehicles/chevrolet/brightdrop-400/california-5h7z",
+   "notes": "Sticker only. GM Authority reported $28,000 customer cash in June 2026 (not re-confirmed for November; Novato Chevrolet's offers page showed no BrightDrop cash offer when opened). With that cash a new-titled 400 is about $40k to $52k. chevrolet.com no longer shows BrightDrop pricing on its commercial page."
+  },
+  {
+   "label": "New 2025 BrightDrop 600, dealer sticker",
+   "condition": "new",
+   "years": "2025",
+   "mileage": "0-10",
+   "price_low": 70550,
+   "price_high": 72055,
+   "price_typical": 72050,
+   "price_status": "looked up",
+   "source": "Comvoy, Rotolo Chevrolet Fontana CA (27 units at $70,550 to $72,055); American Chevrolet Modesto lists two new 600s 'contact for price'",
+   "url": "https://www.comvoy.com/vehicles/chevrolet/brightdrop-600/california/san-francisco-5h87",
+   "notes": "Sticker only; same $28,000 customer cash caveat as the 400. Modesto is the closest new stock to the Bay Area that was found."
+  },
+  {
+   "label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "condition": "used",
+   "years": "2024-2025",
+   "mileage": "0-5,000",
+   "price_low": 32991,
+   "price_high": 47438,
+   "price_typical": 37000,
+   "price_status": "looked up",
+   "source": "KBB nationwide 400 results (196 matches) and KBB 2025 results; CarGurus",
+   "url": "https://www.kbb.com/cars-for-sale/all/chevrolet/brightdrop/400",
+   "notes": "Most have single- or double-digit miles. Cluster is $36k to $40k; Sierra Chevrolet of Monrovia CA $36,119 to $37,099. A few dealers still ask $55k+. None found in the Bay Area: expect a trip to Southern California or shipping (about $800 to $1,500 estimated)."
+  },
+  {
+   "label": "Near-new 600 (under 5k miles)",
+   "condition": "used",
+   "years": "2023-2025",
+   "mileage": "0-5,000",
+   "price_low": 29977,
+   "price_high": 52325,
+   "price_typical": 34000,
+   "price_status": "looked up",
+   "source": "KBB used 600 results (438 matches), Autotrader Sacramento, Carfax, CarGurus",
+   "url": "https://www.kbb.com/cars-for-sale/used/chevrolet/brightdrop/600",
+   "notes": "Northern California: Elk Grove Chevrolet has a row of 2023 600s with 400 to 6,000 miles at $32,670 to $33,949. Carlsbad CA $29,995 at 2k miles."
+  },
+  {
+   "label": "Used 400, 5k to 40k miles",
+   "condition": "used",
+   "years": "2024-2025",
+   "mileage": "5,000-40,000",
+   "price_low": 32977,
+   "price_high": 40597,
+   "price_typical": 35000,
+   "price_status": "looked up",
+   "source": "KBB nationwide 400 results",
+   "url": "https://www.kbb.com/cars-for-sale/all/chevrolet/brightdrop/400",
+   "notes": "Thin band: only two examples seen (2024, 9k mi, $32,977; 2025, 25k mi, $40,597 in Hollywood FL). Driven 400s are rare because few were sold to fleets; typical is a judgment from those two."
+  },
+  {
+   "label": "Used 600, 5k to 40k miles",
+   "condition": "used",
+   "years": "2023-2024",
+   "mileage": "5,000-40,000",
+   "price_low": 27474,
+   "price_high": 44886,
+   "price_typical": 30000,
+   "price_status": "looked up",
+   "source": "KBB Los Angeles results, Autotrader Sacramento results, TrueCar",
+   "url": "https://www.kbb.com/cars-for-sale/all/chevrolet/brightdrop/los-angeles-ca?zip=90012",
+   "notes": "Best-supplied band in California: eight 600s around Los Angeles at $27,474 to $31,074 with 9k to 27k miles; Sacramento area 34k miles at $29,980. Cheapest way into a BrightDrop."
+  },
+  {
+   "label": "Used 600, over 40k miles / ex-fleet",
+   "condition": "used",
+   "years": "2023-2024",
+   "mileage": "40,000+",
+   "price_low": 25000,
+   "price_high": 35393,
+   "price_typical": 29000,
+   "price_status": "estimated",
+   "source": "Carfax (only two found: 2024 Zevo 600, 48,974 and 54,136 miles, $35,393 each, Swanton OH, minor damage reported, commercial use)",
+   "url": "https://www.carfax.com/Used-BrightDrop_m581",
+   "notes": "High-mile BrightDrops barely exist yet. The two seen are priced above low-mile vans, so the asking price is not a market price; low and typical are estimates set just under the 5k-40k band. No 400 found in this band."
+  },
+  {
+   "label": "Used 400, over 40k miles",
+   "condition": "used",
+   "years": "2024",
+   "mileage": "40,000+",
+   "price_low": 25000,
+   "price_high": 33000,
+   "price_typical": 29000,
+   "price_status": "estimated",
+   "source": "No listing found on KBB, Autotrader, Carfax, CarGurus or TrueCar",
+   "url": "https://www.kbb.com/cars-for-sale/all/chevrolet/brightdrop/400",
+   "notes": "Estimated only. Do not plan on finding one."
+  }
+ ],
+ "example_listings": [
+  {
+   "band_label": "New 2025 BrightDrop 400, dealer sticker",
+   "year": 2025,
+   "miles": 5,
+   "price": 73057,
+   "location": "Chevrolet of Puente Hills, City of Industry CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/793735977",
+   "seen": "page"
+  },
+  {
+   "band_label": "New 2025 BrightDrop 400, dealer sticker",
+   "year": 2025,
+   "miles": 0,
+   "price": 68310,
+   "location": "Rotolo Chevrolet, Fontana CA",
+   "url": "https://www.comvoy.com/work-truck/fontana-ca/new-2025-chevrolet-brightdrop-400-step-van-25898793",
+   "seen": "page"
+  },
+  {
+   "band_label": "New 2025 BrightDrop 400, dealer sticker",
+   "year": 2025,
+   "miles": 0,
+   "price": 80035,
+   "location": "Rotolo Chevrolet, Fontana CA",
+   "url": "https://www.comvoy.com/work-truck/fontana-ca/new-2025-chevrolet-brightdrop-400-step-van-25027877",
+   "seen": "page"
+  },
+  {
+   "band_label": "New 2025 BrightDrop 600, dealer sticker",
+   "year": 2025,
+   "miles": 0,
+   "price": 72050,
+   "location": "Rotolo Chevrolet, Fontana CA",
+   "url": "https://www.comvoy.com/work-truck/fontana-ca/new-2025-chevrolet-brightdrop-600-step-van-25738957",
+   "seen": "page"
+  },
+  {
+   "band_label": "New 2025 BrightDrop 600, dealer sticker",
+   "year": 2025,
+   "miles": 0,
+   "price": 70550,
+   "location": "Rotolo Chevrolet, Fontana CA",
+   "url": "https://www.comvoy.com/work-truck/fontana-ca/new-2025-chevrolet-brightdrop-600-step-van-25152768",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "year": 2024,
+   "miles": 9,
+   "price": 36119,
+   "location": "Sierra Chevrolet of Monrovia, CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/785715772",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "year": 2025,
+   "miles": 1112,
+   "price": 37099,
+   "location": "Monrovia, CA (CarGurus; 400/600 not stated on card)",
+   "url": "https://www.cargurus.com/Cars/l-Used-2025-Chevrolet-BrightDrop-c33926",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "year": 2024,
+   "miles": 8,
+   "price": 33611,
+   "location": "Pierre Ford of Seattle, WA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/779580924",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "year": 2024,
+   "miles": 2000,
+   "price": 33000,
+   "location": "Platinum Chevrolet (city not shown)",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/788048146",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "year": 2024,
+   "miles": 8,
+   "price": 39996,
+   "location": "Weirs Motor Sales (13 identical units; city not shown)",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/789490631",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "year": 2024,
+   "miles": 621,
+   "price": 47438,
+   "location": "Good Chevrolet, Renton WA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/763261453",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 400 (leftover, titled used, under 5k miles)",
+   "year": 2025,
+   "miles": 34,
+   "price": 32991,
+   "location": "Koepp Chevrolet (TX area code; dealer fees not included)",
+   "url": "https://www.kbb.com/cars-for-sale/all/2025/chevrolet/brightdrop",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 600 (under 5k miles)",
+   "year": 2023,
+   "miles": 4000,
+   "price": 33382,
+   "location": "Elk Grove Chevrolet, Sacramento area CA",
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/784094707",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 600 (under 5k miles)",
+   "year": 2023,
+   "miles": 413,
+   "price": 33949,
+   "location": "Sacramento area CA (13 mi from 95814)",
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/788795035",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 600 (under 5k miles)",
+   "year": 2024,
+   "miles": 2000,
+   "price": 29995,
+   "location": "AutoNation CDJR Carlsbad, CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/791306242",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 600 (under 5k miles)",
+   "year": 2023,
+   "miles": 3876,
+   "price": 44995,
+   "location": "Pacific Auto Center, Fontana CA (eAWD)",
+   "url": "https://www.truecar.com/used-cars-for-sale/listings/brightdrop",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 600 (under 5k miles)",
+   "year": 2025,
+   "miles": 271,
+   "price": 45051,
+   "location": "Motor City GMC, Bakersfield CA",
+   "url": "https://www.comvoy.com/work-truck/bakersfield-ca/used-2025-chevrolet-brightdrop-600-step-van-25861162",
+   "seen": "page"
+  },
+  {
+   "band_label": "Near-new 600 (under 5k miles)",
+   "year": 2024,
+   "miles": 4000,
+   "price": 29977,
+   "location": "McLoughlin Chevrolet (city not shown)",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/791895525",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 400, 5k to 40k miles",
+   "year": 2024,
+   "miles": 9000,
+   "price": 32977,
+   "location": "McLoughlin Chevrolet (city not shown)",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/787633254",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 400, 5k to 40k miles",
+   "year": 2025,
+   "miles": 25000,
+   "price": 40597,
+   "location": "AutoTrust USA, Hollywood FL",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/789472335",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2024,
+   "miles": 16000,
+   "price": 27474,
+   "location": "Culver City Chevrolet, CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/785812012",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2024,
+   "miles": 13000,
+   "price": 28698,
+   "location": "Thorson Motor Center, Pasadena area CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/791788739",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2024,
+   "miles": 9000,
+   "price": 28108,
+   "location": "Sierra Chevrolet of Monrovia, CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/792907125",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2023,
+   "miles": 27000,
+   "price": 29674,
+   "location": "Culver City Chevrolet, CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/781462945",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2024,
+   "miles": 20000,
+   "price": 27995,
+   "location": "Pacific Auto Center, CA",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/793239122",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2023,
+   "miles": 34000,
+   "price": 29980,
+   "location": "WhyBuyNewAutos.com, Sacramento area CA",
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/791182352",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2023,
+   "miles": 8000,
+   "price": 32985,
+   "location": "Reliable Buick GMC Cadillac, Sacramento area CA",
+   "url": "https://www.autotrader.com/cars-for-sale/vehicle/788715120",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, 5k to 40k miles",
+   "year": 2023,
+   "miles": 12365,
+   "price": 44886,
+   "location": "Epic Chevrolet, Sacramento CA (eAWD)",
+   "url": "https://www.truecar.com/used-cars-for-sale/listings/brightdrop",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, over 40k miles / ex-fleet",
+   "year": 2024,
+   "miles": 48974,
+   "price": 35393,
+   "location": "Swanton, OH (minor damage reported, commercial use)",
+   "url": "https://www.carfax.com/Used-BrightDrop_m581",
+   "seen": "page"
+  },
+  {
+   "band_label": "Used 600, over 40k miles / ex-fleet",
+   "year": 2024,
+   "miles": 54136,
+   "price": 35393,
+   "location": "Swanton, OH (minor damage reported, commercial use)",
+   "url": "https://www.carfax.com/Used-BrightDrop_m581",
+   "seen": "page"
+  }
+ ],
+ "listing_search_urls": [
+  {
+   "site": "KBB / Autotrader, BrightDrop 400 nationwide",
+   "url": "https://www.kbb.com/cars-for-sale/all/chevrolet/brightdrop/400",
+   "notes": "196 matches when opened; mostly near-new 2024/2025 400s at $33k to $40k. Covers near-new 400 and used 400 bands."
+  },
+  {
+   "site": "KBB, used BrightDrop 600 nationwide",
+   "url": "https://www.kbb.com/cars-for-sale/used/chevrolet/brightdrop/600",
+   "notes": "438 matches; covers near-new and 5k-40k 600 bands."
+  },
+  {
+   "site": "KBB, BrightDrop near Los Angeles",
+   "url": "https://www.kbb.com/cars-for-sale/all/chevrolet/brightdrop/los-angeles-ca?zip=90012",
+   "notes": "12 matches: eight used 600s at $27k to $38k plus four new 400s at $73,057. Change the zip to a Bay Area zip on the page."
+  },
+  {
+   "site": "Autotrader, BrightDrop 600 near Sacramento",
+   "url": "https://www.autotrader.com/cars-for-sale/chevrolet/brightdrop/600/sacramento-ca",
+   "notes": "12 used 2023 600s, $29,980 to $33,949; the closest cluster to the Bay Area that was found."
+  },
+  {
+   "site": "Comvoy, new BrightDrop 400 in California",
+   "url": "https://www.comvoy.com/vehicles/chevrolet/brightdrop-400/california-5h7z",
+   "notes": "72 results, all new 2025, Fontana and City of Industry."
+  },
+  {
+   "site": "Comvoy, BrightDrop 600 near San Francisco",
+   "url": "https://www.comvoy.com/vehicles/chevrolet/brightdrop-600/california/san-francisco-5h87",
+   "notes": "271 results sorted by distance; first hits are Modesto (new, contact for price), Bakersfield, Fontana."
+  },
+  {
+   "site": "Carfax, used BrightDrop (Zevo) nationwide",
+   "url": "https://www.carfax.com/Used-BrightDrop_m581",
+   "notes": "228 listings with use history (rental, corporate, commercial); the only place the over-40k-mile vans showed up. Sort by mileage."
+  },
+  {
+   "site": "CarGurus, used 2025 BrightDrop nationwide",
+   "url": "https://www.cargurus.com/Cars/l-Used-2025-Chevrolet-BrightDrop-c33926",
+   "notes": "166 vehicles, average of first page about $37.7k."
+  },
+  {
+   "site": "TrueCar, used BrightDrop (Zevo-badged 2023/2024)",
+   "url": "https://www.truecar.com/used-cars-for-sale/listings/brightdrop",
+   "notes": "Only 10 listings, $41,990 to $59,912; TrueCar is thin for this van and its California city pages returned no exact matches."
+  }
+ ],
+ "purchase_costs": [
+  {
+   "item": "California sales/use tax (Bay Area)",
+   "value": 0.1,
+   "kind": "rate",
+   "price_status": "estimated",
+   "notes": "Bay Area combined rates run roughly 8.6% (San Francisco) to 10.75% (parts of Alameda County); 10% is a planning figure. Tax is on the price after dealer discount; manufacturer cash is taxed. Not looked up this session."
+  },
+  {
+   "item": "First-year DMV registration, title and fees",
+   "value": 950,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "Built from DMV FFVR 34 as opened (registration $65, CHP $29, Transportation Improvement Fee $168 for a $35k-$59,999 vehicle, Road Improvement Fee $102 for ZEVs, title $23) plus items not on that page: VLF 0.65% of value (about $240 on $37k), commercial weight fee for an electric van of 6,000-9,999 lb unladen (about $266), county fees. A cargo van registers as commercial until it is re-registered as a housecar after conversion. Use the DMV fee calculator for the exact figure. https://www.dmv.ca.gov/portal/es/driver-education-and-safety/educational-materials/fast-facts/registration-related-fees-ffvr-34/"
+  },
+  {
+   "item": "Dealer documentation fee",
+   "value": 85,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "California cap for dealer doc fee; not looked up this session."
+  },
+  {
+   "item": "Transport from Southern California or out of state",
+   "value": 1000,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "No 400s were found for sale in the Bay Area; fly-and-drive from Los Angeles (about 380 mi, two DC fast-charge stops with a Max Range pack) or ship. Out-of-state shipping of a 7,500+ lb van can run $1,500 to $2,500."
+  },
+  {
+   "item": "Federal EV tax credit (new, used, commercial 45W)",
+   "value": 0,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "Ended for vehicles acquired after 30 Sep 2025, per coltura.org summary opened this session. https://coltura.org/electric-vehicle-rebate-california/"
+  },
+  {
+   "item": "California MyFirstEV rebate",
+   "value": 0,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "Does not fit: new requires a 2026+ ZEV with MSRP $50k or less; used requires a manufacturer-certified pre-owned ZEV at $25k or less; curb weight over 8,500 lb is excluded. https://coltura.org/electric-vehicle-rebate-california/"
+  },
+  {
+   "item": "PG&E pre-owned EV rebate (possible)",
+   "value": -1000,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "$1,000 standard, up to $4,000 income-qualified; since 1 Oct only income-qualified applications are accepted, and the page did not confirm that cargo vans qualify. Treat as $0 unless confirmed. https://coltura.org/electric-vehicle-rebate-california/"
+  },
+  {
+   "item": "California HVIP voucher",
+   "value": 0,
+   "kind": "amount",
+   "price_status": "estimated",
+   "notes": "The BrightDrop is on the HVIP eligible list (the spec sheet is hosted there), but HVIP is a point-of-sale voucher on new vehicles for commercial fleets through approved dealers with in-service commitments; a personal camper build should assume $0. Not verified this session."
+  }
+ ],
+ "specs": {
+  "400": {
+   "cargo_length_in": 117.5,
+   "interior_width_in": 83.7,
+   "width_between_wheel_wells_in": 54.7,
+   "interior_height_in": 82,
+   "cargo_volume_cuft": 412.1,
+   "wheelbase_in": 153,
+   "overall_length_in": 238.6,
+   "overall_height_in": 109.2,
+   "overall_width_no_mirrors_in": 89.4,
+   "gvwr_lb": 9990,
+   "gvwr_optional_lb": 11000,
+   "payload_lb": 2460,
+   "payload_notes": "At 9,990 lb GVWR: FWD Standard 2,690, FWD Extended 2,500, AWD Standard 2,460, AWD Extended 2,270, AWD Max Range 1,770. At optional 11,000 lb GVWR add about 1,010 lb (AWD Max 2,780). Value shown is AWD Standard Range.",
+   "curb_weight_lb": "7,240 (FWD Std) to 8,170 (AWD Max)",
+   "battery_kwh": "Standard 102.4 / Extended 121 / Max 173.3 usable (Max is AWD only)",
+   "range_mi": "GM-estimated up to 176 / 204 / 285",
+   "dc_fast_charge_kw": "up to 180 (Std) / 210 (Ext) / 150 (Max), 400 V CCS1",
+   "onboard_ac_charger_kw": "19.2 standard for MY26; 11.5 when ordered with Offboard Power (KV7) and on many earlier vans",
+   "drive": "FWD 1 motor 233 hp, or eAWD 2 motors 300 hp",
+   "interior_height_door_open_in": 76,
+   "sources": [
+    "https://californiahvip.org/wp-content/uploads/2023/03/AL-MY26-BrightDrop-400-and-600-Spec-Sheet-250623.pdf",
+    "https://www.gmupfitter.com/wp-content/uploads/2025/09/26MY-Chevrolet-BrightDrop-400-600-V090425-CLEAN-FINAL.pdf"
+   ],
+   "status": "looked up"
+  },
+  "600": {
+   "cargo_length_in": 168.9,
+   "interior_width_in": 83.7,
+   "width_between_wheel_wells_in": 53.5,
+   "interior_height_in": 82,
+   "cargo_volume_cuft": 614.7,
+   "wheelbase_in": 183,
+   "overall_length_in": 290,
+   "overall_height_in": 108.9,
+   "overall_width_no_mirrors_in": 86.5,
+   "gvwr_lb": 9990,
+   "gvwr_optional_lb": 11000,
+   "payload_lb": 2110,
+   "payload_notes": "At 9,990 lb GVWR: FWD Standard 2,340, FWD Extended 2,150, AWD Standard 2,110, AWD Extended 1,920, AWD Max Range 1,420. At optional 11,000 lb GVWR add about 1,010 lb (AWD Max 2,430). Value shown is AWD Standard Range.",
+   "curb_weight_lb": "7,590 (FWD Std) to 8,520 (AWD Max)",
+   "battery_kwh": "Standard 102.4 / Extended 121 / Max 173.3 usable (Max is AWD only)",
+   "range_mi": "GM-estimated up to 176 / 204 / 285",
+   "dc_fast_charge_kw": "up to 180 (Std) / 210 (Ext) / 150 (Max), 400 V CCS1",
+   "onboard_ac_charger_kw": "19.2 standard for MY26; 11.5 when ordered with Offboard Power (KV7) and on many earlier vans",
+   "drive": "FWD 1 motor 233 hp, or eAWD 2 motors 300 hp",
+   "interior_height_door_open_in": 76,
+   "sources": [
+    "https://californiahvip.org/wp-content/uploads/2023/03/AL-MY26-BrightDrop-400-and-600-Spec-Sheet-250623.pdf",
+    "https://www.gmupfitter.com/wp-content/uploads/2025/09/26MY-Chevrolet-BrightDrop-400-600-V090425-CLEAN-FINAL.pdf"
+   ],
+   "status": "looked up"
+  }
+ },
+ "body": "Step-van body on a skateboard chassis, not a steel unibody. GM's 2026 body builder manual lists composite body-side outer panels and a composite roof over aluminum and steel structure (Wikipedia adds high-strength steel in rockers, floor structure, side pillars and door beams), and a composite sandwich cargo floor with anti-slip surface and an 8 mm floor mat (https://www.gmupfitter.com/wp-content/uploads/2025/09/26MY-Chevrolet-BrightDrop-400-600-V090425-CLEAN-FINAL.pdf). A converter who inspected one describes the side walls as flat composite (fiberglass-like) panels with aluminum channels for structure, non-structural, square and without the curves of a Sprinter (https://vamonosvans.com/blog/is-the-chevrolet-brightdrop-electric-van-a-viable-camper-van). Consequences: no steel ribs to rivnut into and magnets do not hold, so cabinets and bed should hang from the aluminum uprights, floor and added aluminum framing; aluminum-to-aluminum fastening avoids galvanic corrosion. Roof: composite, with an optional translucent roof panel (RPO CC4) that needs insulating over; the manual gives no roof load limit, no roof rails or rack points and no guidance for fans or solar, and head-curtain airbags run along the roof rails at the cab, so roof work is at the builder's risk (estimated: bond or through-bolt solar and fan frames to the roof bows with backing plates). Doors: sliding cab doors with a 36.67 in curbside opening, a manual (optionally power) bulkhead door between cab and cargo, and a rear roll-up door; there is no cargo-area side door, so entry is through the cab and bulkhead or the rear. The roll-up door's tracks run across the ceiling and cut clear height from 82 in to 76 in when open; camper builders either build a false ceiling under the tracks, fix the door shut, or replace it with a wall or swing doors (Grounded fits an insulated rear door; https://insideevs.com/news/765112/grounded-g3-brightdrop-electric-rv/). No factory cargo-area windows. Interior is 82 in (6 ft 10 in) high and 83.7 in wall to wall, 54.7 in (400) or 53.5 in (600) between wheel housings (https://californiahvip.org/wp-content/uploads/2023/03/AL-MY26-BrightDrop-400-and-600-Spec-Sheet-250623.pdf).",
+ "house_power": "The traction battery (102 to 173 kWh) cannot be tapped directly; GM's manual forbids cutting or modifying high-voltage cables and drilling above the pack. What the van offers: (1) two standard 110 V outlets, one in the dash bin and one on the cargo side of the bulkhead, 400 W each, live only with the vehicle on; (2) upfitter 12 V provisions of one 10 A ignition circuit and two 30 A relay-controlled circuits, fed by a 12 V 80 Ah LN1 service battery (the DC-DC/APM output rating is not published in the manual); (3) optional Offboard Power (RPO KV7), a 7.2 kW split-phase inverter with four 120 V 20 A outlets and one 240 V 30 A outlet, enabled through the PowerBase app with the vehicle on and in Park, with a range-reserve cutoff. KV7 is the only factory way to run a camper from the traction pack and is uncommon on dealer stock; check the RPO list. Sources: https://www.gmupfitter.com/wp-content/uploads/2025/09/26MY-Chevrolet-BrightDrop-400-600-V090425-CLEAN-FINAL.pdf and https://californiahvip.org/wp-content/uploads/2023/03/AL-MY26-BrightDrop-400-and-600-Spec-Sheet-250623.pdf; power-circuit bulletin https://gmupfitter.com/wp-content/uploads/2023/08/UI-Bulletin_188d-BrightDrop-power-circuits_revised_d.pdf; all GM manuals at https://www.gmupfitter.com/body-builder-manuals/. Practical options for the reference 300 Ah 12 V house bank (estimated, not from a BrightDrop-specific source): a DC-DC charger on one 30 A upfitter circuit held to about 20 to 25 A (roughly 250 to 300 W, so a full recharge takes 12+ hours of driving), or the MultiPlus fed from the 400 W bulkhead outlet with its AC input current limit set to about 3 A (about 25 A of charge at 12 V), or with KV7 the MultiPlus at full rate from a 120 V 20 A outlet. Solar (400 W) and shore power work as on any van. Commercial builders keep the house system separate and trickle from the van: Grounded's G3 uses up to 20 kWh of LiFePO4, 1,000 W of solar, shore power and a 1,400 W vehicle-to-house charger (https://www.businesswire.com/news/home/20250701045344/en/Grounded-Debuts-Worlds-First-Electric-RV-Engineered-for-True-Four-Season-Adventure); Coachmen's RVEX uses a 48 V 1,000 Ah house battery, 1,000 W solar, and a 30/50 A RV inlet that charges house and vehicle batteries together (https://www.jalopnik.com/1983553/coachmen-rvex-electric-rv-chevy-brightdrop-based-details/). Charging a 12 V house bank from a J1772/NACS station needs an EVSE-to-NEMA adapter into the shore inlet; it is possible but none of the sources opened documents a BrightDrop doing it.",
+ "heat": "No BrightDrop-specific heat source was confirmed: the forum threads on this (https://www.brightdropforum.com/threads/heating-cooling-options.145/ and https://www.brightdropforum.com/threads/build-hvac-systems.214/) could not be opened, GM's manual lists no auxiliary heater and forbids modifying HVAC plumbing (https://www.gmupfitter.com/wp-content/uploads/2025/09/26MY-Chevrolet-BrightDrop-400-600-V090425-CLEAN-FINAL.pdf), and the commercial builders use rooftop electric HVAC (Grounded G3: 15,000 BTU rooftop unit for heat and cooling, per https://insideevs.com/news/765112/grounded-g3-brightdrop-electric-rv/). Options and typical draw, all estimated from general van-build practice: (a) 2 kW diesel air heater (Webasto/Espar/Autoterm class) with its own 5 to 10 L tank since there is no vehicle tank to tap: 10 to 30 W of 12 V power while running, about 100 W for a few minutes at start, 0.1 to 0.25 L of diesel per hour; the cheapest on battery and the usual DIY answer, but it means carrying diesel in an EV and cutting an exhaust and intake through the composite floor well away from the pack (no drilling above the HV battery). (b) Resistive electric heat: 750 to 1,500 W, i.e. 65 to 130 A at 12 V through the inverter; a 300 Ah (3.8 kWh) bank lasts 2.5 to 5 hours, so shore power or KV7 only. (c) Heat pump (12/24/48 V rooftop or mini-split): 400 to 1,200 W for 5,000 to 12,000 BTU, about three times the heat per watt of resistive, still 4 to 8 kWh per cold night, more than the reference bank holds. (d) The van's own HVAC while parked: it works only with the vehicle on, heats the cab ahead of the bulkhead, and has no documented camp mode; expect 1 to 3 kW from the traction pack, which the pack can easily afford (10 kWh a night is about 6 to 10% of it) if the cab-to-cargo bulkhead is opened up. (e) With KV7, a 120 V heater or the MultiPlus can run straight from the traction pack. Recommended for the estimator: a diesel air heater with a standalone tank, with a note that an all-electric alternative needs either KV7 or a much larger house battery.",
+ "converters_and_kits": [
+  {
+   "name": "Grounded (Detroit)",
+   "what": "Turnkey G3 electric RV on BrightDrop 400 or 600, $165k to $200k; site named in its press release as groundedrvs.com. Not a kit supplier.",
+   "url": "https://www.businesswire.com/news/home/20250701045344/en/Grounded-Debuts-Worlds-First-Electric-RV-Engineered-for-True-Four-Season-Adventure"
+  },
+  {
+   "name": "Coachmen RVEX",
+   "what": "Factory electric Class B on the BrightDrop, from about $150k, 48 V 1,000 Ah house battery and 1,000 W solar. Not a kit supplier.",
+   "url": "https://www.jalopnik.com/1983553/coachmen-rvex-electric-rv-chevy-brightdrop-based-details/"
+  },
+  {
+   "name": "Vamonos Vans",
+   "what": "Converter and DIY aluminum-furniture kit maker that reviewed the BrightDrop as a camper base (April 2025); no BrightDrop-specific kit is listed.",
+   "url": "https://vamonosvans.com/blog/is-the-chevrolet-brightdrop-electric-van-a-viable-camper-van"
+  },
+  {
+   "name": "Power of Light (YouTube)",
+   "what": "Concept BrightDrop camper/power-station build covered by RVtravel (planned 25 kWh house battery, 2 to 6 kW solar).",
+   "url": "https://www.rvtravel.com/video-46k-electric-van-perfect-grid-camper-platform-2669/"
+  },
+  {
+   "name": "DIY build video: 'My Chevrolet BrightDrop 400 campervan conversion tour'",
+   "what": "Owner-built 400 camper tour; found in search, page could not be opened (rate limited), so contents unverified.",
+   "url": "https://www.youtube.com/watch?v=KgEYIKTVBAA"
+  },
+  {
+   "name": "DIY build series: 'Laying the Foundation: Subfloor & Soundproofing My Brightdrop Electric Campervan' and 'Why I'm NOT Putting a Shower or AC in My Brightdrop EV DIY Campervan'",
+   "what": "Step-by-step DIY BrightDrop build videos; found in search, not opened.",
+   "url": "https://www.youtube.com/watch?v=cgSHjs3UswQ"
+  },
+  {
+   "name": "BrightDrop Forum camper threads",
+   "what": "Owner threads 'Building out a camper', 'Campervan Buildout', 'Insulation and Sound Deadening materials', 'Heating & Cooling Options'; the site refused automated fetches, so read them by hand.",
+   "url": "https://www.brightdropforum.com/threads/building-out-a-camper.174/"
+  },
+  {
+   "name": "RollAway (used example)",
+   "what": "A 2024 RollAway luxury EV campervan (BrightDrop-based rental camper) listed used on Van Life Trader; found in search, not opened.",
+   "url": "https://vanlifetrader.com/?p=435151"
+  },
+  {
+   "name": "BrightDrop-specific camper parts or kits",
+   "what": "None found. No BrightDrop window, roof rack, fan adapter, insulation or cabinet kit turned up; plan on universal parts and custom aluminum framing. GM's body builder manual is the only fitment document.",
+   "url": "https://www.gmupfitter.com/wp-content/uploads/2025/09/26MY-Chevrolet-BrightDrop-400-600-V090425-CLEAN-FINAL.pdf"
+  }
+ ],
+ "cautions": [
+  "Orphan vehicle: production ended in 2025 and GM's announcement said nothing about parts or service support. Confirm the 8-year/100,000-mile battery warranty start date (in-service date) and find a Chevrolet dealer that is BrightDrop/commercial-EV certified near you before buying.",
+  "Check the build: RPO codes for battery (ETC 102 kWh, EWU 121 kWh, ETJ 173 kWh), GVWR (C5F 9,990 lb or C7E 11,000 lb), onboard charger (K2O 19.2 kW or K28 11.5 kW) and Offboard Power (KV7). Listings rarely state them, and range varies from 176 to 285 miles.",
+  "Payload is tight: an AWD Max Range van at 9,990 lb GVWR carries only 1,770 lb (400) or 1,420 lb (600) including people. A 300 Ah/solar/cabinet build with water and two adults is 1,500 to 2,200 lb. Prefer Standard or Extended range, the 11,000 lb GVWR, or a light aluminum build, and weigh the van.",
+  "No drilling above the high-voltage battery (the floor), never cut or move orange HV cables, HVAC plumbing, brake lines or the green 12 V harness; on AWD vans the rear drive unit and its cables are also protected zones. Any floor fastener needs a known safe depth and location from the body builder manual.",
+  "Roof-rail head-curtain airbags, front seat side airbags, six impact sensors and the SRS module must stay clear and unmoved; do not mount a partition, cabinet or wiring in the curtain airbag deployment zone at the cab.",
+  "Eight key-fob antennas are in the body; covering them with foil-faced insulation or metal cabinets can break keyless entry.",
+  "The walls and roof are composite, not steel: no rivnuts into ribs, no magnets, unknown roof load rating. Seal and corrosion-protect every hole. Sprinter-specific windows, roof racks, fan adapters and wall kits do not fit.",
+  "No cargo side door and a roll-up rear door: plan the layout around cab entry, and decide early whether to keep, fix shut or replace the roll-up door (it is leaky, uninsulated and its tracks take 6 in of headroom).",
+  "The cab seats are a driver seat and a fold-down jump seat; Grounded notes no belted seating in the living area and no swivels.",
+  "Modifying a discontinued commercial EV may affect warranty on anything GM can tie to the modification, and insurers may balk at a self-converted step van; get both answers in writing.",
+  "At 109 in tall (117 in with mast antenna) and 89 in wide without mirrors, a 400 will not fit most Bay Area garages or 7 ft car washes; add roof equipment height."
+ ]
+}

@@ -1,0 +1,1144 @@
+{
+ "phases": [
+  {
+   "phase_number": 5,
+   "phase_name": "Wiring rough-in",
+   "phase_notes": "Pull every 12 V and 120 V branch cable from the future electrical cabinet (assumed rear driver side, over the wheel well) to each load BEFORE insulation and wall panels close up; leave 3 ft of slack at the cabinet end and 1 ft at each device, and label both ends. Use only stranded, tinned marine cable (never solid Romex), keep AC and DC in separate looms, grommet every hole through sheet metal, and never drill or tie to airbag curtains or factory harnesses. Parts land a little above the $400 target because marine-grade tinned cable is priced per spool; leftovers get used in phase 8 and 9.",
+   "tasks": [
+    {
+     "task": "Draw the circuit list and wiring diagram; mark cable routes, device locations and wire gauges on the van with tape",
+     "hours_low": 1.5,
+     "hours_high": 2,
+     "notes": "One row per circuit: load, amps, run length, gauge, fuse. Target 3% voltage drop or less."
+    },
+    {
+     "task": "Drill or open pass-throughs in ribs, fit grommets and edge trim, install ENT conduit with pull strings in the ceiling ribs and pillars",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": "Leave a spare pull string in each conduit for future circuits."
+    },
+    {
+     "task": "Pull 12 V home runs: two lighting zones, roof fan, fridge, water pump, diesel heater, USB and 12 V outlets",
+     "hours_low": 2.5,
+     "hours_high": 3.5,
+     "notes": "Each circuit is its own duplex run back to the fuse block."
+    },
+    {
+     "task": "Pull 120 V branch cable (12/3 marine triplex) to the galley and bedside outlet locations",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": "Two 20 A branch circuits; keep at least 2 in from DC cable or in separate loom."
+    },
+    {
+     "task": "Loom, clamp and tie all runs every 18 in; label both ends; photograph every wall and the ceiling before closing up",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": "The photos are how you avoid screwing into a cable later."
+    },
+    {
+     "task": "Continuity and short-to-chassis test of every run with the multimeter",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Ancor Marine Grade tinned duplex flat cable 16/2 AWG, 100 ft (121710)",
+     "spec": "LED lighting zones and switch legs",
+     "qty": 1,
+     "unit": "spool",
+     "unit_price": 55.0,
+     "price_status": "estimated",
+     "vendor": "Fisheries Supply",
+     "url": "https://www.fisheriessupply.com/ancor-standard-tinned-duplex-boat-cable-flat/121710",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Ancor Marine Grade tinned duplex flat cable 14/2 AWG, 100 ft (121510)",
+     "spec": "roof fan, USB outlets, water pump, diesel heater feed",
+     "qty": 1,
+     "unit": "spool",
+     "unit_price": 85.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Ancor-Marine-Grade-Tinned-Duplex-Cable-Red-and-Black-with-White-Jacket-14-2-AWG-100-ft-121510/316303742",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Ancor Marine Grade tinned duplex flat cable 12/2 AWG, 50 ft",
+     "spec": "fridge and 12 V socket runs (longer or higher-draw circuits)",
+     "qty": 1,
+     "unit": "spool",
+     "unit_price": 65.0,
+     "price_status": "estimated",
+     "vendor": "Fisheries Supply",
+     "url": "https://www.fisheriessupply.com/ancor-standard-tinned-duplex-boat-cable-flat",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Page lists all gauges and lengths; pick 12/2, 50 ft. A 100 ft spool (121310) is about $120."
+    },
+    {
+     "item": "Ancor Marine Grade tinned triplex round cable 12/3 AWG, 50 ft",
+     "spec": "120 V branch circuits to GFCI outlets (stranded, black/white/green)",
+     "qty": 1,
+     "unit": "spool",
+     "unit_price": 95.0,
+     "price_status": "estimated",
+     "vendor": "Fisheries Supply",
+     "url": "https://fisheriessupply.com/ancor-standard-tinned-triplex-boat-cable-round",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. 12/3 allows 20 A branch breakers; 14/3 is acceptable only with 15 A breakers."
+    },
+    {
+     "item": "HYDROMAXX 1/2 in x 100 ft black split wire loom (BLS0012100)",
+     "spec": "abrasion protection on every run behind panels",
+     "qty": 1,
+     "unit": "roll",
+     "unit_price": 22.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/HYDROMAXX-1-2-in-Dia-x-100-ft-Black-Flexible-Corrugated-Polyethylene-Split-Tubing-and-Convoluted-Wire-Loom-BLS0012100/311880524",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Carlon 3/4 in x 25 ft ENT flexible conduit coil, blue (12007-025)",
+     "spec": "ceiling ribs and pillars so cables can be re-pulled later",
+     "qty": 2,
+     "unit": "coil",
+     "unit_price": 14.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Carlon-3-4-in-x-25-ft-Conduit-Electrical-Nonmetallic-Tubing-Coil-Blue-12007-025-12007-025/100534812",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "STARK USA 180-piece rubber grommet assortment (13218-H)",
+     "spec": "every hole through sheet metal",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 13.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/STARK-USA-180-Piece-Rubber-Grommet-Assortment-Plug-Wire-Ring-Assortment-13218-H/319253665",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Performance Tool W5261 42-piece rubber-lined clamp (P-clip) assortment",
+     "spec": "cable support on ribs and cabinet framing",
+     "qty": 2,
+     "unit": "kit",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/performance-tool-42-pc-insulated-clamp-assortment-zinc-plated-steel-rubber-lined-case-w5261/i/G423310202/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Commercial Electric 8 in cable ties, 100-pack (295648)",
+     "spec": "bundling",
+     "qty": 2,
+     "unit": "pack",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Commercial-Electric-8-in-Double-Lock-Cable-Ties-100-Pack-295648/202520054",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Choose UV-black if offered."
+    },
+    {
+     "item": "8 in UV black cable ties with adhesive mounts combo, 50 sets (MIX-UVBK100)",
+     "spec": "tie points where a P-clip cannot be screwed",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/8-in-Cable-Zip-Ties-and-Adhesive-Mounts-COMBO-50-Sets-UV-Black-100-Pack-MIX-UVBK100/330184303",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Brother TZe-231 laminated label tape, 1/2 in black on white",
+     "spec": "circuit labels at both ends of every cable",
+     "qty": 1,
+     "unit": "cartridge",
+     "unit_price": 17.0,
+     "price_status": "estimated",
+     "vendor": "Staples",
+     "url": "https://www.staples.com/brother-p-touch-tze231-laminated-label-tape-1-2-x-26-2-ft-12mm-x-8m-black-on-white-tze231g/product_24629134",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Tesa 51608 PET fleece harness tape, 19 mm x 25 m",
+     "spec": "wrap bundles where they touch panels (stops rattles)",
+     "qty": 2,
+     "unit": "roll",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Poly pull line (Klein 56108 or equivalent), 500 ft",
+     "spec": "pull strings left in conduit",
+     "qty": 1,
+     "unit": "spool",
+     "unit_price": 8.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed; mason line also works."
+    },
+    {
+     "item": "Trim-Lok style push-on edge trim, 1/16 in grip, 10 ft",
+     "spec": "sheet-metal edges where a grommet will not fit",
+     "qty": 1,
+     "unit": "roll",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": "holes for grommets"
+    },
+    {
+     "item": "File and deburring tool",
+     "common": true,
+     "notes": "deburr and prime every drilled hole"
+    },
+    {
+     "item": "Wire stripper and ratcheting crimper",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Digital multimeter",
+     "common": true,
+     "notes": "continuity and short-to-chassis checks"
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Trim removal tool kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step ladder or work platform",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Klein Tools 56335 25 ft x 1/4 in steel fish tape",
+     "common": false,
+     "qty": 1,
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Klein-Tools-25-ft-Fish-Tape-1-4-in-W-Steel-Blade-56335/312651190",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Brother P-touch PT-D220 label maker",
+     "common": false,
+     "qty": 1,
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "Brother",
+     "url": "https://www.brother-usa.com/p/label-makers/PTD220",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Uses TZe tape."
+    }
+   ]
+  },
+  {
+   "phase_number": 8,
+   "phase_name": "Core electrical: battery, fuses, alternator charging, lights",
+   "phase_notes": "One 12 V Victron system: Epoch 300 Ah LiFePO4 -> 300 A Class T fuse (within 7 in of cable from the battery) -> battery switch -> Lynx Distributor (MEGA fuses: 300 A inverter, 60 A Orion XS, 60 A MPPT, 60 A DC fuse block); negative runs battery -> SmartShunt -> Lynx, with one bond from the Lynx negative to a factory chassis ground. 2/0 AWG for battery and inverter, 6 AWG for charger and fuse-block feeds. Cheaper battery: LiTime 12 V 300 Ah (about $550 to $700); premium: 3 x Battle Born 100 Ah. Safety: battery switch off and starter battery negative disconnected while working, torque every lug to the manual value, never put a wrench across the terminals. Starter-battery connection must follow the Mercedes-Benz Body and Equipment Guidelines for Sprinter: use the approved tap (pre-fuse box in the driver seat base, or the factory auxiliary-battery/terminal-strip option if fitted), fuse within 7 in of the tap, ground to a factory ground stud and never to the battery negative clamp (battery sensor); confirm the exact point for your model year with the dealer.",
+   "tasks": [
+    {
+     "task": "Lay out and mount the electrical backer board; dry-fit battery, Class T, switch, shunt, Lynx, Orion XS and fuse block for short cable runs and cooling clearance",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Leave the wall space the MultiPlus and MPPT need in phase 9."
+    },
+    {
+     "task": "Secure the battery to the van structure with hold-down frame and strap",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "About 70 lb; must hold in a crash. Keep it inside the insulated envelope."
+    },
+    {
+     "task": "Measure, cut, crimp and heat-shrink the 2/0 cables (about 8 cables, 16 lugs)",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Make two practice crimps first and pull-test them."
+    },
+    {
+     "task": "Install Class T fuse, battery switch, SmartShunt and Lynx Distributor; fit MEGA fuses; bond Lynx negative to chassis ground; torque and mark every nut",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "SmartShunt must be the only thing on the battery negative post."
+    },
+    {
+     "task": "Alternator charging: route fused 6 AWG from the Mercedes-approved starter-battery tap under the driver seat to the Orion XS, connect, set LiFePO4 profile and input current limit in VictronConnect",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "MRBF 60 A fuse at the tap. Set engine-running detection for the Sprinter's smart alternator, or wire an engine-run (D+) signal to the remote H pin."
+    },
+    {
+     "task": "Mount the Blue Sea 12-circuit fuse block, terminate and fuse each branch circuit from the rough-in, label the block",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Fuse to protect the wire: 16 AWG 10 A, 14 AWG 15 A, 12 AWG 20 A."
+    },
+    {
+     "task": "Lights: cut ceiling holes, wire puck lights in two zones, install dimmers and switches",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Test each zone on the bench battery before the ceiling goes up."
+    },
+    {
+     "task": "Install USB and 12 V outlets; power up, set SmartShunt capacity (300 Ah), test every circuit and check for voltage drop under load",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Epoch 12V 300Ah LiFePO4 battery (Essentials, heated, Bluetooth)",
+     "spec": "3.84 kWh house battery, 200 A continuous BMS, self-heating for cold charging",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 1199.0,
+     "price_status": "looked up",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/components/batteries/epoch-12v-300ah-lifepo4-battery/",
+     "notes": "Current Connected lists the same battery at $1,249. Budget alternative: LiTime 12V 300Ah (about $550 to $700); premium: 3 x Battle Born 100 Ah (about $2,400+)."
+    },
+    {
+     "item": "Blue Sea Systems 5502 Class T fuse block with insulating cover, 225-400 A",
+     "spec": "main battery fuse holder, mounted within 7 in of battery positive",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 75.0,
+     "price_status": "estimated",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/blue-sea-systems-5502100-bss-class-t-fuse-block/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Blue Sea Systems 5119 Class T fuse, 300 A",
+     "spec": "main fuse; 20 kA interrupt rating required for lithium",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 55.0,
+     "price_status": "estimated",
+     "vendor": "Blue Sea Systems",
+     "url": "https://www.bluesea.com/products/5119",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Buy a second as a spare if budget allows."
+    },
+    {
+     "item": "Blue Sea Systems m-Series 6006 battery switch, 300 A on/off",
+     "spec": "house battery disconnect between Class T fuse and Lynx",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 45.0,
+     "price_status": "estimated",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/battery-disconnect-switch/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Confirm the model on the page; any 300 A continuous Blue Sea switch works."
+    },
+    {
+     "item": "Victron Lynx Distributor (M10)",
+     "spec": "positive and negative bus bars with four MEGA fuse positions",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 232.9,
+     "price_status": "looked up",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/victron-lynx-distributor/",
+     "notes": "On sale from $274.00 when read. Fuses not included. Budget alternative: two Blue Sea 600 A bus bars plus separate MEGA/ANL fuse holders."
+    },
+    {
+     "item": "Victron MEGA fuse 300 A / 32 V (pack of 5)",
+     "spec": "Lynx position for the MultiPlus 12/2000 (Victron manual specifies 300 A)",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 25.0,
+     "price_status": "estimated",
+     "vendor": "Signature Solar",
+     "url": "https://signaturesolar.com/victron-energy-mega-fuse-300a-32v-package-of-5-pcs/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Victron MEGA fuse 60 A / 32 V",
+     "spec": "Lynx positions for Orion XS output, MPPT output and DC fuse block feed",
+     "qty": 3,
+     "unit": "each",
+     "unit_price": 6.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed; often sold in packs of 5."
+    },
+    {
+     "item": "Victron SmartShunt 500A/50mV",
+     "spec": "Bluetooth battery monitor on the battery negative",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 105.0,
+     "price_status": "estimated",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/victron-smart-shunt-500a/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Victron Orion XS 12/12-50A DC-DC battery charger",
+     "spec": "alternator charging from the Sprinter starter battery, up to 50 A, current limit adjustable",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 328.1,
+     "price_status": "looked up",
+     "vendor": "Signature Solar",
+     "url": "https://signaturesolar.com/victron-orion-xs-12-12-50a-dc-dc-battery-charger",
+     "notes": "Set the input current limit to what Mercedes allows for your alternator and idle time (start at 40 A or less)."
+    },
+    {
+     "item": "Blue Sea Systems 5191 MRBF terminal fuse block, 30-300 A",
+     "spec": "fuse holder at the starter-battery tap for the Orion XS feed",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 22.0,
+     "price_status": "estimated",
+     "vendor": "Blue Sea Systems",
+     "url": "https://www.bluesea.com/products/5191",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Blue Sea Systems MRBF terminal fuse, 60 A",
+     "spec": "starter-side fuse for the 6 AWG Orion XS feed",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "Powerwerx",
+     "url": "https://powerwerx.com/blue-sea-mrbf-terminal-fuses",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Blue Sea Systems 5026 ST Blade fuse block, 12 circuits with negative bus and cover",
+     "spec": "12 V branch circuit distribution, 100 A max",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 64.99,
+     "price_status": "looked up",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/blue-sea-systems-5026-bss-fuse-block/",
+     "notes": ""
+    },
+    {
+     "item": "ATC/ATO blade fuse assortment (5, 7.5, 10, 15, 20 A), about 100 pieces",
+     "spec": "branch circuit fuses and spares",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed; any auto parts store."
+    },
+    {
+     "item": "2/0 AWG battery cable, red and black (per foot)",
+     "spec": "battery, Class T, switch, shunt, Lynx, MultiPlus and chassis bond cables",
+     "qty": 16,
+     "unit": "ft",
+     "unit_price": 6.5,
+     "price_status": "estimated",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/2-0-awg-sgr-battery-wire/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. About 8 ft red and 8 ft black; covers the phase 9 inverter cables. Keep the inverter pair under 5 ft each and equal length."
+    },
+    {
+     "item": "2/0 AWG copper lugs, 3/8 in stud (pack of 10)",
+     "spec": "Class T, switch, shunt and Lynx M10 connections",
+     "qty": 2,
+     "unit": "pack",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "Walmart",
+     "url": "https://www.walmart.com/ip/192023955",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Prefer tinned, closed-end lugs."
+    },
+    {
+     "item": "2/0 AWG tinned copper lugs, 5/16 in (M8) stud, pack of 10",
+     "spec": "battery terminals and MultiPlus DC terminals",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. Check your battery's terminal bolt size."
+    },
+    {
+     "item": "6 AWG marine battery cable, red and black (per foot)",
+     "spec": "Orion XS input from driver seat base and output to Lynx, fuse block feed",
+     "qty": 30,
+     "unit": "ft",
+     "unit_price": 1.6,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. About 22 ft red, 8 ft black. Check the Orion XS manual for the largest wire its terminals accept before upsizing."
+    },
+    {
+     "item": "6 AWG tinned copper lugs, assorted #10, 5/16 and 3/8 in studs (pack of 10)",
+     "spec": "Lynx, fuse block and MRBF ends of the 6 AWG cables",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Pre-cut adhesive-lined heat shrink for battery lugs, red and black",
+     "spec": "seal every crimped lug",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/pre-cut-adhesive-lined-heat-shrink/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "acegoo 12 V recessed LED puck lights, dimmable, 6-pack",
+     "spec": "ceiling lighting in two zones (about 10 lights used)",
+     "qty": 2,
+     "unit": "pack",
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "Walmart",
+     "url": "https://www.walmart.com/ip/acegoo-RV-Light-Boat-Recessed-Ceiling-Ultra-Thin-Dimmable-Waterproof-Light-12V-led-Camper-Van-Truck-Motorhome-Sailboat-Interior-Lighting-6-Pack-Silve/5294830779",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Warm white (3000 K)."
+    },
+    {
+     "item": "acegoo 12 V PWM rotary LED dimmer switch",
+     "spec": "one per lighting zone",
+     "qty": 2,
+     "unit": "each",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No US product page confirmed."
+    },
+    {
+     "item": "12 V rocker switches, 20 A, round 3/4 in mount (5-pack)",
+     "spec": "water pump, porch or garage light, spare",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Blue Sea Systems 1045 dual USB charger socket, 4.8 A",
+     "spec": "bedside x2 and galley",
+     "qty": 3,
+     "unit": "each",
+     "unit_price": 32.0,
+     "price_status": "estimated",
+     "vendor": "West Marine",
+     "url": "https://www.westmarine.com/blue-sea-systems-dual-usb-charger-socket-mounted-17054172.html",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. A USB-C version is available if preferred."
+    },
+    {
+     "item": "Blue Sea Systems 1011 12 V dash socket",
+     "spec": "galley or garage 12 V outlet",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 14.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Wirefy heat-shrink ring terminal and butt connector kit, about 540 pieces",
+     "spec": "terminate branch circuits at the fuse block and devices",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "WAGO 221 lever-nut assortment, about 36 pieces",
+     "spec": "joining puck light leads to the 16/2 runs",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Battery hold-down: 1.5 in aluminum angle frame, 2 stainless footman loops and a 1.5 in cam strap",
+     "spec": "retain the 70 lb battery to the floor or cabinet structure",
+     "qty": 1,
+     "unit": "set",
+     "unit_price": 35.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Site-built; no single product page."
+    },
+    {
+     "item": "1/2 in Baltic birch plywood panel, 2 ft x 4 ft",
+     "spec": "electrical backer board",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 28.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Skip if the cabinet kit supplies a mounting panel."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Hole saw kit",
+     "common": true,
+     "notes": "puck light and outlet cutouts"
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Wire stripper and ratcheting crimper",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Heat gun",
+     "common": true,
+     "notes": "adhesive heat shrink on lugs"
+    },
+    {
+     "item": "Digital multimeter",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": "strip 2/0 jacket"
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Trim removal tool kit",
+     "common": true,
+     "notes": "driver seat base and floor trim"
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "TEMCo TH0005 hydraulic cable lug crimper, 11 ton, 10 AWG to 600 MCM",
+     "common": false,
+     "qty": 1,
+     "unit_price": 80.0,
+     "price_status": "estimated",
+     "vendor": "TEMCo Industrial",
+     "url": "https://temcoindustrial.com/th0005-v2-0-hydraulic-cable-lug-crimper-11-us-ton-10-awg-to-600-mcm-electrical-terminal-cable-wire-tool-kit-with-32-die-sets",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Good tool to share in a class."
+    },
+    {
+     "item": "Klein Tools 63050 high-leverage cable cutter, 9-1/2 in",
+     "common": false,
+     "qty": 1,
+     "unit_price": 32.0,
+     "price_status": "estimated",
+     "vendor": "ToolSource",
+     "url": "https://toolsource.com/cable-cutters-c-194_238_240/high-leverage-cable-cutter-9-12-in-p-69353.html",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Cuts 2/0 copper cleanly."
+    },
+    {
+     "item": "TEKTON 3/8 in drive click torque wrench, 10-80 ft-lb",
+     "common": false,
+     "qty": 1,
+     "unit_price": 42.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. For M8 and M10 terminal nuts; use each manual's torque value."
+    }
+   ]
+  },
+  {
+   "phase_number": 9,
+   "phase_name": "Solar, inverter and shore power",
+   "phase_notes": "400 W (2 x 200 W in series, under 50 V open circuit) into a Victron SmartSolar 100/30, plus a MultiPlus 12/2000 inverter-charger fed by a 30 A shore inlet. AC path: inlet -> 30 A breaker -> MultiPlus AC-in; MultiPlus AC-out -> small breaker box (2 x 20 A) -> GFCI as the first outlet on each branch. Do not bond neutral to ground in either breaker box (the MultiPlus ground relay does it when inverting), ground the MultiPlus case and the AC ground to the chassis, and have a licensed electrician or instructor inspect the 120 V work before first plug-in. Roof work is a fall hazard; cover the panels or leave MC4s unplugged until the PV breaker is in. The 2/0 inverter cables, MEGA fuses, lug crimper and torque wrench are bought in phase 8 and reused here.",
+   "tasks": [
+    {
+     "task": "Install roof crossbars on the factory roof rails and bolt both panels down",
+     "hours_low": 3,
+     "hours_high": 4.5,
+     "notes": "Lay out around the roof fan first. Two people to lift panels."
+    },
+    {
+     "task": "Drill the roof entry, prime the bare metal, bond and seal the cable gland; run PV wire to the electrical cabinet and make MC4 ends",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": "Series connection: panel 1 negative to panel 2 positive."
+    },
+    {
+     "task": "Mount MPPT and PV breaker; wire PV in and 6 AWG out to the Lynx; set the battery profile in VictronConnect",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": "Connect the battery side before the PV side."
+    },
+    {
+     "task": "Mount the MultiPlus on the backer board, connect 2/0 DC cables and the case ground",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "About 30 lb; vertical mount with 4 in clearance. Expect a spark on first connection; pre-charge through a resistor or leave the switch off."
+    },
+    {
+     "task": "Cut the body opening and install the shore power inlet",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Measure three times; deburr, prime and seal the cut."
+    },
+    {
+     "task": "Install both AC breaker boxes; wire inlet -> 30 A breaker -> MultiPlus -> branch breakers with 10/3 triplex and ferrules",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": ""
+    },
+    {
+     "task": "Install outlet boxes, GFCI and downstream outlets on the 12/3 runs",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Use crimped fork or ring terminals or clamp-plate back-wiring for stranded wire."
+    },
+    {
+     "task": "Configure the MultiPlus with the MK3-USB (LiFePO4 charge profile, 30 A shore limit); test inverter, charger, transfer and every outlet",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Rich Solar MEGA 200 W monocrystalline solar panel (RS-M200)",
+     "spec": "2 panels in series = 400 W",
+     "qty": 2,
+     "unit": "each",
+     "unit_price": 203.99,
+     "price_status": "looked up",
+     "vendor": "Battle Born Batteries",
+     "url": "https://battlebornbatteries.com/products/200w-solar-panel",
+     "notes": "Sale price when read (regular $239.99). Roughly 59 x 27 in each; confirm layout around the roof fan."
+    },
+    {
+     "item": "Roof-rail crossbars: 3 x 80/20 15-series aluminum crossbars on Sprinter roof-rail mounting towers",
+     "spec": "carry the panels on the factory roof rails without drilling the roof",
+     "qty": 1,
+     "unit": "set",
+     "unit_price": 300.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. Requires factory roof rails. Bolt-on upgrade: Flatline Van Co Low Pro roof rack for the 144 high roof (https://flatlinevanco.com/products/low-pro-roof-rack-144), roughly $1,200 estimated."
+    },
+    {
+     "item": "Stainless panel mounting hardware: M6 or 1/4-20 bolts, T-nuts, nyloc nuts, aluminum L-brackets",
+     "spec": "fasten 2 panels to the crossbars",
+     "qty": 1,
+     "unit": "set",
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Hardware store items."
+    },
+    {
+     "item": "Renogy double cable entry gland (roof housing)",
+     "spec": "weatherproof roof pass-through for the PV pair",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Sikaflex-221 polyurethane adhesive sealant, 10.1 oz",
+     "spec": "bond and seal the gland and the shore inlet",
+     "qty": 1,
+     "unit": "tube",
+     "unit_price": 14.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. Skip if left over from the roof fan phase."
+    },
+    {
+     "item": "Renogy 20 ft 10 AWG solar extension cable pair with MC4 connectors",
+     "spec": "roof array to PV breaker (cut to length, use the off-cuts)",
+     "qty": 1,
+     "unit": "pair",
+     "unit_price": 32.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "MC4 connector pairs (5-pack)",
+     "spec": "series jumper and spares",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "MidNite Solar MNEPV20 DIN-rail DC breaker, 20 A 150 VDC",
+     "spec": "PV disconnect between roof and MPPT",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 17.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "MidNite Solar Baby Box breaker enclosure (MNBABYBOX)",
+     "spec": "enclosure for the PV breaker",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 17.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Victron SmartSolar MPPT 100/30 solar charge controller",
+     "spec": "400 W at 12 V is about 30 A; built-in Bluetooth",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 135.0,
+     "price_status": "estimated",
+     "vendor": "eMarine",
+     "url": "https://emarineinc.com/products/victron-smartsolar-mppt-100-30-charge-controller",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Typical range $115 to $160."
+    },
+    {
+     "item": "Victron MultiPlus 12/2000/80-50 120V inverter-charger (UL 458)",
+     "spec": "2000 VA inverter, 80 A charger, 50 A transfer switch",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 861.9,
+     "price_status": "looked up",
+     "vendor": "Battle Born Batteries",
+     "url": "https://battlebornbatteries.com/products/multiplus-12-2000-80-50-120v-ul-458",
+     "notes": ""
+    },
+    {
+     "item": "Victron Interface MK3-USB",
+     "spec": "required once to program the MultiPlus for LiFePO4 and a 30 A shore limit",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 65.45,
+     "price_status": "looked up",
+     "vendor": "Battle Born Batteries",
+     "url": "https://battlebornbatteries.com/products/multiplus-12-2000-80-50-120v-ul-458",
+     "notes": "Price read from the add-on list on the MultiPlus page. A class can share one. VE.Bus Smart Dongle ($93.50 on the same page) adds Bluetooth monitoring; a Cerbo GX is optional."
+    },
+    {
+     "item": "4 AWG cable (per foot)",
+     "spec": "MultiPlus case ground to chassis ground",
+     "qty": 6,
+     "unit": "ft",
+     "unit_price": 2.75,
+     "price_status": "estimated",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/4-awg-sgx-wire-per-foot/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Plus two 4 AWG lugs."
+    },
+    {
+     "item": "Marinco 303SSEL-B 30 A 125 V stainless power inlet",
+     "spec": "shore power inlet, L5-30 twist-lock",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 95.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. Upgrade: SmartPlug 30 A inlet and cord set (about $350 to $450)."
+    },
+    {
+     "item": "Camco PowerGrip 25 ft 30 A marine-style locking RV cord (TT-30P to L5-30R)",
+     "spec": "shore power cord",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 65.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Camco 15 A male to 30 A female dogbone adapter",
+     "spec": "plug into a household outlet at home",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. Set the MultiPlus input limit to 12 A when using it."
+    },
+    {
+     "item": "Ancor Marine Grade tinned triplex round cable 10/3 AWG, 25 ft",
+     "spec": "inlet -> 30 A breaker -> MultiPlus -> branch breaker box",
+     "qty": 1,
+     "unit": "spool",
+     "unit_price": 80.0,
+     "price_status": "estimated",
+     "vendor": "Fisheries Supply",
+     "url": "https://fisheriessupply.com/ancor-standard-tinned-triplex-boat-cable-round",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. Page lists all gauges; pick 10/3."
+    },
+    {
+     "item": "Square D QO 2-space indoor load center with QO130 30 A breaker",
+     "spec": "shore main breaker within 10 ft of cable from the inlet",
+     "qty": 1,
+     "unit": "set",
+     "unit_price": 45.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. Leave the bonding screw out."
+    },
+    {
+     "item": "120 V AC miniature breaker box, 2 circuits (30 A main, 2 x 20 A)",
+     "spec": "branch breakers on the MultiPlus AC output",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 75.0,
+     "price_status": "estimated",
+     "vendor": "EXPLORIST.life",
+     "url": "https://shop.explorist.life/shop/all-products/120v-ac-breaker-box-30a-with-2x20a-breakers/",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price."
+    },
+    {
+     "item": "Leviton SmartlockPro 20 A GFCI receptacle, white",
+     "spec": "first outlet on each branch; protects the outlets downstream",
+     "qty": 2,
+     "unit": "each",
+     "unit_price": 24.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Leviton 20 A commercial-grade duplex receptacle with back-wire clamps, white",
+     "spec": "downstream outlets (bedside, garage)",
+     "qty": 2,
+     "unit": "each",
+     "unit_price": 5.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Carlon 1-gang old-work outlet box",
+     "spec": "one per receptacle, mounts in cabinet or wall panel",
+     "qty": 4,
+     "unit": "each",
+     "unit_price": 4.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "1-gang cover plates, 2 decorator (GFCI) and 2 duplex",
+     "spec": "outlet trim",
+     "qty": 4,
+     "unit": "each",
+     "unit_price": 1.5,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Hole saw kit",
+     "common": true,
+     "notes": "shore inlet opening"
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": "roof gland hole"
+    },
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": "only if the inlet needs a non-round cutout"
+    },
+    {
+     "item": "File and deburring tool",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Wire stripper and ratcheting crimper",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Digital multimeter",
+     "common": true,
+     "notes": "check PV polarity and voltage before connecting the MPPT"
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step ladder or work platform",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Work gloves",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "MC4 solar crimper kit with spanner wrenches (10-14 AWG)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Klein Tools RT210 GFCI outlet tester",
+     "common": false,
+     "qty": 1,
+     "unit_price": 14.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed."
+    },
+    {
+     "item": "Ferrule crimper kit with insulated ferrules, 22 to 6 AWG",
+     "common": false,
+     "qty": 1,
+     "unit_price": 28.0,
+     "price_status": "estimated",
+     "vendor": "",
+     "url": "",
+     "notes": "Price not read today (shared web lookup budget ran out); estimate from typical 2026 street price. No product page confirmed. For MultiPlus AC terminals, Orion XS and MPPT screw terminals."
+    }
+   ]
+  }
+ ]
+}

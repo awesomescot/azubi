@@ -1,0 +1,1308 @@
+{
+ "summary": "The BrightDrop 400 is a walk-in step van: a near-rectangular cargo box (117.5 in long, 83.7 in wall to wall, 82 in high) with composite side and roof panels on a metal frame, a factory composite sandwich floor, a factory bulkhead with a 28 in door to the cab, and a rear roll-up door. Easier than a Sprinter: flat, square walls (little scribing, cheap clamp-ring RV windows fit, a full 60 x 80 in queen fits crosswise), no cab partition or cab window covers to buy because the bulkhead stays, far less rust work, and GM provides two 30 A relay-controlled 12 V upfitter circuits. Harder: the high-voltage pack sits under the floor between the axles, so nothing may be screwed or drilled through the floor there and there is no place for an under-chassis tank; there is no alternator (DC-DC charging is capped by the 30 A upfitter circuit, about 300 W) and no fuel tank (a diesel heater needs its own 10 L tank); composite skins will not hold rivet nuts or screws, so framing is bolted only to metal frame members and bonded elsewhere; and the roll-up door's overhead tracks take the top of the rear ceiling (76 in clear with the door open), leak air and are hard to insulate. The camper aftermarket is very thin: I found no BrightDrop-specific windows, fan adapter, cabinet kit, bed kit, tanks, window covers or threshold trim. The only BrightDrop-specific part found is the Torklift no-drill roof rack (FL1005, from $1,631). Everything else here is universal and the fit is custom. At 9 ft 9 in the 400's cargo box is about a foot shorter than a Sprinter 144's, so a fixed bed plus a 60 in galley and a bench is tight; the BrightDrop 600 (168.9 in cargo length, same width and height) is the more comfortable camper shell if the school can choose. GM documents read today do not publish the 12 V DC-DC (APM) rating, the roof load limit, wall-frame spacing or tie-down thread size, so those must be measured on the van or asked of GM Upfitter Integration. From memory, not checked today: GM announced in late 2025 that BrightDrop production would end, so supply is remaining and used stock.",
+ "dimensions_used": "BrightDrop 400 (GM spec sheet, MY26): internal cargo length 117.51 in, width wall to wall 83.68 in, 54.71 in between wheel housings, cargo height 82 in door closed / 76 in with the roll-up door open, 412.1 cu ft, rear opening 57.57 x 73.44 in, bulkhead door opening 28.21 x 75.81 in, floor 27.2 in above ground, wheelbase 153 in, rear overhang 51.5 in, GVWR 9,990 lb (11,000 lb optional), payload 1,770 to 2,690 lb at 9,990 lb GVWR depending on battery and drive, 6 fixed tie-downs at 1,000 lb each, composite anti-slip sandwich floor, optional translucent roof (CC4). Floor area about 68 sq ft, each side wall about 67 sq ft, ceiling about 68 sq ft. Source: https://californiahvip.org/wp-content/uploads/2023/03/AL-MY26-BrightDrop-400-and-600-Spec-Sheet-250623.pdf ; body materials, upfitter circuits and no-drill zones from the GM body builder manual: https://www.gmupfitter.com/wp-content/uploads/2025/09/26MY-Chevrolet-BrightDrop-400-600-V090425-CLEAN-FINAL.pdf",
+ "changes": [
+  {
+   "id": "1:supplies:0",
+   "action": "keep_with_note",
+   "notes": "Vanspace 3D was chosen for its Sprinter 144 template. No BrightDrop template was confirmed; draw the box from the measured dimensions (117.5 x 83.7 x 82 in) as a custom van and add the roll-up door track zone and wheel housings by hand."
+  },
+  {
+   "id": "2:supplies:5",
+   "action": "requantify",
+   "qty": 1,
+   "unit": "can",
+   "notes": "Side and roof skins are composite and do not rust; converter is only for the steel/aluminium frame members, wheel housings and door hardware."
+  },
+  {
+   "id": "2:supplies:7",
+   "action": "replace",
+   "item": "PaintScratch touch-up paint pen kit, Chevrolet White WA8624 / 50 / GAZ (Summit White)",
+   "spec": "1/2 oz basecoat pen, primer pen, clearcoat pen, cutting creme",
+   "qty": 1,
+   "unit": "kit",
+   "unit_price": 46.95,
+   "price_status": "looked up",
+   "vendor": "PaintScratch",
+   "url": "https://www.paintscratch.com/colors/chevrolet/white-wa862450gaz/kit-pen",
+   "notes": "Replaces the Mercedes Arctic White pen. Sold only as a kit on this page; stock unclear (one part of the page says sold out). Confirm the paint code on the van's service-parts label first: I did not verify that BrightDrop fleet white is WA8624. Composite panels need touch-up for looks only."
+  },
+  {
+   "id": "2:supplies:9",
+   "action": "keep_with_note",
+   "notes": "Only for holes in metal frame members left by shelving or fleet equipment. Holes in composite skins are sealed with Sikaflex and a bonded patch, not a snap-in plug."
+  },
+  {
+   "id": "3:supplies:0",
+   "action": "keep_with_note",
+   "notes": "Fan itself is unchanged. It must sit forward of the roll-up door's overhead tracks and between roof bows; if the van has the optional translucent roof (CC4), ask GM Upfitter Integration before cutting it."
+  },
+  {
+   "id": "3:supplies:1",
+   "action": "drop",
+   "notes": "Sprinter-only part (levels the ribbed Sprinter roof). No BrightDrop fan adapter found. Check the roof profile on the van: on a flat composite roof the fan flange beds directly in butyl tape over a bonded interior wood frame; if the roof is ribbed, make a filler ring from PVC trim board."
+  },
+  {
+   "id": "3:supplies:2",
+   "action": "replace",
+   "item": "RecPro RV window 30 in W x 15 in H, horizontal slide, with trim (clamp) ring and screen",
+   "spec": "tinted tempered glass; cut-out 29-5/8 x 14-5/8 in, 3-1/8 in corner radius; trim ring made for a 1-1/2 in thick wall",
+   "qty": 2,
+   "unit": "each",
+   "unit_price": 129.95,
+   "price_status": "looked up",
+   "vendor": "RecPro",
+   "url": "https://recpro.com/rv-window-teardrop-30-w-x-15-h-horizontal-slide-with-trim-camper-window-replacement/",
+   "notes": "Replaces the Sprinter sliding-door window (the BrightDrop cargo box has no sliding door) and the bonded bunk window: one each side wall. Clamp-ring windows suit flat composite walls; the wall must be built up to 1-1/2 in around the cut-out with a bonded wood frame. No BrightDrop-specific window exists. Cutting the composite side panel is workable only between frame members and away from wiring; GM's guide is silent on windows, so confirm placement with GM Upfitter Integration. Premium alternative read today at Campervan HQ: Arctic Tern double-pane 300 x 500 mm $611 and 450 x 900 mm $843 (wall 24 to 34 mm and up, blind and screen built in)."
+  },
+  {
+   "id": "3:supplies:3",
+   "action": "drop",
+   "notes": "Covered by the second RecPro window on line 3:supplies:2. The AM Auto bunk window is urethane-bonded to steel and is not the right choice for a thin composite panel."
+  },
+  {
+   "id": "3:supplies:4",
+   "action": "drop",
+   "notes": "No urethane-bonded glass on this build. Clamp-ring windows seal with butyl tape (line 3:supplies:5)."
+  },
+  {
+   "id": "3:supplies:5",
+   "action": "requantify",
+   "qty": 2,
+   "unit": "roll",
+   "notes": "One 30 ft roll does the fan; two 30 x 15 in windows need about 15 ft more, plus the solar gland and shore inlet."
+  },
+  {
+   "id": "3:supplies:7",
+   "action": "keep_with_note",
+   "notes": "Primer is for any cut metal frame edge. Cut composite edges are sealed with Sikaflex or epoxy, not primer."
+  },
+  {
+   "id": "3:supplies:9",
+   "action": "keep_with_note",
+   "notes": "Metal blades are still needed for frame members and brackets; the roof and wall skins need the composite blades added below."
+  },
+  {
+   "id": "3:tools:16",
+   "action": "drop",
+   "notes": "Suction lifters were for setting bonded glass. Not needed for clamp-ring windows."
+  },
+  {
+   "id": "3:tools:18",
+   "action": "drop",
+   "notes": "Sheet-steel shear attachment; the BrightDrop skins are composite, cut with a jigsaw or oscillating tool."
+  },
+  {
+   "id": "4:supplies:0",
+   "action": "requantify",
+   "qty": 1,
+   "unit": "box",
+   "notes": "Composite panels do not ring like sheet steel. One 36 sq ft box covers the wheel housings, the steel bulkhead and any metal door skins."
+  },
+  {
+   "id": "4:supplies:1",
+   "action": "requantify",
+   "qty": 55,
+   "unit": "linear ft",
+   "notes": "Two side walls 134 sq ft + ceiling 68 sq ft + bulkhead about 40 sq ft = 242 sq ft, plus about 12 percent waste = 275 sq ft at 5 ft wide. Rigid 1 in polyiso board is a cheaper option on these flat walls. The roll-up door is not included (see the door curtain in phase 14)."
+  },
+  {
+   "id": "4:supplies:2",
+   "action": "requantify",
+   "qty": 7,
+   "unit": "can",
+   "notes": "About 1 can per 8 linear ft of Thinsulate. Test the adhesive on a hidden patch of the composite panel first."
+  },
+  {
+   "id": "5:supplies:6",
+   "action": "keep_with_note",
+   "notes": "Grommets go in holes through metal frame members only. Never drill the floor and never route or clip anything to orange high-voltage cable."
+  },
+  {
+   "id": "6:supplies:0",
+   "action": "keep_with_note",
+   "notes": "Floor is 117.5 x 83.7 in = 68 sq ft; 3 sheets (96 sq ft) still cover it, laid across the van and cut to 83.7 in."
+  },
+  {
+   "id": "6:supplies:1",
+   "action": "requantify",
+   "qty": 3,
+   "unit": "sheet",
+   "notes": "Sheets run across the van (cut to 83.7 in) and each covers 48 in of the 117.5 in length: 2.45 sheets, so 3. Laid on top of the factory composite floor."
+  },
+  {
+   "id": "6:supplies:2",
+   "action": "requantify",
+   "qty": 5,
+   "unit": "tube",
+   "notes": "68 sq ft of floor against 62 on the Sprinter, and the subfloor is held mostly by adhesive."
+  },
+  {
+   "id": "6:supplies:3",
+   "action": "keep_with_note",
+   "notes": "Do not buy until one factory tie-down bolt has been removed and measured: the BrightDrop tie-down thread size and length were not found in GM documents (M8 is the Sprinter size). 6 tie-downs (5 with a spare tyre)."
+  },
+  {
+   "id": "6:supplies:6",
+   "action": "requantify",
+   "qty": 15,
+   "unit": "linear ft",
+   "notes": "The floor is 83.7 in wide, wider than the 72 in roll, so lay two pieces across the van: 2 x 7.25 ft, with one seam hidden under the bed. A single 10 ft lengthwise piece works only if cabinets cover a 6 in strip along each wall."
+  },
+  {
+   "id": "6:supplies:7",
+   "action": "keep_with_note",
+   "notes": "Half gallon covers 85 to 100 sq ft; the floor is 68 sq ft."
+  },
+  {
+   "id": "6:supplies:8",
+   "action": "keep_with_note",
+   "notes": "Two 72 in pieces cover the rear door sill (57.6 in opening) and the bulkhead door (28 in). There is no slider step."
+  },
+  {
+   "id": "7:supplies:0",
+   "action": "keep_with_note",
+   "notes": "Rivet nuts go ONLY into steel or aluminium frame members (pillars, roof bows, shelving rails). They will not hold in the composite skin. Frame spacing was not published; count the mounting points on the van before ordering."
+  },
+  {
+   "id": "7:supplies:1",
+   "action": "keep_with_note",
+   "notes": "Plus-nuts suit thin aluminium frame sections; same rule, metal frame only."
+  },
+  {
+   "id": "7:supplies:4",
+   "action": "requantify",
+   "qty": 20,
+   "unit": "piece",
+   "notes": "Two 9.8 ft walls with strips at about 24 in centres plus top and bottom rails, ceiling strips, bulkhead, and built-up frames around two windows and the fan."
+  },
+  {
+   "id": "7:supplies:5",
+   "action": "requantify",
+   "qty": 9,
+   "unit": "sheet",
+   "notes": "Walls: 117.5 in / 48 in = 2.45 sheets each, 5 for both; ceiling 83.7 in wide laid across = 3; bulkhead face = 1."
+  },
+  {
+   "id": "7:supplies:6",
+   "action": "requantify",
+   "qty": 12,
+   "unit": "yard",
+   "notes": "Wall and bulkhead panels total about 175 sq ft; 60 in fabric is 15 sq ft per yard."
+  },
+  {
+   "id": "7:supplies:7",
+   "action": "requantify",
+   "qty": 5,
+   "unit": "can",
+   "notes": "Two more yards of fabric to bond."
+  },
+  {
+   "id": "8:supplies:8",
+   "action": "keep_with_note",
+   "notes": "No alternator: the Orion XS is fed from one of GM's two 30 A relay-controlled 12 V upfitter circuits, which is supplied by the van's own DC-DC converter from the traction pack while the vehicle is on. Set the Orion XS input current limit to 24 A or less (80 percent of the 30 A circuit), which gives roughly 300 W, about 22 A into the house battery. GM's documents read today do not publish the DC-DC (APM) rating or a continuous accessory limit, so confirm with GM Upfitter Integration and do not parallel the two circuits without their approval. Never connect to the 12 V battery posts or anything orange. On 2026 vans the built-in cargo-area 120/240 V outlets (up to 7.2 kW, vehicle on and in Park) can also feed the MultiPlus through the shore cord, which charges far faster than the DC-DC."
+  },
+  {
+   "id": "8:supplies:9",
+   "action": "drop",
+   "notes": "Was the fuse holder at the Sprinter starter-battery tap. The GM upfitter circuit is already fused and relay-switched at 30 A; do not add a tap at the 12 V battery."
+  },
+  {
+   "id": "8:supplies:10",
+   "action": "drop",
+   "notes": "See 8:supplies:9; no starter-battery tap on this van."
+  },
+  {
+   "id": "8:supplies:6",
+   "action": "keep_with_note",
+   "notes": "The Orion XS output position can drop to a 40 A MEGA fuse because the charger is limited to about 24 A; 60 A is still safe for 6 AWG."
+  },
+  {
+   "id": "8:supplies:16",
+   "action": "keep_with_note",
+   "notes": "Still about 30 ft: the upfitter connector is in the cab and the run goes through the bulkhead to the electrical cabinet and back. At 24 A, 8 AWG would do; 6 AWG keeps voltage drop low. Route inside the body, never under the floor."
+  },
+  {
+   "id": "9:supplies:1",
+   "action": "replace",
+   "item": "Artek Rocker Mount solar feet, set of 4",
+   "spec": "bolt to the panel frame; base bonds to metal or fiberglass roofs with 3M VHB tape, no drilling",
+   "qty": 2,
+   "unit": "set of 4",
+   "unit_price": 15.0,
+   "price_status": "looked up",
+   "vendor": "Sprinter Store",
+   "url": "https://www.sprinterstore.com/artek-rocker-mount-solar-feet",
+   "notes": "Replaces the Sprinter roof-rail crossbar brackets: the BrightDrop has no roof rails and a composite roof, so bonded feet are the standard. One set per panel. Page does not say VHB is included or which frame thickness fits (Rich Solar frame is about 35 mm), and stock is not shown. Bond over roof bows where possible, scuff and alcohol-wipe, VHB plus a perimeter bead of Sikaflex-252, and add a safety tether. Bolted alternative: Torklift no-drill roof rack FL1005 (see additions, qty 0)."
+  },
+  {
+   "id": "9:supplies:2",
+   "action": "keep_with_note",
+   "notes": "Fallback if the rocker feet do not suit the panel frame: bond these Z brackets to the roof with VHB and Sikaflex-252. Not needed if the rocker feet fit."
+  },
+  {
+   "id": "9:supplies:3",
+   "action": "keep_with_note",
+   "notes": "Gland is bonded with Sikaflex to the composite roof; drill the entry hole forward of the roll-up door tracks and seal the cut composite edge."
+  },
+  {
+   "id": "9:supplies:13",
+   "action": "keep_with_note",
+   "notes": "Inlet goes through a composite side panel: back it with a bonded plywood or aluminium plate so the screws are not carried by the skin alone."
+  },
+  {
+   "id": "10:supplies:0",
+   "action": "replace",
+   "item": "Espar (Eberspacher) Airtronic AS3 D2L 12 V diesel 2 kW heater kit, universal",
+   "spec": "heater, EasyStart Pro controller, fuel pump, fuel hose, 600 mm fuel pick-up tube, muffler, 2 m exhaust, 1 m intake, 0.5 m of 60 mm duct, harness",
+   "qty": 1,
+   "unit": "kit",
+   "unit_price": 1479.0,
+   "price_status": "looked up",
+   "vendor": "Heatso",
+   "url": "https://heatso.com/espar-airtronic-as3-d2l-12v-7500btu-heater-kit",
+   "notes": "Universal kit instead of the Sprinter kit: no Sprinter floor plate or tank tap. In stock when read. The BrightDrop has no fuel tank, so the heater runs from its own 10 L tank (see additions). Draws 6 to 27 W; automatic altitude adjustment to about 13,000 ft. Budget alternative: a Vevor-type 2 kW heater, roughly $100 to $160 (estimated)."
+  },
+  {
+   "id": "10:supplies:6",
+   "action": "keep_with_note",
+   "notes": "Primer only if a metal member is cut. The cut edge of the composite floor is sealed with Sikaflex or epoxy."
+  },
+  {
+   "id": "10:supplies:9",
+   "action": "keep_with_note",
+   "notes": "Loom is for the heater's own fuel line and pump harness under the rear overhang; keep them well away from orange cable and the pack."
+  },
+  {
+   "id": "10:tools:1",
+   "action": "keep_with_note",
+   "notes": "The floor is a composite sandwich, not sheet steel: use a hole saw and a composite blade, and only in the rear overhang after checking underneath."
+  },
+  {
+   "id": "10:tools:18",
+   "action": "keep_with_note",
+   "notes": "Lift only at the GM-specified jacking points. Never place a jack or stand under the battery pack."
+  },
+  {
+   "id": "11:supplies:0",
+   "action": "drop",
+   "notes": "Infinity Vans sells only Sprinter kits; no BrightDrop cabinet kit was found from Infinity, The Vansmith, Timber Van Kits or others."
+  },
+  {
+   "id": "11:supplies:1",
+   "action": "keep_with_note",
+   "notes": "A floor-standing base cabinet, so it can be used in the BrightDrop, but Vansmith lists it for Sprinter. Ask Vansmith whether the back is square or profiled to the Sprinter wall; fix it to the subfloor and to wall furring that is bolted to frame members. 60 in of galley takes half the 117.5 in cargo length."
+  },
+  {
+   "id": "11:supplies:2",
+   "action": "replace",
+   "item": "DIY square upper cabinet, about 8 ft run: 1/2 in birch plywood plus doors hardware",
+   "spec": "2 sheets 1/2 in birch plywood, 4 lift-up doors, soft-close hinges, lift stays, push latches, LED strip",
+   "qty": 1,
+   "unit": "set",
+   "unit_price": 380.0,
+   "price_status": "estimated",
+   "vendor": "local lumber yard plus hardware supplier",
+   "url": "",
+   "notes": "Replaces the Sprinter-profiled Vansmith upper kit. No universal square upper kit with a public price and stated fit was found; the BrightDrop's flat wall and near-square ceiling corner make a plain plywood box workable for a class. Fitting is custom: hang it from furring bolted to wall frame members and roof bows, and keep it clear of the roll-up door tracks. Assembled alternative read today: The Vansmith 54/60 in upper cabinet, $1,700, described as for 'Sprinter, ProMaster or another model' (fit not confirmed)."
+  },
+  {
+   "id": "11:supplies:3",
+   "action": "replace",
+   "item": "TNUTZ EX-1515L 1.5 x 1.5 in T-slot aluminium extrusion, 96 in bar",
+   "spec": "freestanding bed frame for a crosswise 60 x 80 in bed: 2 beams at 80 in, 5 cross members at 57 in, 6 legs at about 34 in",
+   "qty": 8,
+   "unit": "bar",
+   "unit_price": 43.7,
+   "price_status": "looked up",
+   "vendor": "TNUTZ",
+   "url": "https://www.tnutz.com/product/ex-1515l/",
+   "notes": "Replaces the Versabed, which hangs from Sprinter ribs and is 66.5 in wide; every panel-bed kit found tops out near 72 in (RB Components universal kit: 57 to 69.5 in, $4,096) and the BrightDrop is 83.7 in wall to wall. $43.70 is the top of the page's price range, taken as the 96 in bar (about $0.45 per in); cut charges not shown. The frame stands on the subfloor and is tied to wall frame members, so no load hangs on composite skin. Fully custom: cut list must come from the measured van."
+  },
+  {
+   "id": "11:supplies:4",
+   "action": "keep_with_note",
+   "notes": "Listed by Vansmith as a generic van bench with no make named; fits as a freestanding box."
+  },
+  {
+   "id": "11:supplies:5",
+   "action": "keep_with_note",
+   "notes": "Cabinet anchors go into metal frame members or the bonded furring only, never into composite skin and never through the floor."
+  },
+  {
+   "id": "11:supplies:12",
+   "action": "requantify",
+   "qty": 14,
+   "unit": "linear ft",
+   "notes": "A crosswise 60 x 80 in bed needs two 39 in wide strips 80 in long = 13.3 ft."
+  },
+  {
+   "id": "12:supplies:0",
+   "action": "replace",
+   "item": "Northwest Conversions 20 gallon galley/universal water tank (fresh or grey)",
+   "spec": "16 x 16 x 18 in, 16 lb empty, pre-installed 1/2 in and 1-1/2 in NPT fittings, gravity fill and vent",
+   "qty": 1,
+   "unit": "each",
+   "unit_price": 195.5,
+   "price_status": "looked up",
+   "vendor": "Van Land",
+   "url": "https://vanlandstore.com/products/nw-conversions-20-gallon-galley-water-tank-fresh-grey",
+   "notes": "Replaces the S&B Sprinter wheel-well tank, which is moulded to the Sprinter arch. Sale price (regular $230); in stock, ships in 5 to 7 business days. Sits inside under the bed or in the galley, strapped down. Straps are not listed as included and the port count and positions are not stated. Cheaper blank tanks read at RecPro: 20 gal 25 x 14 x 14 in $154.95, 21 gal 39 x 16 x 8 in $129.95 (fittings extra)."
+  },
+  {
+   "id": "12:supplies:1",
+   "action": "replace",
+   "item": "Reliance Aqua-Tainer 7 gallon water container, used as a removable grey-water jug",
+   "spec": "11-1/4 x 11 x 15-1/4 in, sits under the sink",
+   "qty": 1,
+   "unit": "each",
+   "unit_price": 24.99,
+   "price_status": "looked up",
+   "vendor": "West Marine",
+   "url": "https://www.westmarine.com/reliance-products-7-gallon-aqua-tainer-11946332.html",
+   "notes": "Replaces the S&B under-chassis tank. The high-voltage pack fills the underfloor between the axles, so there is NO under-chassis tank and no floor drain hole on this build; the sink drains to a jug that is carried out to empty. Out of stock at West Marine when read. A second jug as a spare is sensible."
+  },
+  {
+   "id": "12:supplies:19",
+   "action": "requantify",
+   "qty": 1,
+   "unit": "each",
+   "notes": "Drain run is only sink to jug inside the galley."
+  },
+  {
+   "id": "12:supplies:20",
+   "action": "drop",
+   "notes": "Dump valve was for the under-mount grey tank; the grey jug is lifted out."
+  },
+  {
+   "id": "12:supplies:21",
+   "action": "keep_with_note",
+   "notes": "Optional. Cutting a fill hatch into a composite side panel needs a bonded backing frame; filling through the rear door straight into the tank avoids the hole."
+  },
+  {
+   "id": "12:supplies:27",
+   "action": "keep_with_note",
+   "notes": "The S5U-15 length was specified for the S&B tank. Choose the sender length for the new tank's 18 in height and confirm it has a 1.5 in NPT top port free."
+  },
+  {
+   "id": "12:supplies:29",
+   "action": "keep_with_note",
+   "notes": "Now only for the fill hatch; there is no floor drain penetration."
+  },
+  {
+   "id": "14:supplies:0",
+   "action": "keep_with_note",
+   "notes": "The 60 x 65 in tri-fold still works, but the BrightDrop is 83.7 in wall to wall (about 80 in after insulation and panels), so a standard 60 x 80 in queen fits crosswise; a plain queen foam mattress is cheaper and uses the width. Decide bed depth against the short 117.5 in cargo length."
+  },
+  {
+   "id": "14:supplies:4",
+   "action": "drop",
+   "notes": "No VanMade or other custom-fit BrightDrop windshield shade was found. Not needed: the factory bulkhead and its door separate the cab from the living space."
+  },
+  {
+   "id": "14:supplies:5",
+   "action": "drop",
+   "notes": "Same as 14:supplies:4; the cab is closed off by the factory bulkhead."
+  },
+  {
+   "id": "14:supplies:6",
+   "action": "drop",
+   "notes": "The BrightDrop has a rear roll-up door, not glazed barn doors (check your van for a door window)."
+  },
+  {
+   "id": "14:supplies:7",
+   "action": "replace",
+   "item": "DIY insulated magnetic covers for the two added 30 x 15 in windows and the bulkhead door glass",
+   "spec": "leftover Low-E foil foam from phase 4, 2 yd cover fabric, sew-in magnets or Velcro",
+   "qty": 1,
+   "unit": "set",
+   "unit_price": 60.0,
+   "price_status": "estimated",
+   "vendor": "fabric store",
+   "url": "",
+   "notes": "Replaces the VanMade Sprinter slider shade; nobody makes covers for these openings. The magnets need a steel strip or Velcro on the wood window surround because the walls are not steel."
+  },
+  {
+   "id": "14:supplies:8",
+   "action": "replace",
+   "item": "DIY insulated curtain for the rear roll-up door opening",
+   "spec": "about 5 x 6.5 ft: insulated or quilted fabric panel on a track or snaps across the 57.6 x 73.4 in opening",
+   "qty": 1,
+   "unit": "each",
+   "unit_price": 150.0,
+   "price_status": "estimated",
+   "vendor": "fabric store",
+   "url": "",
+   "notes": "Replaces the VanMade Sprinter cab partition, which is not needed because the factory bulkhead stays. The roll-up door is the big heat and draught leak on this van and cannot be insulated like a panel door; a curtain or a removable insulated inner panel is the practical fix."
+  },
+  {
+   "id": "14:supplies:13",
+   "action": "drop",
+   "notes": "Sprinter-only moulded slider threshold. The BrightDrop has no slider step in the cargo area; the rear sill and bulkhead door are finished with the aluminium trim on line 6:supplies:8."
+  }
+ ],
+ "additions": [
+  {
+   "phase_number": 3,
+   "section": "supplies",
+   "item": "Carbide-grit or fibreglass-rated T-shank jigsaw blades (for example Bosch T341HM or T130RF)",
+   "spec": "cutting composite roof and wall panels cleanly",
+   "qty": 2,
+   "unit": "each",
+   "unit_price": 12.0,
+   "price_status": "estimated",
+   "vendor": "hardware store",
+   "url": "",
+   "notes": "Composite skins chip with coarse wood blades and dull ordinary metal blades. Wear a respirator: the dust is glass fibre."
+  },
+  {
+   "phase_number": 3,
+   "section": "supplies",
+   "item": "Select pine or poplar 1 x 2, 8 ft",
+   "spec": "bonded backing frames around the fan opening and both window cut-outs, built up to the 1-1/2 in the window trim ring needs",
+   "qty": 6,
+   "unit": "piece",
+   "unit_price": 6.0,
+   "price_status": "estimated",
+   "vendor": "local lumber yard",
+   "url": "",
+   "notes": "Bonded to the inside of the composite skin with Sikaflex-252; the clamp ring and fan screws bite into this frame, not the skin."
+  },
+  {
+   "phase_number": 7,
+   "section": "supplies",
+   "item": "Sikaflex-252 structural polyurethane adhesive, white, 300 ml cartridge (Sika 90915)",
+   "spec": "bonding furring strips, window and fan frames and backing plates to composite panels where there is no metal frame member",
+   "qty": 6,
+   "unit": "cartridge",
+   "unit_price": 29.89,
+   "price_status": "looked up",
+   "vendor": "Zoro",
+   "url": "https://www.zoro.com/sika-sikaflex-252-series-white-300-ml-cartridge-sika-90915/i/G010736804/",
+   "notes": "$29.89 each read today; stock not shown. Scuff and alcohol-wipe the panel, and use the Sika primer the data sheet calls for on the panel material."
+  },
+  {
+   "phase_number": 9,
+   "section": "supplies",
+   "item": "3M VHB 5952 double-sided foam tape, 1 in wide, small roll (about 5 yd)",
+   "spec": "under the eight solar mounting feet",
+   "qty": 1,
+   "unit": "roll",
+   "unit_price": 35.0,
+   "price_status": "estimated",
+   "vendor": "industrial supplier",
+   "url": "",
+   "notes": "Only the 36 yd roll was priced on a live page: Uline S-11933, $224 (https://www.uline.com/Product/Detail/S-11933/3M-VHB-Tape/3M-5952-VHB-Double-Sided-Foam-Tape-1-x-36-yds). A 5 yd roll is enough."
+  },
+  {
+   "phase_number": 9,
+   "section": "supplies",
+   "item": "Sikaflex-252 structural polyurethane adhesive, white, 300 ml cartridge (Sika 90915)",
+   "spec": "perimeter bead around each bonded solar foot",
+   "qty": 1,
+   "unit": "cartridge",
+   "unit_price": 29.89,
+   "price_status": "looked up",
+   "vendor": "Zoro",
+   "url": "https://www.zoro.com/sika-sikaflex-252-series-white-300-ml-cartridge-sika-90915/i/G010736804/",
+   "notes": ""
+  },
+  {
+   "phase_number": 9,
+   "section": "supplies",
+   "item": "ALTERNATIVE (qty 0): Torklift no-drill roof rack for 2022-2026 Chevy BrightDrop 400 (FL1005)",
+   "spec": "aluminium bolt-on rack, 500 lb capacity, takes solar panels",
+   "qty": 0,
+   "unit": "each",
+   "unit_price": 1631.0,
+   "price_status": "looked up",
+   "vendor": "Torklift",
+   "url": "https://www.torklift.com/no-drill-roof-rack-solution-2025-chevy-brightdrop-ev",
+   "notes": "The only BrightDrop-specific camper-relevant part found. 'As low as $1,631'; no free ground shipping. Set to 1 and the bonded feet, VHB and Sikaflex lines to 0 to cost a bolted rack. Check that it clears the roof fan."
+  },
+  {
+   "phase_number": 10,
+   "section": "supplies",
+   "item": "Plastic fuel tank, 10 litre",
+   "spec": "dedicated diesel tank for the heater",
+   "qty": 1,
+   "unit": "each",
+   "unit_price": 228.99,
+   "price_status": "looked up",
+   "vendor": "Heatso",
+   "url": "https://www.heatso.com/plastic-fuel-tank-10-liters-capacity-blue/",
+   "notes": "In stock (4) when read; colour unclear on the page. Mount it outside the living space: under the rear overhang behind the rear axle, or in a sealed locker vented to the outside. 10 L runs a 2 kW heater for roughly 40 to 130 hours. The kit's 600 mm pick-up tube is cut to suit."
+  },
+  {
+   "phase_number": 10,
+   "section": "supplies",
+   "item": "Eberspacher / Espar floor mounting plate for Airtronic heaters, stainless",
+   "spec": "seals the heater's intake, exhaust and fuel ports through the floor",
+   "qty": 1,
+   "unit": "each",
+   "unit_price": 35.99,
+   "price_status": "looked up",
+   "vendor": "Heatso",
+   "url": "https://www.heatso.com/floor-mounting-plate-for-eberspacher-espar-and-webasto-heaters",
+   "notes": "In stock. The universal kit does not list a mounting plate. Page does not say whether a gasket is included."
+  },
+  {
+   "phase_number": 10,
+   "section": "supplies",
+   "item": "ALTERNATIVE (qty 0): Heatso external mounting box for Airtronic D2/D2L, stainless",
+   "spec": "15.35 x 6.3 x 4.7 in box so the heater hangs outside under the rear overhang with only the 60 mm ducts entering the body",
+   "qty": 0,
+   "unit": "each",
+   "unit_price": 577.99,
+   "price_status": "looked up",
+   "vendor": "Heatso",
+   "url": "https://www.heatso.com/external-mounting-box-for-airtronic-d2-d2l-air-top-2000-st-stc",
+   "notes": "Use this if there is no floor area in the rear overhang that is clear of the pack, harnesses and cross members for the three heater ports."
+  },
+  {
+   "phase_number": 10,
+   "section": "supplies",
+   "item": "5 gallon yellow diesel can",
+   "spec": "refilling the heater tank",
+   "qty": 1,
+   "unit": "each",
+   "unit_price": 30.0,
+   "price_status": "estimated",
+   "vendor": "hardware store",
+   "url": "",
+   "notes": "An EV owner has no diesel on board otherwise."
+  },
+  {
+   "phase_number": 11,
+   "section": "supplies",
+   "item": "15-series T-slot connectors: corner brackets, anchor fasteners, T-nuts and bolts",
+   "spec": "about 40 joints for the bed frame",
+   "qty": 1,
+   "unit": "lot",
+   "unit_price": 180.0,
+   "price_status": "estimated",
+   "vendor": "TNUTZ",
+   "url": "https://www.tnutz.com/product/ex-1515l/",
+   "notes": "Count from the final cut list."
+  },
+  {
+   "phase_number": 11,
+   "section": "supplies",
+   "item": "Birch plywood, 1/2 in x 4 ft x 8 ft",
+   "spec": "bed deck on the extrusion frame",
+   "qty": 2,
+   "unit": "sheet",
+   "unit_price": 69.95,
+   "price_status": "estimated",
+   "vendor": "Public Lumber",
+   "url": "",
+   "notes": "Same sheet and price as line 6:supplies:1 (not re-read today)."
+  },
+  {
+   "phase_number": 12,
+   "section": "supplies",
+   "item": "1 in polyester cam-buckle straps with footman loops, pair",
+   "spec": "hold the 20 gal tank (about 185 lb full) to the bed frame or cabinet structure",
+   "qty": 1,
+   "unit": "pair",
+   "unit_price": 25.0,
+   "price_status": "estimated",
+   "vendor": "marine supplier",
+   "url": "",
+   "notes": "The tank listing does not include straps. Anchor to the extrusion frame or furring, not through the floor."
+  }
+ ],
+ "phase_updates": [
+  {
+   "phase_number": 1,
+   "phase_notes": "Desk work plus a few hours in the van. Published BrightDrop 400 cargo dimensions are 117.5 in long, 83.7 in wall to wall (54.7 in between wheel housings) and 82 in high, dropping to 76 in under the roll-up door when it is open. Before designing, find and mark on the van the no-drill zones (the whole floor over the high-voltage pack, anything orange, HVAC lines), the metal frame members you may fasten to, and the roll-up door track zone. Order long-lead items at the end of this phase; nearly everything is universal, so allow for returns.",
+   "tasks": [
+    {
+     "task": "Measure the empty van: floor, wall frame members and rails, wheel housings, bulkhead and its door, roof bows, roll-up door tracks; photograph and record",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Check against the GM spec sheet; frame spacing is not published, so this survey matters more than on a Sprinter"
+    },
+    {
+     "task": "Mark no-drill zones from the GM body builder manual and from under the van: floor over the battery pack, orange high-voltage cables, HVAC lines",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Look, do not touch. Nothing in this build goes through the floor between the axles"
+    },
+    {
+     "task": "Write the requirements list: sleeping, seating, gear storage, cooking, water, heating, where each window and the fan go",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Draw the layout to scale (Vanspace 3D or graph paper), then revise",
+     "hours_low": 6,
+     "hours_high": 12,
+     "notes": "9 ft 9 in of length is tight for a fixed bed, galley and bench; a crosswise 60 x 80 in bed fits the 83.7 in width"
+    },
+    {
+     "task": "Tape the layout full size on the van floor and mock up bed and galley heights with cardboard",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Include the roll-up door travel overhead"
+    },
+    {
+     "task": "Build the electrical load table and size battery, solar, inverter-charger and wire runs",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Driving charge is limited to about 300 W by the 30 A upfitter circuit, so plan on solar and shore or onboard-outlet charging"
+    },
+    {
+     "task": "Water and weight budgets: tank sizes, where heavy items sit, payload check against the door-jamb sticker",
+     "hours_low": 1,
+     "hours_high": 3,
+     "notes": "Payload at 9,990 lb GVWR is 1,770 to 2,690 lb depending on battery and drive"
+    },
+    {
+     "task": "Plan every roof and body penetration and the build order",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Fan, two windows, solar gland, shore inlet, heater ports in the rear overhang only"
+    },
+    {
+     "task": "Write the parts list, compare vendors and place orders",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 2,
+   "phase_name": "Strip, clean and inspect",
+   "phase_notes": "Assumes an ex-fleet or new cargo van with the factory composite floor, bulkhead and possibly fleet shelving. Keep the bulkhead and its door: it becomes the cab divider. Keep the factory composite floor in place as the base for the subfloor. Side and roof skins are composite, so rust work is limited to metal frame members, wheel housings and door hardware; do not disturb any orange cable, and do not remove floor panels over the battery.",
+   "tasks": [
+    {
+     "task": "Remove fleet shelving, cargo fittings and any wall liners; label and bag hardware",
+     "hours_low": 1.5,
+     "hours_high": 4,
+     "notes": "Leave the bulkhead and the factory floor in place. A bare van sits at the low end"
+    },
+    {
+     "task": "Vacuum, degrease and wash the whole interior; wipe down with alcohol",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "No pressure washer near connectors or the floor edges"
+    },
+    {
+     "task": "Survey and mark frame members, wiring harnesses, roof bows and the roll-up door tracks on the walls and ceiling",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "These marks drive every later fastener position"
+    },
+    {
+     "task": "Inspect seams, door seals and the roll-up door for leaks and damage; hose test",
+     "hours_low": 0.5,
+     "hours_high": 1.5,
+     "notes": "Roll-up doors commonly leak at the bottom seal and side tracks"
+    },
+    {
+     "task": "Treat any rust on metal members, prime and touch up paint chips",
+     "hours_low": 0.5,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Reseal seams where needed and close unused holes",
+     "hours_low": 0.5,
+     "hours_high": 1.5,
+     "notes": "Plugs in metal, bonded patches in composite"
+    }
+   ]
+  },
+  {
+   "phase_number": 3,
+   "phase_name": "Roof fan, windows and body penetrations",
+   "phase_notes": "Scope: one roof fan and two clamp-ring RV windows in the flat side walls, plus the cable-gland and shore-inlet holes; heater ports are cut in phase 10. The skins are composite: cut with composite blades, wear a respirator for the dust, seal every cut edge, and frame each opening inside with bonded wood so screws and clamp rings do not load the skin. GM's body builder manual says holes must be corrosion-protected and sealed and is silent on windows and roof vents, so place openings between frame members and roof bows, forward of the roll-up door tracks, and ask GM Upfitter Integration if unsure (and always for the optional translucent roof). Nothing is cut in the floor here.",
+   "tasks": [
+    {
+     "task": "Locate roof bows, wall frame members, wiring and the roll-up door tracks; mark the fan and both window openings inside and out",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Drill a small pilot from inside to transfer the layout"
+    },
+    {
+     "task": "Cut the 14 x 14 in roof opening, seal the cut edge, bond the interior wood frame",
+     "hours_low": 2,
+     "hours_high": 3.5,
+     "notes": "Tape the cut line; composite blade; support the offcut so it does not tear the skin"
+    },
+    {
+     "task": "Bed the fan flange in butyl tape, screw into the wood frame, cover with lap sealant, mount the fan",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Wiring to the fuse block happens in the electrical phase"
+    },
+    {
+     "task": "Window 1: cut the wall opening with the template, seal the edge, bond the 1-1/2 in build-up frame, set the window in butyl and tighten the clamp ring",
+     "hours_low": 2.5,
+     "hours_high": 5,
+     "notes": "Let the frame adhesive cure before clamping; do not over-tighten the ring"
+    },
+    {
+     "task": "Window 2: same on the other wall",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Goes faster the second time"
+    },
+    {
+     "task": "Cut the solar cable entry and the shore power inlet opening; seal edges and bond backing plates",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Parts installed in later phases"
+    },
+    {
+     "task": "Vacuum the dust, then hose-test the fan and windows for leaks",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 4,
+   "phase_notes": "Assumes the fan and windows are in and wiring routes are planned. Composite walls need little deadening (one box for wheel housings and the bulkhead) but more insulation area than a Sprinter: about 55 linear ft of Thinsulate for two flat walls, ceiling and bulkhead. Keep insulation and adhesive out of the roll-up door tracks and off any harness; the door itself is handled with a curtain in phase 14. Spray adhesive needs ventilation and a respirator.",
+   "tasks": [
+    {
+     "task": "Clean and degrease walls, ceiling, bulkhead and wheel housings",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": "Panels must be dry and above about 60 F"
+    },
+    {
+     "task": "Apply butyl deadener to wheel housings, the bulkhead and any metal skins",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Composite panels need none"
+    },
+    {
+     "task": "Wrap wheel housings in foil-faced foam and tape the seams",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Cut and glue Thinsulate to both side walls between frame members",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Flat walls: large simple pieces"
+    },
+    {
+     "task": "Cut and glue Thinsulate to the ceiling between roof bows",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Stop short of the roll-up door tracks; overhead work, a helper helps"
+    },
+    {
+     "task": "Insulate the bulkhead and fill hollow frame members and headers",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "Leave the bulkhead door free to slide"
+    },
+    {
+     "task": "Seal seams with foil tape, final check and clean-up",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 5,
+   "phase_notes": "Pull every 12 V and 120 V branch cable from the future electrical cabinet to each load before walls close; leave 3 ft of slack at the cabinet and 1 ft at each device and label both ends. All house wiring runs inside the body along walls and ceiling: nothing goes through or under the floor, nothing is clipped to a factory harness, and orange high-voltage cable is never touched. Grommet holes through metal frame members and keep clear of the cab's roof-rail airbags when routing the DC-DC feed through the bulkhead. The van is shorter than a Sprinter, but cable comes on 100 ft spools so the quantities do not change."
+  },
+  {
+   "phase_number": 6,
+   "phase_notes": "The factory composite anti-slip floor stays in place and the new floor is built on top of it: thin foam, 1/2 in plywood bonded down, sheet vinyl. The high-voltage battery pack is directly under the floor between the axles, so NEVER drill or screw into the floor; the subfloor is held by adhesive and by bolts into the six existing factory tie-down points only. The floor is 68 sq ft and 83.7 in wide, wider than a 72 in vinyl roll, so the vinyl goes down in two pieces across the van. Skip the foam layer if headroom matters more than a warm floor.",
+   "tasks": [
+    {
+     "task": "Remove the six tie-down rings, measure a bolt for thread and length, clean the factory floor",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Buy the longer bolts only after measuring"
+    },
+    {
+     "task": "Template the floor in cardboard: wheel housings, bulkhead door, rear sill",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": ""
+    },
+    {
+     "task": "Cut and bond 1/2 in XPS foam, leaving solid blocking at tie-down points and under cabinet and bed feet",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Foam-safe adhesive"
+    },
+    {
+     "task": "Cut 1/2 in plywood subfloor (3 sheets across the van), dry fit, seal underside and edges",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Join seams over a spline or biscuit"
+    },
+    {
+     "task": "Bond the subfloor and bolt it through the factory tie-down points",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "No other fasteners into the floor, ever"
+    },
+    {
+     "task": "Fill seams and bolt recesses, sand flat",
+     "hours_low": 0.5,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Cut sheet vinyl in two pieces, glue down, roll, and seam",
+     "hours_low": 2.5,
+     "hours_high": 4,
+     "notes": "Put the seam under the bed"
+    },
+    {
+     "task": "Install edge trim at the rear sill and the bulkhead door",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 7,
+   "phase_notes": "Furring strips are bolted with rivet nuts only into the metal frame members, roof bows and shelving rails, and bonded with Sikaflex-252 wherever the wall is bare composite; never screw or rivet-nut into the composite skin, and prime any hole drilled in metal. The walls are flat and near vertical, so panels need little scribing and hours drop against a Sprinter, but there is more area: 9 sheets of 1/4 in plywood. The ceiling finish must stop at the roll-up door tracks, where the door needs its full travel (76 in clear when open).",
+   "tasks": [
+    {
+     "task": "Lay out framing; mark frame members, roof bows, wire runs and the roll-up door track zone",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Drill and set M6 rivet nuts in metal frame members and roof bows",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Practise on scrap; confirm what is behind each hole"
+    },
+    {
+     "task": "Bolt furring strips to the rivet nuts and bond intermediate strips to the composite with Sikaflex-252",
+     "hours_low": 4,
+     "hours_high": 7,
+     "notes": "Brace bonded strips until cured, usually 24 h"
+    },
+    {
+     "task": "Template and cut wall and bulkhead panels, with openings for windows, switches and outlets",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Straight walls: measure and cut, little scribing"
+    },
+    {
+     "task": "Wrap wall panels in fabric with contact adhesive",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": ""
+    },
+    {
+     "task": "Cut, finish and install ceiling panels with cut-outs for fan and lights",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Stop at the roll-up door tracks; overhead work"
+    },
+    {
+     "task": "Install wall panels with screws and trim washers, add trim at seams, windows and door openings",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 8,
+   "phase_name": "Core electrical: battery, fuses, DC-DC charging, lights",
+   "phase_notes": "Same 12 V Victron house system as the Sprinter build (300 Ah LiFePO4, Class T fuse, switch, Lynx Distributor, SmartShunt, fuse block), completely separate from the van's high-voltage system. There is no alternator: the Orion XS is fed from one of GM's two 30 A relay-controlled upfitter circuits, with its input limit set to 24 A or less, giving about 300 W while the vehicle is on. GM does not publish the DC-DC rating or a continuous limit in the documents read, so confirm with GM Upfitter Integration, follow GM's 12 V negative-disconnect procedure (UI Bulletin 190) before connecting, and never tap the 12 V battery posts or go near orange cable. On 2026 vans the built-in 120/240 V cargo outlets (up to 7.2 kW, vehicle on and in Park) can recharge the house battery through the MultiPlus much faster than the DC-DC. Bond the Lynx negative to a factory ground stud on the body frame, not to the composite and not to the floor.",
+   "tasks": [
+    {
+     "task": "Lay out and mount the electrical backer board; dry-fit battery, Class T, switch, shunt, Lynx, Orion XS and fuse block",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Board is bolted to wall frame members; leave space for the MultiPlus and MPPT"
+    },
+    {
+     "task": "Secure the battery with a hold-down frame and strap to the bed frame or tie-down points",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "About 70 lb; no fasteners into the floor"
+    },
+    {
+     "task": "Measure, cut, crimp and heat-shrink the 2/0 cables (about 8 cables, 16 lugs)",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Make two practice crimps first and pull-test them"
+    },
+    {
+     "task": "Install Class T fuse, battery switch, SmartShunt and Lynx Distributor; fit MEGA fuses; bond Lynx negative to a factory ground stud; torque and mark every nut",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "SmartShunt must be the only thing on the battery negative post"
+    },
+    {
+     "task": "DC-DC charging: find the GM upfitter connector, disconnect the 12 V negative per GM procedure, run 6 AWG from a 30 A upfitter circuit through the bulkhead to the Orion XS, connect, set the LiFePO4 profile and a 24 A input limit",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Have the relay trigger and circuit choice checked against the body builder manual; do not parallel the two circuits without GM approval"
+    },
+    {
+     "task": "Mount the 12-circuit fuse block, terminate and fuse each branch circuit, label the block",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "16 AWG 10 A, 14 AWG 15 A, 12 AWG 20 A"
+    },
+    {
+     "task": "Lights: cut ceiling holes, wire puck lights in two zones, install dimmers and switches",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": ""
+    },
+    {
+     "task": "Install USB and 12 V outlets; power up, set SmartShunt capacity (300 Ah), test every circuit and check voltage drop under load",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 9,
+   "phase_notes": "400 W (2 x 200 W in series) into a SmartSolar 100/30 and a MultiPlus 12/2000 on a 30 A shore inlet, wired as on the Sprinter build. The roof is composite with no rails, so the panels sit on feet bonded with VHB tape and Sikaflex-252, placed over roof bows where possible, with a safety tether; GM publishes no roof load limit in the documents read (2026 roofs are described as reinforced for ladder racks), so keep the load to the two panels. The Torklift no-drill rack (FL1005, from $1,631) is the bolted alternative. Have the 120 V work inspected before first plug-in; on 2026 vans the shore cord can also plug into the van's own cargo-area outlet.",
+   "tasks": [
+    {
+     "task": "Lay out both panels around the fan, mark feet over roof bows, scuff, clean, bond the feet with VHB and Sikaflex-252, tether",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Bond above the adhesive's minimum temperature; 24 h cure before driving. Two people to lift panels"
+    },
+    {
+     "task": "Drill the roof entry, seal the cut edge, bond the cable gland; run PV wire to the electrical cabinet and make MC4 ends",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": "Series connection: panel 1 negative to panel 2 positive"
+    },
+    {
+     "task": "Mount MPPT and PV breaker; wire PV in and 6 AWG out to the Lynx; set the battery profile",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": "Connect the battery side before the PV side"
+    },
+    {
+     "task": "Mount the MultiPlus on the backer board, connect 2/0 DC cables and the case ground",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "About 30 lb; into frame members, not composite"
+    },
+    {
+     "task": "Fit the shore power inlet in the side-wall opening with its backing plate",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Install both AC breaker boxes; wire inlet, 30 A breaker, MultiPlus and branch breakers with 10/3 triplex and ferrules",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": ""
+    },
+    {
+     "task": "Install outlet boxes, GFCI and downstream outlets on the 12/3 runs",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Configure the MultiPlus with the MK3-USB (LiFePO4 profile, shore current limit); test inverter, charger, transfer and every outlet",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": "Set a 12 A input limit when plugged into a 15 A outlet"
+    }
+   ]
+  },
+  {
+   "phase_number": 10,
+   "phase_name": "Cabin heater (diesel air heater with its own tank)",
+   "phase_notes": "The BrightDrop has no fuel tank, so the standard is a universal Espar Airtronic AS3 D2L 2 kW kit ($1,479) fed from a separate 10 L diesel tank ($229) mounted outside the living space. The heater sits under the bed at the very rear, with its intake, exhaust and fuel ports through the floor in the rear overhang behind the rear axle; this is the one floor penetration in the build and it is allowed only after inspecting from underneath that the spot is behind the high-voltage pack and clear of orange cable, harnesses, brake and HVAC lines and cross members. If no such spot exists, hang the heater outside in the Heatso stainless box ($578, listed at qty 0). An electric heater is not the standard because a 300 Ah house battery holds only about 3.8 kWh, roughly 2.5 hours at 1.5 kW; on shore power or the 2026 onboard outlets a small 120 V heater works. Fit a CO alarm and keep exhaust outboard of the body.",
+   "tasks": [
+    {
+     "task": "From under the van, map the rear overhang: pack rear edge, orange cables, harnesses, lines, cross members; choose and mark the heater and tank positions",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Stop and choose the external box if nothing is clearly safe. Lift only at GM jacking points"
+    },
+    {
+     "task": "Cut the port opening through the composite floor in the rear overhang, seal the cut edge, fit the mounting plate with high-temp sealant",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Pilot hole first and check underneath again before the hole saw"
+    },
+    {
+     "task": "Bolt the heater to the plate and secure it to the bed frame or subfloor",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Mount the 10 L tank outside the living space, fit the pick-up tube, mount the pump at 15 to 35 degrees, route and clip the fuel line",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Tank filler must be reachable from outside; keep fuel line away from the exhaust"
+    },
+    {
+     "task": "Route exhaust, muffler and combustion air intake under the rear overhang; wrap exhaust near plastics; clamp",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Exhaust slopes down and exits past the body edge, away from the rear door opening"
+    },
+    {
+     "task": "Run hot-air ducting and fit the outlet vent and return-air grille",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": "60 mm hole for the outlet"
+    },
+    {
+     "task": "Wire the harness to a fused 12 V house circuit, mount the EasyStart Pro controller",
+     "hours_low": 0.75,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Fill the tank, prime fuel, first start, leak and CO check, mount the CO alarm",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": "Several start attempts are normal while the line fills"
+    }
+   ]
+  },
+  {
+   "phase_number": 11,
+   "phase_name": "Bed and cabinets: flat-pack galley and bench, custom bed and uppers",
+   "phase_notes": "No BrightDrop cabinet or bed kit exists. The Vansmith galley and bench are floor-standing boxes and can be used (confirm with Vansmith that the galley back is square); the bed is a freestanding 80/20-style extrusion frame for a crosswise 60 x 80 in mattress because no panel-bed kit spans the 83.7 in width; the upper cabinet is a plain plywood box built in class. All fitting is custom, so hours rise against the Sprinter kit build. Anchor to metal frame members, bonded furring and the extrusion frame; never to composite skin, never through the floor, and keep uppers clear of the roll-up door tracks.",
+   "tasks": [
+    {
+     "task": "Unpack and inventory the galley and bench kits; dry-fit in the van",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Assemble the galley cabinet: carcass, drawer boxes, slides, fridge bay",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": ""
+    },
+    {
+     "task": "Assemble the bench and the power and water utility boxes",
+     "hours_low": 2.5,
+     "hours_high": 5,
+     "notes": ""
+    },
+    {
+     "task": "Make the bed-frame cut list from the measured van, cut extrusion, assemble and square the frame, fit the plywood deck",
+     "hours_low": 5,
+     "hours_high": 9,
+     "notes": "A chop saw with a non-ferrous blade, or order bars cut to length"
+    },
+    {
+     "task": "Build the plywood upper cabinet: cut, glue and screw the box, hang doors and lift stays",
+     "hours_low": 5,
+     "hours_high": 10,
+     "notes": "The main added work against a kit"
+    },
+    {
+     "task": "Fix the galley, bench and bed frame to the subfloor and wall frame members",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Brackets to bonded furring and rivet nuts in metal only"
+    },
+    {
+     "task": "Hang the upper cabinet from wall frame members and roof bows",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Helper or prop stick; clear of the door tracks"
+    },
+    {
+     "task": "Fit the countertop, drawers and latches; adjust reveals; thread-lock and re-tighten all fasteners",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 12,
+   "phase_notes": "Assumes a universal 20 gal fresh tank strapped inside under the bed or in the galley, a removable 7 gal grey jug under the sink, a Shurflo pump, 1/2 in PEX-B and the Bosch 2.5 gal 120 V heater. There is NO under-chassis tank and NO floor drain on this van: the high-voltage pack is under the floor. Everything wet is kept low and away from the electrical cabinet, with a drip tray under the pump and fittings. Hours fall against the Sprinter build because there is no under-van work; the exterior fill hatch is optional and needs a backed opening in the composite wall.",
+   "tasks": [
+    {
+     "task": "Lay out the system: tank, pump, heater, sink and jug positions; sketch plumbing and count fittings",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Place and strap the 20 gal tank to the bed frame or cabinet structure; fit outlet, vent and fill fittings",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "About 185 lb full: over or just ahead of the rear axle"
+    },
+    {
+     "task": "Optional: cut the side-wall opening, bond a backing frame and fit the gravity fill hatch, fill hose and vent hose",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Skip and fill through the rear door to save the hole"
+    },
+    {
+     "task": "Mount pump, strainer and accumulator; wire the pump to a switched fused 12 V circuit",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Mount the water heater; plumb cold inlet, hot outlet, relief valve drain and winterizing drain to the grey jug",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Run and crimp hot and cold PEX lines to the faucet with shutoff valves",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": ""
+    },
+    {
+     "task": "Cut the countertop and install sink and faucet",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Plumb the sink drain and waterless trap to the grey jug with a quick-release connection",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "No hole in the floor"
+    },
+    {
+     "task": "Fill, sanitize, pressure-test and fix leaks; label valves",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 13,
+   "phase_notes": "Unchanged from the Sprinter build: Isotherm Cruise 85 on its own fused 12 V circuit and a True Induction single burner on a 120 V outlet. With no alternator charging to speak of, the fridge and cooktop loads lean on solar and plug-in charging, so check them in the load table. Vent grilles go in the cabinet, not through the body."
+  },
+  {
+   "phase_number": 14,
+   "phase_notes": "No custom-fit BrightDrop window covers, partition or threshold trim exist, and most are not needed: the factory bulkhead closes off the cab, there is no slider step, and the only glass in the living space is the two added windows and the bulkhead door. The spend moves to two DIY items, small insulated window covers and an insulated curtain across the rear roll-up door opening, which is the main draught and heat leak. A standard 60 x 80 in queen now fits crosswise if the layout allows.",
+   "tasks": [
+    {
+     "task": "Edge-band and sand any exposed plywood edges",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": ""
+    },
+    {
+     "task": "Apply finish to the countertop, upper cabinet and any raw wood (2 to 3 coats)",
+     "hours_low": 4,
+     "hours_high": 7,
+     "notes": "Hands-on time, not drying time; more raw plywood than a kit build"
+    },
+    {
+     "task": "Install trim: edge trim on panel edges, window surrounds, bulkhead door and rear sill",
+     "hours_low": 2.5,
+     "hours_high": 5,
+     "notes": ""
+    },
+    {
+     "task": "Caulk the countertop, sink and wall joints",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Cut foam, sew or wrap cushion covers, fit cushions",
+     "hours_low": 5,
+     "hours_high": 10,
+     "notes": "Biggest swing item"
+    },
+    {
+     "task": "Fit the mattress and ventilation underlay, trim to shape if needed",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    },
+    {
+     "task": "Make and fit insulated covers for the two windows and the bulkhead door glass, and the curtain across the rear door opening",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Sewing; no ready-made versions exist"
+    },
+    {
+     "task": "Mount hooks and small hardware, touch up, deep-clean the interior",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 15,
+   "phase_notes": "Hours exclude the overnight itself. BrightDrop 400 GVWR is 9,990 lb standard (11,000 lb optional) and published payload at 9,990 lb runs from 1,770 lb (max-range AWD) to 2,690 lb (standard-range FWD); use the door-jamb sticker and check each axle with full water and people aboard. Added weight and roof panels cut driving range, so note consumption on the shakedown drive, and check that the 12 V upfitter circuit and the van's 12 V battery stay healthy with the DC-DC running. Keep spares for every fuse size. CAT Scale fee is roughly $15 for a first weigh and $5 for a reweigh.",
+   "tasks": [
+    {
+     "task": "Re-check every lug and terminal for tightness, then run each DC circuit under load and measure current with the clamp meter",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "Feel or scan for warm connections after 15 minutes at high load"
+    },
+    {
+     "task": "Test the inverter-charger, shore power, solar and DC-DC charging from the upfitter circuit (confirm input stays at or under 24 A); test GFCI outlets",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": "On 2026 vans also test charging from the onboard 120 V outlet"
+    },
+    {
+     "task": "Sanitize and fill the water system, pressurize, check every fitting for leaks, test hot water, check the grey jug connection",
+     "hours_low": 1.5,
+     "hours_high": 2,
+     "notes": "With taps closed the pump should not cycle for at least 30 minutes"
+    },
+    {
+     "task": "Run the diesel heater for 30+ minutes from its own tank; check the exhaust, fuel line and tank mounting under the rear overhang; mount and test smoke and CO alarms; mount the extinguisher",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Weigh the loaded van on a CAT scale and compare with GVWR and axle ratings",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Shakedown drive, find rattles and loose items, note range against the unloaded figure, then first night out using every system",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": "Driving and checking time only"
+    },
+    {
+     "task": "Write the punch list and fix the quick items",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}

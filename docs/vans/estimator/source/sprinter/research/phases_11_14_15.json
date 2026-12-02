@@ -1,0 +1,856 @@
+{
+ "phases": [
+  {
+   "phase_number": 11,
+   "phase_name": "Bed and cabinets from a flat-pack kit",
+   "phase_notes": "Costed with The Vansmith DIY flat-pack kits because their prices are public (sale prices read 23 Nov 2026; regular prices are about 25% higher). Infinity Vans no longer sells cabinets separately: their site lists only a Base Kit (wall, ceiling and floor panels, from $8,995) and a 144 Sprinter Full Build Kit (from $22,995), both sold out on 23 Nov 2026 with a 6 to 8 week lead time. The Infinity cabinet portion is listed at quantity 0 as the alternative. To cost that route, set it to 1 and the four Vansmith lines to 0, and note that Infinity's Base Kit would replace most panel materials in steps 6 and 7. Anchor every cabinet to van metal, not only to wall panels, and check for wiring and the fuel filler before drilling.",
+   "tasks": [
+    {
+     "task": "Unpack and inventory the kit against the packing list, read the install guide, dry-fit the big pieces in the van",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Report missing or damaged parts before starting."
+    },
+    {
+     "task": "Assemble the galley cabinet: carcass, drawer boxes, slides, fridge bay",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": ""
+    },
+    {
+     "task": "Assemble the bench/dinette boxes and the power and water utility cabinets",
+     "hours_low": 2.5,
+     "hours_high": 5,
+     "notes": ""
+    },
+    {
+     "task": "Assemble the upper cabinets: doors, hinges, lift stays",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": ""
+    },
+    {
+     "task": "Mark and set rivet nuts or L-track fittings, then bolt the galley and lower cabinets to the van",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Scribe to the wall where needed."
+    },
+    {
+     "task": "Hang the upper cabinets from the roof rib / upper wall mounting points",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Easier with a helper or a prop stick."
+    },
+    {
+     "task": "Install the bed platform and rails, check level and garage clearance",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Fit the countertop, drawers and latches; adjust reveals; thread-lock and re-tighten all fasteners",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "ALTERNATIVE (qty 0): Infinity Vans 144 Sprinter Full Build Kit, cabinet portion only",
+     "spec": "galley with bamboo countertop and 4 drawers, dinette with cushions, upper cabinets, power and water utility cabinets, bed platform; flat-packed",
+     "qty": 0,
+     "unit": "kit",
+     "unit_price": 14000.0,
+     "price_status": "estimated",
+     "vendor": "Infinity Vans",
+     "url": "https://infinityvans.com/products/144-sprinter-van-flatpack-cabinet-kit",
+     "notes": "Not sold separately. $22,995 Full Build Kit minus $8,995 Base Kit, both read on infinityvans.com 2026-11-23; listed as sold out; freight extra. Fridge, sink, faucet, mattress not included."
+    },
+    {
+     "item": "The Vansmith DIY Three Unit Kitchen Galley (CR85) kit",
+     "spec": "60 in galley, sink bay, 3 drawers, fridge bay, Formica top, hardware included",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 1545.0,
+     "price_status": "looked up",
+     "vendor": "The Vansmith",
+     "url": "https://thevansmith.com/collections/diy-conversion-van-products/products/three-unit-kitchen-galley-cr85",
+     "notes": "Sale price read on the Vansmith collection page today. Cut for a Vitrifrigo/Isotherm CR85-size fridge."
+    },
+    {
+     "item": "The Vansmith DIY Full Length Upper Cabinet kit for Sprinter 144",
+     "spec": "114 in upper cabinet, Blum hinges, LED track",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 1070.0,
+     "price_status": "looked up",
+     "vendor": "The Vansmith",
+     "url": "https://thevansmith.com/collections/diy-conversion-van-products/products/full-length-upper-cabinet-for-sprinter-144",
+     "notes": "Sale price read today."
+    },
+    {
+     "item": "The Vansmith DIY Versabed kit for Sprinter 144",
+     "spec": "sliding bed platform 66.5 in wide, 59.5 to 74.5 in long, steel rails, Plusnuts and bolts included",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 2325.0,
+     "price_status": "looked up",
+     "vendor": "The Vansmith",
+     "url": "https://thevansmith.com/products/diy-versabed-kit-for-sprinter-144",
+     "notes": "Sale price read today (regular $2,906.25). Mattress not included."
+    },
+    {
+     "item": "The Vansmith DIY Van Bench Seat (40 in) kit",
+     "spec": "lift-lid storage bench, hardware included",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 810.0,
+     "price_status": "looked up",
+     "vendor": "The Vansmith",
+     "url": "https://thevansmith.com/collections/diy-conversion-van-products/products/bench-40",
+     "notes": "Sale price read today."
+    },
+    {
+     "item": "AVK M6-1.00 steel rivet nut, 25 pack",
+     "spec": "extra cabinet anchor points in van ribs",
+     "qty": 2,
+     "unit": "pack of 25",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/avk-rivet-nut-m6-100-thread-size-1207-mm-flange-dia-1727-mm-l-steel-25-pk-als4t-610-66/i/G2280769",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Confirm grip range suits Sprinter sheet metal before ordering."
+    },
+    {
+     "item": "M6-1.0 x 20 mm zinc flange bolts with fender washers",
+     "spec": "cabinet-to-rivet-nut fasteners",
+     "qty": 50,
+     "unit": "each",
+     "unit_price": 0.4,
+     "price_status": "estimated",
+     "vendor": "Home Depot / hardware store",
+     "url": "",
+     "notes": "No product page found before the search budget ran out; any hardware store."
+    },
+    {
+     "item": "Everbilt 2 in zinc-plated steel corner brace, 4-pack",
+     "spec": "L-brackets tying cabinets to floor and wall",
+     "qty": 3,
+     "unit": "pack of 4",
+     "unit_price": 4.5,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Everbilt-2-in-Steel-Zinc-Plated-Corner-Brace-4-Pack-24520/327600254",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Loctite 243 blue threadlocker, 6 ml",
+     "spec": "all cabinet and bed bolts",
+     "qty": 1,
+     "unit": "tube",
+     "unit_price": 8.0,
+     "price_status": "estimated",
+     "vendor": "Walmart",
+     "url": "https://www.walmart.com/ip/THREADLOCKER-243-6ML/48869713",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Titebond III Ultimate Wood Glue, 16 oz",
+     "spec": "flat-pack joints",
+     "qty": 1,
+     "unit": "bottle",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/100522343",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Sikaflex-221 polyurethane adhesive sealant, white, 300 ml",
+     "spec": "bedding brackets and bonding where no fastener fits",
+     "qty": 1,
+     "unit": "cartridge",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot (AP Products)",
+     "url": "https://homedepot.com/p/AP-Products-Sikaflex-221-White-017-90891/309414510",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Southco M1 push-to-close latch",
+     "spec": "spare or added travel latches for doors and drawers",
+     "qty": 2,
+     "unit": "each",
+     "unit_price": 22.0,
+     "price_status": "estimated",
+     "vendor": "Southco",
+     "url": "https://shop.southco.com/en_us/m1-2f-1-25",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Kits normally include latches; these are spares. Confirm the variant matches your door thickness."
+    },
+    {
+     "item": "HyperVent Aire-Flow mattress underlay, 39 in wide",
+     "spec": "ventilation layer on the solid bed platform, in place of slats",
+     "qty": 13,
+     "unit": "linear ft",
+     "unit_price": 13.0,
+     "price_status": "estimated",
+     "vendor": "Fisheries Supply",
+     "url": "https://www.fisheriessupply.com/hypervent-hypervent-mattress-pad/39-50",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Two 6.5 ft strips cover a 60 x 75 in platform; prevents condensation and mold under the mattress."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": "rivet nut holes"
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Bar clamps",
+     "common": true,
+     "notes": "hold carcasses square while glue sets"
+    },
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": "scribing panels to the wall"
+    },
+    {
+     "item": "Random orbit sander",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "File and deburring tool",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step ladder or work platform",
+     "common": true,
+     "notes": "upper cabinets"
+    },
+    {
+     "item": "Astro Pneumatic 1442 13 in rivet nut setter kit",
+     "common": false,
+     "qty": 1,
+     "unit_price": 70.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Astro-Pneumatic-13-in-Nut-Thread-Hand-Riveter-Kit-with-Nosepiece-Set-AST1442/206859159",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Skip if already bought in an earlier phase."
+    },
+    {
+     "item": "Kreg Pocket-Hole Jig 320",
+     "common": false,
+     "qty": 1,
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Kreg-Pocket-Hole-Jig-KPHJ320/310410050",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Only needed for custom filler panels or face frames; the kit itself does not need it."
+    },
+    {
+     "item": "Rubber mallet, 16 oz",
+     "common": false,
+     "qty": 1,
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot / hardware store",
+     "url": "",
+     "notes": "Seating flat-pack joints. No product page looked up."
+    }
+   ]
+  },
+  {
+   "phase_number": 14,
+   "phase_name": "Finish work: trim, cushions, mattress, window covers",
+   "phase_notes": "Parts total lands above the $500 to $2,000 target because a made-for-van folding mattress (~$935), a full set of insulated magnetic covers (~$700) and a cab divider (~$300) are each large; a plain foam mattress and cab-only covers bring it under $1,500. Slider and rear-door covers are only needed if windows were added to the cargo van. Skip the cushion foam and fabric if using the Infinity dinette, which ships with cushions. Only the mattress price was confirmed on a live page today; the web-fetch budget shared by all research agents ran out, so every other price here is an estimate. Ventilate well and wear a respirator when using finish, spray adhesive and silicone.",
+   "tasks": [
+    {
+     "task": "Edge-band and sand any exposed plywood edges",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": ""
+    },
+    {
+     "task": "Apply finish to the countertop and any raw wood (2 to 3 coats, with drying time between)",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Hours are hands-on time, not drying time."
+    },
+    {
+     "task": "Install trim: edge trim on exposed sheet-metal edges, slider door threshold, gaps at pillars",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": ""
+    },
+    {
+     "task": "Caulk the countertop, sink and wall joints",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": ""
+    },
+    {
+     "task": "Cut foam, sew or wrap cushion covers, fit cushions",
+     "hours_low": 5,
+     "hours_high": 10,
+     "notes": "Biggest swing item; sending covers to an upholsterer saves hours and costs more."
+    },
+    {
+     "task": "Fit the mattress and ventilation underlay, trim to shape if needed",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    },
+    {
+     "task": "Fit window covers and hang the cab divider",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Mount hooks and small hardware, touch up, deep-clean the interior",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "RoamRest Ultimate Tri-Fold Van Mattress, medium firm",
+     "spec": "60 x 65 x 5 in, folding, for a crosswise bed",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 935.0,
+     "price_status": "looked up",
+     "vendor": "Campervan HQ",
+     "url": "https://www.campervan-hq.com/collections/roamrest/products/roamrest-ultimate-tri-fold-van-mattress",
+     "notes": "Price read today, free ground shipping, made to order (about 2 weeks). 65 in sleeps crosswise in a Sprinter without flares; other sizes exist, confirm against your platform."
+    },
+    {
+     "item": "GoTo Foam upholstery foam 4 x 24 x 72 in, 36 ILD semi-firm",
+     "spec": "bench seat and back cushions",
+     "qty": 1,
+     "unit": "slab",
+     "unit_price": 75.0,
+     "price_status": "estimated",
+     "vendor": "Walmart",
+     "url": "https://www.walmart.com/ip/161516180",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Not needed with the Infinity dinette (cushions included)."
+    },
+    {
+     "item": "Sunbrella Canvas Taupe 54 in upholstery fabric (5461-0000)",
+     "spec": "cushion covers",
+     "qty": 4,
+     "unit": "yard",
+     "unit_price": 32.0,
+     "price_status": "estimated",
+     "vendor": "Sailrite",
+     "url": "https://sailrite.com/Sunbrella-5461-0000-Canvas-Taupe-54",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Not needed with the Infinity dinette."
+    },
+    {
+     "item": "#5 continuous zipper chain with sliders and UV polyester thread",
+     "spec": "cushion covers",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Sailrite / fabric store",
+     "url": "",
+     "notes": "No product page looked up."
+    },
+    {
+     "item": "VanMade Gear windshield shade for Mercedes Sprinter",
+     "spec": "insulated magnetic cover, cab",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 190.0,
+     "price_status": "estimated",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/vanmade-gear-ripstop-nylon-windshield-shade-for-mercedes-sprinter-vans/",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Choose the 2019+ fitment."
+    },
+    {
+     "item": "VanMade Gear front door window shades for Mercedes Sprinter, pair",
+     "spec": "insulated magnetic covers, cab doors",
+     "qty": 1,
+     "unit": "pair",
+     "unit_price": 170.0,
+     "price_status": "estimated",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/vanmade-gear-ripstop-nylon-front-door-window-shade-for-mercedes-sprinter-vans-pair/",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "VanMade Gear rear door window shades for 2019+ Mercedes Sprinter, pair",
+     "spec": "insulated magnetic covers, rear doors",
+     "qty": 1,
+     "unit": "pair",
+     "unit_price": 190.0,
+     "price_status": "estimated",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/vanmade-gear-rear-door-window-shade-for-2019-mercedes-sprinter-vans-pair/",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Only if the rear doors have glass."
+    },
+    {
+     "item": "VanMade Gear sliding door window shade for Mercedes Sprinter",
+     "spec": "insulated magnetic cover, slider window",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 150.0,
+     "price_status": "estimated",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/vanmade-gear-ripstop-nylon-sliding-door-window-shade-for-mercedes-sprinter-vans/",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Only if a slider window was installed."
+    },
+    {
+     "item": "VanMade Gear cabin partition divider for Mercedes Sprinter",
+     "spec": "insulated curtain between cab and living area",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 300.0,
+     "price_status": "estimated",
+     "vendor": "Nomadic Supply",
+     "url": "https://nomadicsupply.com/vanmade-gear-cabin-partition-divider-for-mercedes-sprinter-camper-vans/",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Lets you skip the three cab covers on quick stops. Budget cab-cover alternative: Sandy Vans 3-piece cab set, $217.55 read today at https://thevansmith.com/products/sprinter-front-cab-window-covers-bundle"
+    },
+    {
+     "item": "Band-It prefinished white birch iron-on edge banding, 3/4 in x 25 ft",
+     "spec": "exposed plywood edges",
+     "qty": 2,
+     "unit": "roll",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://www.zoro.com/band-it-075-in-w-x-25-ft-l-prefinished-white-birch-wood-veneer-edge-banding-34250/i/G7801233/",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Rubio Monocoat Oil Plus 2C, Pure, 350 ml",
+     "spec": "hardwax oil for the bamboo countertop and table",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 60.0,
+     "price_status": "estimated",
+     "vendor": "Woodcraft",
+     "url": "https://www.woodcraft.com/products/rubio-monocoat-oil-plus-2c",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "General Finishes High Performance water-based topcoat, satin, 1 qt",
+     "spec": "polyurethane for raw plywood edges and filler panels",
+     "qty": 1,
+     "unit": "quart",
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "Rockler",
+     "url": "https://rockler.com/general-finishes-high-performance-water-based-top-coat-satin",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "GE Advanced Silicone 2 Kitchen & Bath sealant, clear, 10.1 oz",
+     "spec": "countertop, sink and backsplash joints",
+     "qty": 2,
+     "unit": "cartridge",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Do it Best",
+     "url": "https://www.doitbest.com/product/790963/ge-advanced-silicone-kitchen-bath-sealant-clear-10-1-oz-cartridge-790963/",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Mercedes Sprinter slider door threshold trim piece",
+     "spec": "covers the floor edge at the sliding door step",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 225.0,
+     "price_status": "estimated",
+     "vendor": "Van Life Outfitters",
+     "url": "https://www.vanlifeoutfitters.com/products/mercedes-sprinter-slider-door-threshold-trim-kit",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Skip if the floor or wall kit already includes threshold trim (Infinity's GoCode trim option does)."
+    },
+    {
+     "item": "Trim-Lok PVC edge trim with aluminum clip, 1/8 in edge, 25 ft (100B3X1/8-25)",
+     "spec": "exposed sheet-metal and panel edges",
+     "qty": 2,
+     "unit": "roll",
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "Zoro",
+     "url": "https://zoro.com/trim-lok-edge-trim-alum-clip-03-in-w-25-ft-100b3x18-25/i/G4337986",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "3M Hi-Strength 90 spray adhesive, 17.6 oz",
+     "spec": "fabric and foam bonding, pillar wraps",
+     "qty": 1,
+     "unit": "can",
+     "unit_price": 19.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/3M-17-6-oz-Hi-Strength-90-Spray-Adhesive-90-24/100151277",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Matte black double robe hooks",
+     "spec": "coats, towels, bags",
+     "qty": 6,
+     "unit": "each",
+     "unit_price": 6.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot / hardware store",
+     "url": "",
+     "notes": "No product page looked up."
+    },
+    {
+     "item": "VELCRO Brand Industrial Strength tape, 2 in x 15 ft",
+     "spec": "holding cushions and covers in place",
+     "qty": 1,
+     "unit": "roll",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot / hardware store",
+     "url": "",
+     "notes": "No product page looked up."
+    },
+    {
+     "item": "Sanding discs (120/180/220), foam brushes, lint-free rags",
+     "spec": "finishing consumables",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot / hardware store",
+     "url": "",
+     "notes": "No product page looked up."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Random orbit sander",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Oscillating multi-tool",
+     "common": true,
+     "notes": "trimming thresholds and trim"
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Respirator",
+     "common": true,
+     "notes": "finish and spray adhesive"
+    },
+    {
+     "item": "Work gloves",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Edge banding double-edge trimmer",
+     "common": false,
+     "qty": 1,
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot / Amazon",
+     "url": "",
+     "notes": "Trims iron-on banding flush. No product page looked up."
+    },
+    {
+     "item": "Household clothes iron",
+     "common": false,
+     "qty": 1,
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Any",
+     "url": "",
+     "notes": "For iron-on edge banding; use one you already own if you can."
+    },
+    {
+     "item": "Electric carving knife",
+     "common": false,
+     "qty": 1,
+     "unit_price": 25.0,
+     "price_status": "estimated",
+     "vendor": "Any",
+     "url": "",
+     "notes": "Cleanest way to cut upholstery foam."
+    },
+    {
+     "item": "Heavy-duty sewing machine (e.g. Singer 4423)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 200.0,
+     "price_status": "estimated",
+     "vendor": "Any",
+     "url": "",
+     "notes": "Only if sewing your own covers; borrow one if possible. No product page looked up."
+    }
+   ]
+  },
+  {
+   "phase_number": 15,
+   "phase_name": "Commissioning: test, weigh, shakedown trip",
+   "phase_notes": "Hours exclude the overnight itself. Sprinter 2500 GVWR is about 9,050 lb; use the figures on the door-jamb sticker and check each axle against its rating, with full water, fuel and people aboard. Keep a spare for every fuse size in the build, including the main battery fuse (bought with the electrical phase). No prices in this phase were confirmed on a live page: the web-fetch and web-search budgets shared by all research agents ran out, so all are estimates. CAT Scale fee is roughly $15 for a first weigh and $5 for a reweigh; check the CAT Scale app.",
+   "tasks": [
+    {
+     "task": "Re-check every lug and terminal for tightness, then run each DC circuit under load and measure current with the clamp meter",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "Feel or scan for warm connections after 15 minutes at high load."
+    },
+    {
+     "task": "Test the inverter-charger, shore power, solar and alternator charging; test GFCI outlets",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Sanitize and fill the water system, pressurize, check every fitting for leaks, test hot water",
+     "hours_low": 1.5,
+     "hours_high": 2,
+     "notes": "With taps closed the pump should not cycle for at least 30 minutes."
+    },
+    {
+     "task": "Run the diesel heater for 30+ minutes, check exhaust and fuel line, mount and test smoke and CO alarms, mount the extinguisher",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Weigh the loaded van on a CAT scale and compare with GVWR and axle ratings",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": ""
+    },
+    {
+     "task": "Shakedown drive, find rattles and loose items, then first night out using every system",
+     "hours_low": 1,
+     "hours_high": 1.5,
+     "notes": "Driving and checking time only."
+    },
+    {
+     "task": "Write the punch list and fix the quick items",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "First Alert RV-approved battery-operated smoke alarm",
+     "spec": "ceiling near the bed",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Camping World",
+     "url": "https://www.campingworld.com/first-alert-rv-approved-battery-operated-smoke-alarm-761362.html",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "First Alert CO1-B01RVA RV battery-operated carbon monoxide alarm",
+     "spec": "near the bed at sleeping height; needed with a diesel heater",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 35.0,
+     "price_status": "estimated",
+     "vendor": "Camping World",
+     "url": "https://www.campingworld.com/first-alert-rv-battery-operated-carbon-monoxide-alarm-co1-b01rva-764360.html",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Home CO alarms are not rated for vehicle vibration and temperature; use an RV-listed one."
+    },
+    {
+     "item": "Kidde Pro 210 fire extinguisher, 2-A:10-B:C",
+     "spec": "mounted by the sliding door",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 50.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Kidde-PRO-210-2A-10B-C-Fire-Extinguisher-21005779/100552654",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Blue Sea Systems 5290 easyID ATC fuse kit",
+     "spec": "spare blade fuses",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 25.0,
+     "price_status": "estimated",
+     "vendor": "Blue Sea Systems",
+     "url": "https://www.bluesea.com/products/5290/easyid_fuse_kit",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "CAT Scale weigh",
+     "spec": "loaded weight and axle weights",
+     "qty": 1,
+     "unit": "weigh",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "CAT Scale",
+     "url": "https://catscale.com/contact-us/faq/",
+     "notes": "Fee varies slightly by year; paid at the truck stop or in the Weigh My Truck app."
+    },
+    {
+     "item": "CAT Scale reweigh",
+     "spec": "after moving load or filling tanks",
+     "qty": 1,
+     "unit": "reweigh",
+     "unit_price": 5.0,
+     "price_status": "estimated",
+     "vendor": "CAT Scale",
+     "url": "https://catscale.com/contact-us/faq/",
+     "notes": "Same scale within 24 hours."
+    },
+    {
+     "item": "Regular unscented household bleach, about 80 oz",
+     "spec": "sanitize the fresh water system (about 1/4 cup per 15 gal, sit 4 hours, flush)",
+     "qty": 1,
+     "unit": "bottle",
+     "unit_price": 6.0,
+     "price_status": "estimated",
+     "vendor": "Grocery / hardware store",
+     "url": "",
+     "notes": "No product page looked up. Must be plain unscented, not splash-less."
+    },
+    {
+     "item": "Adventure Medical Kits Mountain Series Hiker medical kit",
+     "spec": "first aid kit kept in the van",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 30.0,
+     "price_status": "estimated",
+     "vendor": "REI",
+     "url": "https://www.rei.com/product/113006/adventure-medical-kits-mountain-series-hiker-medical-kit",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail."
+    },
+    {
+     "item": "Paint marker, yellow",
+     "spec": "torque-stripe checked bolts and lugs",
+     "qty": 1,
+     "unit": "each",
+     "unit_price": 5.0,
+     "price_status": "estimated",
+     "vendor": "Hardware store",
+     "url": "",
+     "notes": "No product page looked up."
+    }
+   ],
+   "tools": [
+    {
+     "item": "Digital multimeter",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": "re-torque lugs and mounts"
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Klein Tools CL390 400 A AC/DC clamp meter",
+     "common": false,
+     "qty": 1,
+     "unit_price": 70.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Klein-Tools-400-Amp-AC-DC-Digital-Clamp-Meter-Auto-Ranging-CL390/312649921",
+     "notes": "Price not confirmed today (page-fetch budget ran out); estimate from typical retail. Must read DC amps; many cheap clamp meters are AC only."
+    }
+   ]
+  }
+ ]
+}

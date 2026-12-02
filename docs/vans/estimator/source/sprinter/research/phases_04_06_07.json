@@ -1,0 +1,850 @@
+{
+ "phases": [
+  {
+   "phase_number": 4,
+   "phase_name": "Sound deadening and insulation",
+   "phase_notes": "Assumes a bare cargo van with roof fan, windows and exterior penetrations already cut, and wiring runs planned so cables are pulled before cavities are closed. Butyl deadener is applied at roughly 25 to 30 percent coverage per panel (not wall to wall); Thinsulate quantity follows the 50 to 55 linear ft that Vanlife Outfitters recommends. Spray adhesive needs ventilation and a respirator; cut butyl foil edges are sharp, wear gloves.",
+   "tasks": [
+    {
+     "task": "Strip factory wall panels, clean and degrease all bare metal",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "Isopropyl alcohol wipe; panels must be dry and above about 60 F for butyl and spray adhesive to bond"
+    },
+    {
+     "task": "Apply butyl sound deadener to wall panels, door skins and roof skin between ribs",
+     "hours_low": 4,
+     "hours_high": 7,
+     "notes": "25 to 30 percent coverage in the centre of each panel; roll down hard"
+    },
+    {
+     "task": "Deaden and insulate wheel wells",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": "Full butyl coverage on wheel arches, then foil-faced foam wrapped over and taped"
+    },
+    {
+     "task": "Cut and glue Thinsulate SM600L to wall cavities",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Spray 3M 90 on the metal, press white side to metal, black scrim faces the cabin"
+    },
+    {
+     "task": "Cut and glue Thinsulate to ceiling between roof ribs",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Overhead work; a second person or prop sticks help"
+    },
+    {
+     "task": "Stuff Thinsulate strips into ribs, pillars and headers",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "Pull through with a wire or fish tape; keep door drain holes clear"
+    },
+    {
+     "task": "Insulate sliding door and rear doors",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "Keep lock rods, latches and drain holes clear"
+    },
+    {
+     "task": "Seal seams with foil tape, final check and clean-up",
+     "hours_low": 0.5,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Kilmat 80 mil butyl sound deadening mat, 36 sq ft box",
+     "spec": "walls, doors, roof skin, wheel wells (about 70 sq ft)",
+     "qty": 2,
+     "unit": "box",
+     "unit_price": 65.0,
+     "price_status": "estimated",
+     "vendor": "Newegg (also Amazon)",
+     "url": "https://www.newegg.com/p/1EF-023W-00940",
+     "notes": "Newegg third-party listing showed $104.97 today; the usual Amazon street price is about $60 to $70 per 36 sq ft box, used here. Noico 80 mil is equivalent."
+    },
+    {
+     "item": "3M Thinsulate SM600L, 60 in wide",
+     "spec": "walls, ceiling, doors, ribs and pillars",
+     "qty": 50,
+     "unit": "linear ft",
+     "unit_price": 12.45,
+     "price_status": "looked up",
+     "vendor": "Campervan HQ",
+     "url": "https://www.campervan-hq.com/collections/3m/products/3m-thinsulate-insulation-sm600l",
+     "notes": "50 linear ft = 250 sq ft. Vanlife Outfitters recommends 50 to 55 linear ft; buy 55 if the van has no windows. 5 ft minimum order."
+    },
+    {
+     "item": "3M Hi-Strength 90 spray adhesive, 17.6 oz",
+     "spec": "bonding Thinsulate to sheet metal",
+     "qty": 6,
+     "unit": "can",
+     "unit_price": 12.98,
+     "price_status": "looked up",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/3M-17-6-oz-Hi-Strength-90-Spray-Adhesive-90-24/100151277",
+     "notes": "About 1 can per 8 to 10 linear ft of Thinsulate"
+    },
+    {
+     "item": "Low-E Reflective Insulation (foil-faced closed-cell foam), 72 in wide",
+     "spec": "wheel well wrap, 10 linear ft (60 sq ft)",
+     "qty": 1,
+     "unit": "10 ft length",
+     "unit_price": 100.0,
+     "price_status": "looked up",
+     "vendor": "Vanlife Outfitters",
+     "url": "https://www.vanlifeoutfitters.com/store/low-e-reflective-insulation",
+     "notes": "Page price $100 read for the base 10 ft option. Leftover covers door lowers or the floor step."
+    },
+    {
+     "item": "Nashua 322 Multi-Purpose HVAC foil tape, 1.89 in x 50 yd",
+     "spec": "seams on wheel well foam and deadener edges",
+     "qty": 1,
+     "unit": "roll",
+     "unit_price": 14.78,
+     "price_status": "looked up",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/100030120",
+     "notes": ""
+    },
+    {
+     "item": "Isopropyl alcohol 91 to 99 percent, 32 oz",
+     "spec": "degreasing metal before butyl and adhesive",
+     "qty": 2,
+     "unit": "bottle",
+     "unit_price": 6.0,
+     "price_status": "estimated",
+     "vendor": "Pharmacy or hardware store",
+     "url": "",
+     "notes": "Generic item, price estimated"
+    },
+    {
+     "item": "Shop rags or microfiber towels, pack",
+     "spec": "cleaning",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Hardware store",
+     "url": "",
+     "notes": "Generic item, price estimated"
+    },
+    {
+     "item": "Nitrile gloves, box of 100",
+     "spec": "spray adhesive and butyl handling",
+     "qty": 1,
+     "unit": "box",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Hardware store",
+     "url": "",
+     "notes": "Generic item, price estimated"
+    }
+   ],
+   "tools": [
+    {
+     "item": "NVX SDRLR1 sound deadening rubber roller",
+     "common": false,
+     "qty": 1,
+     "unit_price": 10.99,
+     "price_status": "looked up",
+     "vendor": "Sonic Electronix",
+     "url": "https://www.sonicelectronix.com/item_45911_NVX-SDRLR1-Sound-Dampening-Rubber-Roller.html",
+     "notes": "For rolling butyl mat down firmly"
+    },
+    {
+     "item": "Crescent Wiss 10 in shop shears W10TM",
+     "common": false,
+     "qty": 1,
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Crescent-Wiss-10-in-Shop-Shear-W10TM/205034451",
+     "notes": "For cutting Thinsulate; price not read (fetch budget ran out)"
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": "cutting butyl mat and foam"
+    },
+    {
+     "item": "Trim removal tool kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Heat gun",
+     "common": true,
+     "notes": "warm butyl in cold weather"
+    },
+    {
+     "item": "Work gloves",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Respirator",
+     "common": true,
+     "notes": "organic vapor cartridges for spray adhesive"
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step ladder or work platform",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 6,
+   "phase_name": "Subfloor and flooring",
+   "phase_notes": "Assumes a bare metal floor (factory wood floor, if fitted, can be reused as the template or the subfloor). The subfloor is bonded down and bolted through the factory tie-down points only: NEVER drive screws through the steel floor, the diesel tank, fuel and brake lines and wiring run directly underneath. Parts total lands above the $300 to $800 target because Lonseal marine vinyl is about $490 for 11 ft; a residential sheet vinyl brings the phase to roughly $500.",
+   "tasks": [
+    {
+     "task": "Remove D-rings and factory floor, clean floor, treat any rust, mark tie-down points",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Check under the van before any drilling"
+    },
+    {
+     "task": "Template the floor in cardboard or use the factory floor as a pattern",
+     "hours_low": 1.5,
+     "hours_high": 2.5,
+     "notes": "Include wheel wells, slider step and rear door sill"
+    },
+    {
+     "task": "Cut and fit 1/2 in XPS foam floor insulation",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Cut around tie-down points; glue with foam-safe adhesive"
+    },
+    {
+     "task": "Cut 1/2 in plywood subfloor (3 sheets), dry fit, seal underside and edges",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": "Run sheets across the van; join seams over a spline or biscuit"
+    },
+    {
+     "task": "Bond subfloor and bolt through factory tie-down points",
+     "hours_low": 1,
+     "hours_high": 2,
+     "notes": "Longer M8 bolts into factory threaded points; no screws into the van floor"
+    },
+    {
+     "task": "Fill seams and bolt recesses, sand flat",
+     "hours_low": 0.5,
+     "hours_high": 1.5,
+     "notes": "Any ridge telegraphs through sheet vinyl"
+    },
+    {
+     "task": "Cut sheet vinyl to template, glue down and roll",
+     "hours_low": 2,
+     "hours_high": 3,
+     "notes": "Let vinyl relax flat for 24 h first; two-part epoxy has a limited working time"
+    },
+    {
+     "task": "Install threshold and edge trim at slider and rear doors",
+     "hours_low": 1,
+     "hours_high": 1,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "Owens Corning FOAMULAR 1/2 in x 4 ft x 8 ft R-3 XPS foam board",
+     "spec": "floor insulation, about 62 sq ft of floor",
+     "qty": 3,
+     "unit": "sheet",
+     "unit_price": 22.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/100320356",
+     "notes": "Price not shown on page (varies by store). Alternative: DIYvan Minicell floor package for Sprinter 144, $247.64 (looked up) at https://reach.dog/shop/diyvan/products/minicell-floor-insulation-packages-for-the-ncv3-and-vs30-sprinter-vans"
+    },
+    {
+     "item": "Columbia Forest Products PureBond birch plywood, 1/2 in x 4 ft x 8 ft",
+     "spec": "subfloor, Sprinter 144 needs 3 sheets",
+     "qty": 3,
+     "unit": "sheet",
+     "unit_price": 72.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Columbia-Forest-Products-1-2-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-833185/100020218",
+     "notes": "Price not shown on page (varies by store). True 12 mm exterior Baltic birch 4x8 was $99.00 per sheet (looked up) at Woodworkers Source, store pickup only: https://www.woodworkerssource.com/12-exterior-baltic-birch-plywood-full-size-4x8.html"
+    },
+    {
+     "item": "Loctite PL 300 Foamboard adhesive, 10 oz",
+     "spec": "foam to metal floor and plywood to foam (foam-safe)",
+     "qty": 4,
+     "unit": "tube",
+     "unit_price": 5.48,
+     "price_status": "looked up",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/LOCTITE-PL-300-Foamboard-10-oz-Latex-Construction-Adhesive-Blue-Cartridge-each-1421941/202020476",
+     "notes": ""
+    },
+    {
+     "item": "Prime-Line M8-1.25 x 50 mm class 8.8 zinc flange bolts, 10-pack",
+     "spec": "bolt subfloor through factory tie-down points",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Prime-Line-M8-1-25-x-50-mm-Class-8-8-Metric-Zinc-Plated-Steel-Hex-Bolts-Flange-Bolts-10-Pack-9089544/310484580",
+     "notes": "Confirm thread and length against a removed factory D-ring bolt before buying; price estimated"
+    },
+    {
+     "item": "Varathane water-based interior polyurethane, satin, 1 qt",
+     "spec": "seal plywood underside and edges",
+     "qty": 1,
+     "unit": "quart",
+     "unit_price": 22.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/reviews/Varathane-1-qt-Clear-Satin-Water-Based-Interior-Polyurethane-200241H/100169146/3",
+     "notes": "URL is the Home Depot reviews tab for the product; price estimated"
+    },
+    {
+     "item": "Henry 549 FeatherFinish patch and skimcoat, 7 lb",
+     "spec": "fill plywood seams and bolt recesses",
+     "qty": 1,
+     "unit": "box",
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "",
+     "notes": "No page opened; price estimated"
+    },
+    {
+     "item": "Lonseal Lonwood Dakota Topseal sheet vinyl, 72 in wide",
+     "spec": "finished floor, 11 linear ft for a 144",
+     "qty": 11,
+     "unit": "linear ft",
+     "unit_price": 44.73,
+     "price_status": "looked up",
+     "vendor": "Campervan HQ",
+     "url": "https://www.campervan-hq.com/products/lonwood-dakota-topseal",
+     "notes": "Sold by the linear foot, 3 ft minimum. Budget alternative: residential sheet vinyl at about $1.50 to $3 per sq ft"
+    },
+    {
+     "item": "Lonseal #650 two-part epoxy flooring adhesive, half gallon",
+     "spec": "vinyl to plywood, covers 85 to 100 sq ft",
+     "qty": 1,
+     "unit": "kit",
+     "unit_price": 99.99,
+     "price_status": "looked up",
+     "vendor": "Campervan HQ",
+     "url": "https://www.campervan-hq.com/products/lonseal-650-two-part-epoxy-for-flooring",
+     "notes": "Page shows from $99.99 (half gallon) and $134.99 (gallon). Budget alternative for residential vinyl: Roberts 7350 1 gal, $53.97 (looked up) https://homedepot.com/p/304177900"
+    },
+    {
+     "item": "M-D Building Products 2 in x 72 in silver aluminum trim with screw nails",
+     "spec": "threshold at slider step and rear door sill",
+     "qty": 2,
+     "unit": "piece",
+     "unit_price": 18.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/M-D-Building-Products-2-X-72-SILVER-ALUMINUM-CARPET-TRIM-W-SCREW-NAILS-78220/323690829",
+     "notes": "Price estimated (fetch budget ran out). Screw into the plywood only."
+    },
+    {
+     "item": "Corrugated cardboard sheets or rosin paper for floor template",
+     "spec": "templating",
+     "qty": 1,
+     "unit": "lot",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Hardware store",
+     "url": "",
+     "notes": "Appliance boxes work; shares material with phase 7 Ram Board"
+    }
+   ],
+   "tools": [
+    {
+     "item": "Roberts 1/16 in square notch Pro vinyl flooring trowel 49768",
+     "common": false,
+     "qty": 1,
+     "unit_price": 13.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/ROBERTS-1-16-in-x-1-16-in-x-1-16-in-Square-Notch-Pro-Vinyl-Flooring-Trowel-with-Wood-Handle-49768/316264515",
+     "notes": "Check the adhesive data sheet for notch size; price estimated"
+    },
+    {
+     "item": "Roberts extendable floor roller for sheet vinyl",
+     "common": false,
+     "qty": 1,
+     "unit_price": 45.0,
+     "price_status": "estimated",
+     "vendor": "HD Supply / Home Depot",
+     "url": "https://hdsupplysolutions.com/p/vinyl-wood-flooring-tools-00-150-20-5/roberts-extendible-floor-roller-for-sheet-vinyl-flooring-installation-p130058",
+     "notes": "Or rent a 75 to 100 lb floor roller for a day; price estimated"
+    },
+    {
+     "item": "Circular saw with guide rail",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": "wheel well and step cut-outs"
+    },
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": "D-ring and tie-down bolts"
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Random orbit sander",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": "trimming vinyl"
+    },
+    {
+     "item": "Caulk gun",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Respirator",
+     "common": true,
+     "notes": "epoxy adhesive and sanding dust"
+    },
+    {
+     "item": "Work gloves",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "phase_number": 7,
+   "phase_name": "Wall and ceiling framing and panels",
+   "phase_notes": "Assumes wood furring strips fastened to the van ribs with M6 rivet nuts in existing factory holes where possible (80/20 15-series extrusion is the pricier alternative), 1/4 in birch plywood wall panels wrapped in foam-backed fabric, and a clear-coated 1/4 in plywood ceiling (tongue and groove cedar is an alternative at similar cost and more hours). Run all wiring and mark its path before panels go on; never drill or screw into the outer skin, and prime every drilled hole.",
+   "tasks": [
+    {
+     "task": "Lay out framing, mark rib locations and wire runs, deburr and prime factory holes",
+     "hours_low": 1.5,
+     "hours_high": 3,
+     "notes": ""
+    },
+    {
+     "task": "Drill and set M6 rivet nuts and plus-nuts in ribs and pillars",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Practise on scrap first; a spun rivet nut is slow to remove"
+    },
+    {
+     "task": "Cut, kerf or bend and bolt furring strips to walls and ceiling ribs",
+     "hours_low": 4,
+     "hours_high": 7,
+     "notes": "Walls curve; rip strips thinner or kerf the back"
+    },
+    {
+     "task": "Template wall panels in cardboard and scribe to the van's curves",
+     "hours_low": 3,
+     "hours_high": 5,
+     "notes": "Contour gauge and hot-glued cardboard strips"
+    },
+    {
+     "task": "Cut and test fit plywood wall panels, cut openings for windows, switches and outlets",
+     "hours_low": 3,
+     "hours_high": 7,
+     "notes": ""
+    },
+    {
+     "task": "Wrap wall panels in fabric with contact adhesive",
+     "hours_low": 2.5,
+     "hours_high": 5,
+     "notes": "Spray both surfaces, work from the centre out"
+    },
+    {
+     "task": "Cut, finish and install ceiling panels with cut-outs for fan and lights",
+     "hours_low": 3,
+     "hours_high": 6,
+     "notes": "Overhead work, a helper or panel props save time"
+    },
+    {
+     "task": "Install wall panels with screws and trim washers, add trim at seams and door openings",
+     "hours_low": 2,
+     "hours_high": 4,
+     "notes": ""
+    }
+   ],
+   "supplies": [
+    {
+     "item": "M6-1.0 ribbed large-flange steel rivet nuts (L-series), 100 pcs",
+     "spec": "furring strip and panel mounting points",
+     "qty": 100,
+     "unit": "each",
+     "unit_price": 0.3,
+     "price_status": "estimated",
+     "vendor": "Rivets Online",
+     "url": "https://www.rivetsonline.com/steel-rivet-nuts-threaded-inserts/ribbed-l-series-steel-rivet-nuts",
+     "notes": "Category page; price estimated (fetch budget ran out). The Astro 1442 kit includes only a few M6 nuts."
+    },
+    {
+     "item": "M6-1.0 pre-bulbed plus-nuts, steel",
+     "spec": "thin sheet metal and oversize factory holes",
+     "qty": 25,
+     "unit": "each",
+     "unit_price": 1.0,
+     "price_status": "estimated",
+     "vendor": "McMaster-Carr or Amazon",
+     "url": "https://mcmaster.com/products/rivnuts/thread-size~m6",
+     "notes": "No specific product page confirmed; price estimated"
+    },
+    {
+     "item": "M6-1.0 x 20 mm button head socket cap screws, 18-8 stainless",
+     "spec": "bolting furring strips to rivet nuts",
+     "qty": 100,
+     "unit": "each",
+     "unit_price": 0.25,
+     "price_status": "estimated",
+     "vendor": "Fastener SuperStore",
+     "url": "https://fastenersuperstore.com/products/927400/button-head-socket-cap-screw",
+     "notes": "Price estimated; buy some x 30 mm for thicker stack-ups"
+    },
+    {
+     "item": "M6 fender washers, stainless, 100 pcs",
+     "spec": "under bolt heads on wood",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 10.0,
+     "price_status": "estimated",
+     "vendor": "Hardware store",
+     "url": "",
+     "notes": "Generic item, price estimated"
+    },
+    {
+     "item": "Furring strip board 1 in x 3 in x 8 ft",
+     "spec": "wall and ceiling framing",
+     "qty": 16,
+     "unit": "piece",
+     "unit_price": 3.5,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Furring-Strip-Board-Common-1-in-x-3-in-x-8-ft-Actual-0-656-in-x-2-375-in-x-96-in-164704/100088011",
+     "notes": "Price not shown on page; pick straight, dry pieces. Alternative: 80/20 1515 extrusion at roughly $4 to $6 per ft"
+    },
+    {
+     "item": "Columbia Forest Products PureBond birch plywood, 1/4 in x 4 ft x 8 ft",
+     "spec": "wall panels (5 sheets incl. doors) and ceiling (3 sheets)",
+     "qty": 8,
+     "unit": "sheet",
+     "unit_price": 38.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Columbia-Forest-Products-1-4-in-x-4-ft-x-8-ft-PureBond-Birch-Plywood-165891/100092485",
+     "notes": "Price not shown on page (varies by store). Ceiling alternative: 1/4 in tongue and groove cedar planks, about 60 sq ft"
+    },
+    {
+     "item": "Foam-backed automotive headliner fabric, 60 in wide",
+     "spec": "covering wall and door panels",
+     "qty": 10,
+     "unit": "yard",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Walmart (Bry-Tech Automotive)",
+     "url": "https://www.walmart.com/ip/Automotive-Headliner-60-Wide-3-16-Foam-Backing-Auto-Truck/435953485",
+     "notes": "Listing showed no current price; price estimated. Marine hull liner is a common alternative; or skip fabric and paint the panels."
+    },
+    {
+     "item": "3M Hi-Strength 90 spray adhesive, 17.6 oz",
+     "spec": "fabric to plywood panels",
+     "qty": 4,
+     "unit": "can",
+     "unit_price": 12.98,
+     "price_status": "looked up",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/3M-17-6-oz-Hi-Strength-90-Spray-Adhesive-90-24/100151277",
+     "notes": "High-heat alternative: DAP Weldwood contact cement https://www.homedepot.com/p/DAP-Weldwood-32-fl-oz-Original-Contact-Cement-00272/100125525"
+    },
+    {
+     "item": "Varathane water-based interior polyurethane, satin, 1 qt",
+     "spec": "clear coat on ceiling panels and panel backs",
+     "qty": 2,
+     "unit": "quart",
+     "unit_price": 22.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/reviews/Varathane-1-qt-Clear-Satin-Water-Based-Interior-Polyurethane-200241H/100169146/3",
+     "notes": "URL is the Home Depot reviews tab for the product; price estimated"
+    },
+    {
+     "item": "Everbilt #8 stainless steel finishing washers, 50-piece",
+     "spec": "trim washers for panel screws",
+     "qty": 2,
+     "unit": "pack",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/Everbilt-8-Stainless-Steel-Finishing-Washer-50-Piece-823572/317479504",
+     "notes": "Price estimated"
+    },
+    {
+     "item": "#8 x 1 in stainless oval head wood screws, 100 pcs",
+     "spec": "panels to furring strips",
+     "qty": 1,
+     "unit": "box",
+     "unit_price": 12.0,
+     "price_status": "estimated",
+     "vendor": "Hardware store",
+     "url": "",
+     "notes": "Generic item, price estimated"
+    },
+    {
+     "item": "18-gauge 1-1/4 in electrogalvanized brad nails, 1000 per box",
+     "spec": "trim and cleats",
+     "qty": 1,
+     "unit": "box",
+     "unit_price": 7.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/1-1-4-in-x-18-Gauge-Electrogalvanized-Brad-Nails-1000-per-Box-GRF18114M/320715709",
+     "notes": "Price estimated"
+    },
+    {
+     "item": "Titebond III Ultimate wood glue, 16 oz",
+     "spec": "cleats, trim and scarf joints",
+     "qty": 1,
+     "unit": "bottle",
+     "unit_price": 9.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/100522343",
+     "notes": "Price estimated"
+    },
+    {
+     "item": "Ram Board 38 in x 50 ft temporary floor protection",
+     "spec": "panel templates, and protects the new floor",
+     "qty": 1,
+     "unit": "roll",
+     "unit_price": 40.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://www.homedepot.com/p/Ram-Board-042-in-x-38-in-x-50-ft-Temporary-Floor-Protection-Board-5008195/202829135",
+     "notes": "Price estimated"
+    },
+    {
+     "item": "Rust-Oleum Stops Rust Clean Metal Primer spray, 12 oz",
+     "spec": "prime drilled holes before setting rivet nuts",
+     "qty": 1,
+     "unit": "can",
+     "unit_price": 8.0,
+     "price_status": "estimated",
+     "vendor": "True Value",
+     "url": "https://www.truevalue.com/product/metal-spray-primer-white-12-oz/",
+     "notes": "Price estimated"
+    },
+    {
+     "item": "Sandpaper discs 5 in, 120 and 220 grit assortment",
+     "spec": "panel edges and finish prep",
+     "qty": 1,
+     "unit": "pack",
+     "unit_price": 15.0,
+     "price_status": "estimated",
+     "vendor": "Hardware store",
+     "url": "",
+     "notes": "Generic item, price estimated"
+    }
+   ],
+   "tools": [
+    {
+     "item": "Astro Pneumatic 1442 13 in hand rivet nut setter kit (metric and SAE, with 60 rivet nuts)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 70.02,
+     "price_status": "looked up",
+     "vendor": "JB Tools",
+     "url": "https://jbtools.com/astro-pneumatic-1442-13-hand-rivet-nut-setter-kit-metric-sae-w-60pc",
+     "notes": "On sale from $87.52"
+    },
+    {
+     "item": "Astro Pneumatic 1450 13 in plusnut and extra-long rivet nut setter kit",
+     "common": false,
+     "qty": 1,
+     "unit_price": 81.55,
+     "price_status": "looked up",
+     "vendor": "JB Tools",
+     "url": "https://www.jbtools.com/astro-pneumatic-1450-13-plusnut-and-extra-long-rivet-nut-setter-kit-metric-sae/",
+     "notes": "Only needed if using plus-nuts; on sale from $101.94"
+    },
+    {
+     "item": "RYOBI ONE+ 18V 18-gauge cordless AirStrike brad nailer P321 (tool only)",
+     "common": false,
+     "qty": 1,
+     "unit_price": 99.0,
+     "price_status": "looked up",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/RYOBI-ONE-18V-18-Gauge-Cordless-AirStrike-Brad-Nailer-Tool-Only-P321/315855110",
+     "notes": "On sale from $149; needs a ONE+ battery and charger"
+    },
+    {
+     "item": "General Tools 10 in locking contour gauge with extended pins 834X",
+     "common": false,
+     "qty": 1,
+     "unit_price": 20.0,
+     "price_status": "estimated",
+     "vendor": "Home Depot",
+     "url": "https://homedepot.com/p/General-Tools-10-in-Locking-Contour-Gauge-with-Extended-Pins-834X/318849047",
+     "notes": "Price not read (fetch budget ran out); a pencil compass does the long scribes"
+    },
+    {
+     "item": "Cordless drill and impact driver kit",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Drill bit set",
+     "common": true,
+     "notes": "9 mm bit for M6 rivet nuts, check the nut spec"
+    },
+    {
+     "item": "Step drill bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "File and deburring tool",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Jigsaw",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Circular saw with guide rail",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Oscillating multi-tool",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Random orbit sander",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Hole saw kit",
+     "common": true,
+     "notes": "light and switch cut-outs"
+    },
+    {
+     "item": "Socket and wrench set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Torx and screwdriver bit set",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Tape measure",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Speed square and level",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Utility knife",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Bar clamps",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Step ladder or work platform",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Respirator",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Safety glasses and hearing protection",
+     "common": true,
+     "notes": ""
+    },
+    {
+     "item": "Shop vacuum",
+     "common": true,
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}
